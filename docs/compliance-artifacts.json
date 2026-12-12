@@ -1,0 +1,12 @@
+{
+  "task_owned_top_level_files": [
+    "COMPLIANCE.md",
+    "docs/compliance-sources.json",
+    "docs/compliance-source-register.json"
+  ],
+  "evidence_directory": "docs/compliance-evidence/",
+  "implementation_changed": false,
+  "live_trading_performed": false,
+  "approvals_or_licences_obtained": false,
+  "date": "2026-11-06"
+}

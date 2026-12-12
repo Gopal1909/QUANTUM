@@ -1,0 +1,41 @@
+Annexure 2
+Auditor’s Certificate
+(To be on the letterhead of the system auditor)
+I/We, M/s. (Name of the system auditor / system audit firm) have examined the reports of the tests conducted by the NSE members M/s. __________________(TM Code :_______) in User Acceptance Testing (UAT), Exchange Mock/Simulated trading and Exchange Test Market environments. This is to certify that the member has successfully completed testing of all the areas (impacted components as well as the entire facility) including the areas as laid down by SEBI/Exchange for the below mentioned software / facilities in the said environments separately. The below mentioned software / facilities are in compliance with SEBI/Exchange circulars and other communications issued from time to time with respect to Order Management, Systems and Network, Access and Security controls, Cyber Security & Cyber Resilience framework, Risk checks, etc. and can be deployed in live environment.
+
+Category:
+(New / Modification)
+Type of NNF product:
+(CTCL/IBT/DMA/STWT/SOR/AT)
+Segment/s: 
+
+Version No:
+
+Name of the Strategy/ies (in case of AT):
+
+Exe/Browser/Lite (in case of IBT and STWT):
+
+Name of Software Vendor:
+
+Date/s of UAT performed
+
+Date/s of testing in Test Market Environment:
+
+Date/s of participation in Mock or  Simulated environment (as applicable):
+
+
+Declaration:
+There is no conflict of interest with respect to the member being audited and our directors / promoters are not directly or indirectly related to the current directors or promoters of the member being audited.
+
+Signature
+
+(Name of the Auditor & Auditing firm)
+
+CISA / DISA / CISM / CISSP Reg. No :
+
+Date: 
+
+Place:
+
+Stamp/Seal:
+

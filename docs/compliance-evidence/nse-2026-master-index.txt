@@ -1,0 +1,26 @@
+# Empanelled Algo Providers of the Exchange
+* Members Homepage
+  + [Overview](https://www.nseindia.com/trade/members-homepage)
+  + [Member Compliance Overview](https://www.nseindia.com/trade/members-compliance)
+SEBI, vide circular no. SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/0000013 dated February 4, 2025 and NSE circular no. [NSE/INVG/66524](https://nsearchives.nseindia.com/content/circulars/INVG66524.zip) dated February 05, 2025 has defined the framework to facilitate safer participation of retail investors in Algorithmic trading through brokers.
+Algo Provider desirous of being empanelled with the Exchange shall be evaluated on the basis of various parameters inter alia including background, infrastructure, systems etc.
+Algo Provider desirous of being empanelled with the Exchange can refer to the circular download no [NSE/INVG/73992](https://nsearchives.nseindia.com//web/mediaattachment/2026-05/INVG73992_20260526172546.zip) dated April 30, 2026 and updated from time to time.
+[Download FAQs on Safer Participation of Retail Investors in Algorithmic Trading (.pdf)](https://nsearchives.nseindia.com/web/sites/default/files/inline-files/FAQ_Retail_Algo_03112025_NSE.pdf)
+[Download List of Algo Providers empanelled with NSE (](https://nsearchives.nseindia.com//web/mediaattachment/2026-11/ap_vendors_2026_20261008180750_20261103154143.xlsx) 25kb)
+_Updated on: 03/11/2026_
+Quick Links
+[Copyright ©](https://www.nseindia.com/nse-copyright) National Stock Exchange of India Ltd. All rights reserved. Best viewed in Chrome and
+1366 X 768 resolution. Recommended to use latest browser versions.
+GIGW GIGW Compliant
+
+...
+
+## Quick Links for Members
+* Latest Circulars
+* Trading
+* Clearing
+* Listing
+* Compliance
+* Others
+Select All Download
+[View All Circulars ViewAll](https://www.nseindia.com/resources/exchange-communication-circulars)

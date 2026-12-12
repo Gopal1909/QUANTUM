@@ -1,0 +1,50 @@
+National Stock Exchange of India Limited
+Circular
+
+Department: INVESTIGATION DEPARTMENT            Date: May 15, 2026
+Download Ref No: NSE/INVG/74233
+Circular Ref. No: 35/2026
+
+All Market Participants,
+
+Sub: Introduction of Electronic Gold Receipts segment - Revision in formats for registration of Non-
+Neat Frontend (NNF) software.
+
+This is with reference to the Exchange circular ref. no. NSE/EGR/73891 dated April 24, 2026, regarding
+the launch of Electronic Gold Receipts (EGRs) as a new segment on the NSE platform. In view of the same,
+Exchange has revised the following documents:
+
+Market Participant            Application Type  Application Type
+
+Trading Member                In-House/Vendor   Auditor Certificate (Annexure III)
+Trading Member                application
+                              Availing ASP      1. TM enrollment form (Annexure VI)
+Empanelled Vendor             facility          2. User ID application form (Annexure VIII)
+                                                1. Auditor Certificate (Annexure B2)
+Application Service Provider  -                 2.Application for Empanelment as Vendor
+(ASP)                                           (Annexure B)
+                              -                 1. Application for Empanelment as Application
+                                                Service Provider (Annexure G)
+                                                2. Auditor Certificate (Annexure 3)
+
+Market participants can apply for NNF registration as per Exchange circular no. NSE/INVG/73992 dated
+April 30, 2026, along with the revised documents/formats. (Annexures attached for ready reference).
+
+All Market Participants are required to abide by Exchange circular NSE/INVG/73992 dated April 30, 2026,
+and the rules/regulations as communicated by the Exchange/SEBI/Regulatory Authority from time to time
+in this regard.
+National Stock Exchange of India Limited
+
+This circular will be effective from May 18, 2026
+For and on behalf of
+National Stock Exchange of India Limited
+
+Manish Deo
+Associate Vice President
+
+Toll Free No              Email id
+1800-266-0050 (Option 3)
+                          nnfreg_support@nse.co.in
+
+                                                    Page 2 of 2
+

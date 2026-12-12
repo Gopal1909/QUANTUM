@@ -1,0 +1,11 @@
+{
+  "command": "py -3.11 C:/Users/prani/AppData/Local/hermes/skills/research/grounded-citations/scripts/sources.py --ledger D:/Hermes/quantum/docs/compliance-sources.json verify D:/Hermes/quantum/COMPLIANCE.md --evidence",
+  "verification_date": "2026-11-06",
+  "timezone": "Asia/Kolkata (UTC+05:30)",
+  "result": {
+    "output": "info: stats: 70 prose sentence(s), 16 with declared provenance (23%) — 16 cited, 0 marked [unverified] (a sentence may be both); 34 distinct source(s) cited, 35 in ledger (34 with evidence quotes)\r\nwarn: registered in the ledger but not cited in this draft: [7]\r\ncitations OK",
+    "exit_code": 0,
+    "error": null
+  },
+  "interpretation": "Pass validates citation IDs/URLs and attached verbatim evidence only, not legal applicability. Source 7 intentionally uncited: unreliable earlier fetch; IDs not renumbered."
+}

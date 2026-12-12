@@ -1,0 +1,62 @@
+ANNEXURE B
+APPLICATION FOR EMPANELMENT AS VENDOR
+(to be executed on letter head of the software vendor)
+Application for empanelment for:
+(strike-out whatever not applicable)Computer to Computer Link (CTCL)/ Internet Based Trading (IBT)/ Direct Market Access (DMA)/ Securities Trading using Wireless Technology (STWT)/ Smart Order Routing (SOR)/ Algorithmic Trading (AT), 
+ 
+
+
+Segment: 
+(strike-out whatever not applicable)
+CAPITAL MARKET / FUTURES & OPTIONS / CURRENCY DERIVATIVES/ COMMODITY DERIVATIVES / ELECTRONIC GOLD RECEIPTS (EGR)
+
+BASIC DETAILS:
+Name of the Vendor :
+Registered Address:
+Telephone No.:
+Email Id.:
+Name(s) & Designation of Authorised Signatory:
+Telephone No. of Authorised Signatory:
+Correspondence Address:
+Telephone No.:
+Email Id.:
+
+ORGANISATION DETAILS
+Organisational structure:To be enclosed
+Total Staff:Directors
+Technical Staff:Hardware 
+Software
+Support
+Others
+
+No. of offices across the country 
+(Complete details to be enclosed)
+
+
+FINANCIAL DETAILS
+Details of promoters and their background:To be enclosed
+No. of years in the IT Business:
+IT Turnover for last five years:
+(Complete details including balance sheets to be enclosed)
+
+Complete details of ISO Certification:
+
+TECHNICAL DETAILS
+Complete details of infrastructure available (as below) within the organisation: To be enclosed
+Hardware:
+Software: 
+Communication / Networking:
+Complete details of Projects implemented along with References:
+
+SOLUTION DETAILS:
+Complete details of Proposed Solution along with Platforms used etc.: 
+(Comprehensive write-up and network diagram to be provided)
+
+Proposed Price (indicative per user & site license fee) of providing the Solution to NSEIL Trading Members
+(Give details)
+
+Price for Workgroup edition attached
+We certify that all the statements are true and correct to the best of our knowledge. We undertake to ensure continuous compliance with the requirements of the Exchange, DoT policy and regulations with regard to levels of encryption, etc. and SEBI directives and other statutory requirements etc. in this regard, as may be issued from time to time.
+Signed sealed and delivered by the Authorised representative of the Vendor
+Date
+Place:

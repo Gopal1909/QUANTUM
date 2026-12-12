@@ -1,0 +1,138 @@
+National Stock Exchange of India Limited
+
+       Circular
+
+Department: INVESTIGATION DEPARTMENT  Date: September 19, 2025
+Download Ref No: NSE/INVG/70309
+Circular Ref. No: 733/2025
+
+All Market Participants,
+
+Sub: Corrigendum to “Safer participation of Retail investors in Algorithmic trading – Detailed
+Operational Modalities” – Update
+
+This is with reference to SEBI circular SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/0000013 dated
+February 04, 2025 on ‘Safer participation of retail investors in Algorithmic trading’, Exchange circulars
+NSE/INVG/67858 dated May 05, 2025 (Implementation standards for safer participation of retail investors
+in Algorithmic trading), NSE/INVG/69255 dated July 22, 2025 (Safer participation of Retail investors in
+Algorithmic trading – Detailed Operational Modalities) and NSE/INVG/69289 dated July 24, 2025
+(Corrigendum to “Safer participation of Retail investors in Algorithmic trading – Detailed Operational
+Modalities” – Update).
+
+It is hereby notified that the following sections of the NSE circular NSE/INVG/69255 dated July 22, 2025
+shall stand revised and these paras shall be read as under:
+
+1. Annexure I of NSE circular NSE/INVG/69255 dated July 22, 2025 - Para 2.1 Revised Identification
+         for first 12-digits of NNF ID – point 5 of the table to be read as “Client Direct API (Facility provided
+         by TM to Clients to send order messages through API/ Member Frontend/Internet or Mobile based
+         applications, other than the above options)”
+
+2. Annexure I of NSE circular NSE/INVG/69255 dated July 22, 2025 - 2.4.1. 1st level category (Front
+         end) – To be read as “2.4.1.1 Client Direct API (Clients other than DMA clients without TM front end
+         with all order attributes like Direct API) / Member Frontend for Retail Algo (IBT and STWT)”
+
+3. Annexure I of NSE circular NSE/INVG/69255 dated July 22, 2025 - 6.2.1 Submission of
+         Empanelment Undertaking as per format provided in Annexure 1 –
+National Stock Exchange of India Limited
+
+          3.1. Para 8 of the Undertaking contained in Annexure 1 shall be read as “I/We undertake that
+                      the Product design shall be compatible with NSEIL’s trading system in order to use only the
+                      specified messages given by NSEIL and shall consider all the structures defined by NSEIL
+                      from time to time. I/We shall ensure that the Product shall be compatible with basic
+                      functionalities as required by NSEIL and to any changes thereof. Further, I/We shall ensure
+                      that any customization requirement of the Trading Members shall be in line with NSEIL
+                      requirements. It is further clarified that Algo Providers do not interface with NSEIL’s trading
+                      system directly, but only through the APIs made available by Trading Members. Accordingly,
+                      the Algo Provider’s compliance with NSEIL requirements shall be limited to the functionality
+                      and controls permitted by such Trading Member APIs.”
+
+          3.2. Para 9 of the undertaking contained in Annexure 1 shall be read as “I/We undertake that
+                      the Product developed by me / us shall be at all times similar to that of the specifications of
+                      National Exchange for Automated Trading (NEAT) or any other Exchange provided software
+                      including any upgrades stipulated by NSEIL, from time to time. However, I/ we shall ensure
+                      that such Product developed by us shall be distinctly identifiable from NEAT or any other
+                      Exchange provided software. It is further clarified that Algo Providers do not develop
+                      products by directly interfacing with NEAT or any Exchange-provided software. Such
+                      products operate solely through the APIs made available by Trading Members, and their
+                      functionality is limited to what is permitted by such APIs. Accordingly, the Algo Provider shall
+                      regularly seek guidance from the Trading Member to align its product with the specifications
+                      of NEAT or other Exchange software.”
+
+          3.3. Para 13 of the undertaking contained in Annexure 1 shall be read as “I / We shall ensure
+                      that the Product shall be developed so as to generate the following from the system for the
+                      purpose of verification during the inspection:
+                       i. Number of users hooked on to the network. including privileges to each user.
+                      ii. All the systems logs and audit trails of the user and the Trading Member.
+                      iii. Provision for entering complementary dummy orders.”
+
+          3.4. Para 41 of the undertaking contained in Annexure 1 shall be read as “If any obligation is
+                      cast unto NSEIL by any court of competent jurisdiction to pay or deposit any interim amount
+                      pending final disposal of any matter pertaining to the above mentioned adverse actions,
+                      claims or demands, I/ We shall promptly (without any delay or demur) pay such interim
+                      amount to NSEIL, provided it does not exceed the average annual revenue generated of Algo
+
+                                                                                                                                                                Page 2 of 4
+National Stock Exchange of India Limited
+
+                      business by us in the last three (3) completed and audited financial years from the suite of
+                      products registered by NSEIL. In the event of any higher amount being ordered to be paid or
+                      deposited, then the same would be mutually discussed and appropriate amount agreed
+                      upon for payment to NSEIL.”
+
+ 4. Annexure I of NSE circular NSE/INVG/69255 dated July 22, 2025 - 6.2.2 Criteria for empanelment
+          as per details provided in Annexure 2
+          4.1. Point 6. of Annexure 2 (Criteria for Empanelment of “Algo Provider”) to be read as “Criteria
+                      related to ISO certification (New) - 27001:2022 (SEBI circular SEBI/HO/ ITD-
+                      1/ITD_CSC_EXT/P/CIR/2024/113 dated 20 August 2024). However, the empanelment will
+                      be a provisional empanelment subject to completion of the ISO certification within 3 months
+                      from the date of empanelment with the exchange.”
+
+          4.2. Point 13. of Annexure 2 (Criteria for Empanelment of “Algo Provider”) to be read as
+                      “Declaration of any cyber / adverse technical incident for the previous 3 years, (half yearly)
+                      VAPT reports covering assessment of the Application, APIs, Infrastructure along with
+                      Closure report (ATR) from CERT-In empanelled auditor (SEBI circular SEBI/HO/ ITD-
+                      1/ITD_CSC_EXT/P/CIR/2024/113 dated 20 August 2024)”
+
+ 5. Annexure I of NSE circular NSE/INVG/69255 dated July 22, 2025 - 6.2.3 Submission of
+          Empanelment application as per format provided in Annexure 3
+          5.1. Point 3. FINANCIAL DETAILS of Annexure 3 to be read as
+                       “Financial Details of applicant/proprietor (CA/CS certified net worth certificate to be
+                       enclosed)
+                       Details of promoters and their background: To be enclosed
+                       No. of years in the Fintech Business:
+                       Fintech Business Turnover for last five years:
+                       (Complete details including balance sheets to be enclosed)
+                       Complete details of ISO Certification:”
+
+ 6. Annexure I of NSE circular NSE/INVG/69255 dated July 22, 2025 - Auditor’s Certificate as per
+          format provided in Annexure 4
+          6.1. The para stands deleted from the declaration is “I hereby confirm, Algo Provider has
+                      complied with the requirement of Exchange Circular NSE/INSP/53939 dated October 03,
+                      2022, and other circulars issued from time to time on "Display of Brokerage, Statutory &
+                      Regulatory Levies to the investors" to prominently display the details of brokerage/charges
+
+                                                                                                                                                                Page 3 of 4
+National Stock Exchange of India Limited
+
+                      to be levied for each order to the investor on the “Order placement window/screen” on their
+                      trading applications prior to placement of order.”
+
+The following revised Annexures of Annexure I have been attached for reference.
+1. Annexure 1
+2. Annexure 2
+3. Annexure 3
+4. Annexure 4
+
+Market Participants are requested to take note of the above and comply.
+
+For and on behalf of
+National Stock Exchange of India Limited
+
+Manish Deo
+Associate Vice President
+
+Toll Free No   Email id
+1800-266-0050  invg@nse.co.in
+
+                               Page 4 of 4
+

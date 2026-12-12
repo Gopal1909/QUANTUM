@@ -1,0 +1,9 @@
+# 5D-A BSM numerical review
+
+First independent pricing review **FAIL** on a carry-precision blocker despite 115 scoped tests and broad random/quadrature checks passing. Separately computing `rate*time` and `dividend*time` can round both products to the same number. For S=K=1e16, T=3, r=nextafter(0.1,+inf), q=0.1, sigma=0, price and lower bound returned zero instead of the 100-digit exact-float Decimal reference **0.3084275421235063**. Tiny-volatility call/put parity also failed.
+
+Parent reproduced two failing regressions (S=100 and S=1e16), then computed the carry difference/product exactly from binary inputs using Fraction before one float rounding. This preserves representable adjacent-rate differences without relying on platform FMA availability or changing the documented binary64 output domain.
+
+Actual combined command after repair: pricing, carry regression and CLI **117 passed in 2.95s**; scoped Ruff clean and formatting applied. Bounded independent re-review **PASS**: 117 tests in 3.05s, plus 96 independent exact-carry, 100-digit Decimal, tiny-volatility parity, ordinary-price and payoff-quadrature checks. Largest additional-check relative error approximately 9.99e-15. Parent accepts 5D-A under documented binary64 limits and the separately approved contract/provider boundary. 5D-B started afterward.
+
+Initial reviewer independently checked 238 quadrature prices, 259 domain/degeneracy assertions and 20000 randomized nonnegative/bound checks. Extreme-tail relative discrepancies up to 9.33e-8 were disclosed as numeric sensitivity, not a separate defect because universal accuracy was not claimed. Underflow-to-zero, subnormal accuracy limitations, explicit overflow/unresolved-tail refusal and negative carry-related time values remain documented. Theoretical prices are not executable quotes or arbitrage signals.

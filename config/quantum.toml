@@ -1,0 +1,7 @@
+# Only RESEARCH, BACKTEST and PAPER are accepted. LIVE is not implemented.
+mode = "RESEARCH"
+timezone = "Asia/Kolkata"
+initial_cash = 1000000
+random_seed = 42
+data_root = "data/processed"
+artifact_root = "artifacts"

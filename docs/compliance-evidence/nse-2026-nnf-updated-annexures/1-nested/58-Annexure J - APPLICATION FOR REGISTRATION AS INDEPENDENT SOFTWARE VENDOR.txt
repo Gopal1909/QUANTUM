@@ -1,0 +1,53 @@
+ANNEXURE-J
+APPLICATION FOR REGISTRATION AS INDEPENDENT SOFTWARE VENDOR (ISV)
+(To be executed on letter head of the ISV)
+BASIC DETAILS
+Name of the ISV :
+Registered Address :
+Country of Incorporation :
+Telephone No. :
+Email id:
+Name(s) & Designation of Authorized Signatory :
+Telephone No. of Authorized Signatory :
+Correspondence Address :
+Telephone No. :
+Email id. :
+Segments for which applying as an ISV: CM / F&O
+ORGANISATION DETAILS
+Organizational structure : To be enclosed
+Total Staff :
+Directors:
+Technical Staff :
+Hardware
+Software
+Support
+Others
+FINANCIAL DETAILS
+Details of promoters and their background :
+(To be enclosed)
+No. of years in the IT Business :
+IT Turnover for last five years :
+(Complete details including balance sheets to be enclosed)
+Complete details ISO Certification for IT activity, if any :
+
+TECHNICAL DETAILS
+Complete details of infrastructure available (as below) within the organization:
+Hardware :
+Software : To be enclosed
+Communication / Networking :
+Complete details of Projects implemented along with References :
+SOLUTION DETAILS
+Solution Details :
+Name and Reference of Exchange (NSE) trading members where solution is implemented :
+RELATIONSHIP WITH OTHER EXCHANGES
+Name of the Exchange(s) :
+Nature of Relationship :
+Details regarding Trading Solution Provided :
+RELATIONSHIP WITH INDIAN SOFTWARE COMPANIES
+Name of the Software Company :
+Nature of Relationship :
+Start date / year of Relationship :
+We certify that all the statements are true and correct to the best of our knowledge. We undertake to ensure continuous compliance with the requirements of the Exchange, DoT policy and regulations with regard to levels of encryption, etc and SEBI / RBI directives and other statutory requirements etc. in this regard, as may be issued from time to time. We further state that there is no conflict of interest with the business of the Exchange.
+Signed sealed and delivered by the Authorized representative of the ISV
+Date :
+Place :

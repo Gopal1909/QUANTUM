@@ -1,0 +1,36 @@
+
+Annexure 4
+
+No Change Letter
+(On the letter head of ASP)
+Date :
+To,
+Investigation Department
+National Stock Exchange of India Ltd
+9th Floor , Adani Inspire BKC Main Road , G Block ,
+Bandra-Kurla Complex
+Bandra (East)
+Mumbai – 400051
+
+Dear Sir / Madam,
+
+This product has already been registered by the Exchange <Product name_____________> <Version__________> (Existing Product/Previous approved product details to be provided here) under Windows / Linux.
+
+There is no change in the feature / functionalities / strategy logic/ Order management system/ Risk management checks and algorithm logic/broadcast handler of software.
+
+Product name: ______________________(New Product Details)
+Version: __________________________(New Product Details)
+Windows / Linux: _______________________________
+Segment: _____________________________________
+
+
+Yours faithfully,
+
+
+Signature
+Name, Designation and official e-mail id of the person signing
+
+
+In case of an Individual, the application has to be signed by the said individual
+In case of a firm, the application has to be signed by a partner
+In case of a corporate, the application has to be signed by the Director

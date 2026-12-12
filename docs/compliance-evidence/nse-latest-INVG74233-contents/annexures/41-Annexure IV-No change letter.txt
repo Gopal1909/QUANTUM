@@ -1,0 +1,30 @@
+Annexure IV
+
+No Change Letter
+(On the letter head of member)
+
+Date:
+To,
+Investigation Department
+National Stock Exchange of India Ltd
+9th Floor , Adani Inspire BKC Main Road , G Block ,
+Bandra-Kurla Complex
+Bandra (East)
+Mumbai – 400051
+
+Dear Sir / Madam,
+
+This product has already been registered by the Exchange with ENIT Request No_____________.
+
+There is no change in the feature / functionalities / strategy logic/ Order management system/ Risk management checks and algorithm logic/broadcast handler of software.
+
+Product name: ______________________(New Product Details)
+Version: __________________________(New Product Details)
+Segment: _________________________
+
+
+Yours faithfully,
+
+
+Signature
+Name and Designation of the person signing

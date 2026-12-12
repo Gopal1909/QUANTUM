@@ -1,0 +1,57 @@
+Annexure– XIV
+
+UNDERTAKING FOR AVAILING SMART ORDER ROUTING FACILITY
+
+(Note:  Document to be stamped for Rs.500/- or the value prevailing in your State, whichever is higher. Please execute document on non-judicial stamp paper/s or on paper franked from Stamp Office/authorized banks)
+
+I / We ______________________________________, an individual / a firm registered under the Indian Partnership Act, 1932 / an Limited Liability Partnership under Limited Liability Partnership Act 2008 /a Company / body corporate incorporated under the Companies Act of 2013, and residing at / having our registered office/ principle place of business at _________________________________________ (hereinafter referred to as the ‘Undersigned’ which expression shall unless repugnant to the context include his / its successors, assigns and legal representatives) give this UNDERTAKING on this the _____ day of ___________ 20    at _____________ IN FAVOUR of National Stock Exchange of India Limited, a company incorporated under the Companies Act of 2013 and having its registered office at Exchange Plaza, Bandra-Kurla Complex, Bandra (East), Mumbai 400 051 (hereinafter referred to as ‘NSEIL’ which expression shall unless repugnant to the context include its successors, assigns and legal representatives)
+
+WHEREAS, NSEIL, has prescribed the SMART ORDER ROUTING FACILITY which allows the trading member’s trading engines to systematically choose the best execution destination based on factors viz. price, costs, speed, likelihood of execution and settlement, size, nature or any other consideration relevant to the execution of the order as may be approved by NSEIL from time to time.
+
+NOW THEREFORE IN CONSIDERATION OF my / our application to NSEIL for approval for availing the SMART ORDER ROUTING FACILITY. I / We hereby IRREVOCABLY AND UNCONDITIONALLY UNDERTAKE and agree to abide by and be bound by the following terms and conditions: -
+
+The SMART ORDER ROUTING shall route orders in a neutral manner.
+That I / We shall execute Member Client agreement which will clearly prescribe the features of SMART ORDER ROUTING facility and the possible risks, rights, responsibilities and liabilities associated with SMART ORDER ROUTING Facility.
+That I / We shall formulate best execution policy and communicate the same to my clients.
+That I / We shall notify to my / our clients if any material changes are made in best execution policy. Such Changes shall be preceded by a notice of 15 days.
+That I / We shall ensure that our best execution policy at all times shall be in compliance with best execution guidelines prescribed by the Exchange / SEBI from time to time.
+That I / We shall carry out changes to the SMART ORDER ROUTING software only after getting a specific prior approval of the NSEIL in this regard.
+That I / We shall ensure that all orders pertaining to SMART ORDER ROUTING facility would only be routed through the platform of respective recognized stock exchanges. I / We shall ensure that all orders entered into the SMART ORDER routing system are offered to the market for matching and no cross trades are generated.
+That I / We shall maintain logs of all the activities to facilitate audit trail and shall also maintain records of orders, trades and data points for the basis of decision.
+In case wherein client does not want to use SMART ORDER ROUTING facility for a particular order, the same shall be well documented by me / us.
+That I / We shall carry out periodic system audit of the SMART ORDER ROUTING facility as may be specified by the Exchange from time to time and a Certificate in this regard shall be submitted to the Exchange.
+That I / We shall carry out appropriate validation of all risk parameters before the orders are placed in the SMART ORDER ROUTING system.
+That I / We shall ensure that alternative mode of trading system is available in case of failure of SMART ORDER ROUTING facility and I / We agree to bring the same to the notice of client.
+That I / We shall ensure that the server which is routing orders placed through SMART ORDER ROUTING system to the exchange trading system is located in India.
+That I / We shall co-operate with the Exchange to resolve Investor grievance if any, received with regard to SMART ORDER ROUTING. Further, in case of any disputes or complaints, I / We shall share necessary data as and when required in order to facilitate necessary examination.
+That I / We agree that NSEIL decision with respect to SMART ORDER Routing facility will be binding on me / us and I / We hereby agree not to dispute the same.
+That I / We agree that NSEIL approval with respect to SMART ORDER Routing system shall be specific with respect to recognized Stock Exchange(s) and I / We hereby agree that in case of any addition of recognized Stock Exchange(s) I / We shall be required to get a separate specific approval.
+That I / We shall abide by all other obligations which are applicable to me / us as per rules, regulations, guidelines and circulars in force from time to time.
+
+IN WITNESS WHEREOF this Undertaking is executed by the undersigned on the day, month, year and the place first mentioned above.
+
+(*I / We or me/us or my / our delete whatever is inapplicable)
+     
+SIGNED and DELIVERED by the within named        )
+
+_________________, *for and on behalf of               )
+
+_____________________________
+
+In the presence of Witnesses                                     )
+
+1.     ___________________ (Name & Address)    ) ………………………….
+
+
+2.     ___________________ (Name & Address)     )………………………….
+
+
+
+ANNEXURE – INSTRUCTIONS FOR UNDERTAKING
+
+The Undertaking is to be executed on a non-judicial stamp paper / franking worth Rs.500/- if executed in State of Maharashtra. If this Undertaking is executed outside the State of Maharashtra, then it must be executed on a non-judicial stamp paper stamped in accordance to the duty as payable in the place of execution or on a non-judicial stamp paper worth Rs. 500/- whichever is higher.
+Further this Undertaking (including all annexures / schedules) has to be notarized before a Notary Public. 
+All the pages of this Undertaking (including all annexures / schedules) have to be signed in full. The persons signing should also sign in full at all places in the Undertaking where anything has been hand-written / any corrections have been made. 
+If the Trading Member is an individual, then the Undertaking has to be signed by the individual Trading Member himself. 
+If the Trading member is a firm, then ALL the partners are required to sign this Undertaking. 
+If the Trading Member is a corporate, then the Undertaking has to be signed by the Managing Director or any two Directors of the company named as an authorized signatories of the company. If the Trading Member is a corporate, the Undertaking has to be accompanied with a certified copy of the resolution of the Board of Directors of the company authorizing the person(s) executing the undertaking to do so. The Common Seal of the company has to be affixed by the company on this Undertaking in the presence of such persons as authorized by the Articles of Association of the company. The Board Resolution should clearly state that the affixation of common seal shall be made in the presence of such persons as authorized by the Articles of Association of the company and should also clearly state the names of such persons. The above persons should sign the undertaking as a token of their presence when the common seal is affixed.

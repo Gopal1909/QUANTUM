@@ -1,0 +1,67 @@
+[
+  {
+    "slug": "sebi-2025-02-04-retail-algo",
+    "url": "https://www.sebi.gov.in/sebi_data/attachdocs/feb-2025/1738665456458.pdf",
+    "title": "SEBI — Safer participation of retail investors in Algorithmic trading (4 February 2025)",
+    "evidence": "D:/Hermes/quantum/docs/compliance-evidence/sebi-2025-02-04-retail-algo.txt",
+    "returned_url": "https://www.sebi.gov.in/",
+    "content_chars": 10683,
+    "registration": {
+      "output": "[1] https://www.sebi.gov.in/sebi_data/attachdocs/feb-2025/1738665456458.pdf",
+      "exit_code": 0,
+      "error": null
+    }
+  },
+  {
+    "slug": "sebi-2025-09-30-extension",
+    "url": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2025/1759232056254.pdf",
+    "title": "SEBI — Extension of timeline for implementation (30 September 2025)",
+    "evidence": "D:/Hermes/quantum/docs/compliance-evidence/sebi-2025-09-30-extension.txt",
+    "returned_url": "https://www.sebi.gov.in/",
+    "content_chars": 4438,
+    "registration": {
+      "output": "[2] https://www.sebi.gov.in/sebi_data/attachdocs/sep-2025/1759232056254.pdf",
+      "exit_code": 0,
+      "error": null
+    }
+  },
+  {
+    "slug": "sebi-2025-04-01-extension",
+    "url": "https://www.sebi.gov.in/sebi_data/attachdocs/apr-2025/1743506236509.pdf",
+    "title": "SEBI — Extension of timeline for formulation of implementation standards (1 April 2025)",
+    "evidence": "D:/Hermes/quantum/docs/compliance-evidence/sebi-2025-04-01-extension.txt",
+    "returned_url": "https://www.sebi.gov.in/",
+    "content_chars": 2203,
+    "registration": {
+      "output": "[3] https://www.sebi.gov.in/sebi_data/attachdocs/apr-2025/1743506236509.pdf",
+      "exit_code": 0,
+      "error": null
+    }
+  },
+  {
+    "slug": "sebi-2025-07-29-extension",
+    "url": "https://www.sebi.gov.in/sebi_data/attachdocs/jul-2025/1753786452703.pdf",
+    "title": "SEBI — Extension of timeline for implementation (29 July 2025)",
+    "evidence": "D:/Hermes/quantum/docs/compliance-evidence/sebi-2025-07-29-extension.txt",
+    "returned_url": "https://www.sebi.gov.in/",
+    "content_chars": 2020,
+    "registration": {
+      "output": "[4] https://www.sebi.gov.in/sebi_data/attachdocs/jul-2025/1753786452703.pdf",
+      "exit_code": 0,
+      "error": null
+    }
+  },
+  {
+    "slug": "nse-2025-11-03-faq",
+    "url": "https://nsearchives.nseindia.com/web/sites/default/files/inline-files/FAQ_Retail_Algo_03112025_NSE.pdf",
+    "title": "NSE — FAQs: Safer participation of retail investors in Algorithmic trading (3 November 2025 file)",
+    "evidence": "D:/Hermes/quantum/docs/compliance-evidence/nse-2025-11-03-faq.txt",
+    "returned_url": "https://nsearchives.nseindia.com/web/sites/default/files/inline-files/FAQ_Retail_Algo_03112025_NSE.pdf",
+    "content_chars": 6756,
+    "registration": {
+      "output": "[5] https://nsearchives.nseindia.com/web/sites/default/files/inline-files/FAQ_Retail_Algo_03112025_NSE.pdf",
+      "exit_code": 0,
+      "error": null
+    }
+  }
+]

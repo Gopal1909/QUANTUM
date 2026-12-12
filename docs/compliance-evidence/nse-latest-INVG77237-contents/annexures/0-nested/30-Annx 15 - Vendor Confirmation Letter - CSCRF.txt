@@ -1,0 +1,33 @@
+Annexure 15
+Vendor Confirmation Letter - CSCRF
+(On the letterhead of the vendor)
+To,The Investigation DepartmentNational Stock Exchange of India Ltd (NSE)Mumbai
+Subject: Vendor Confirmation regarding compliance with requirements specified in the Cyber Security and Cyber Resilience Framework (CSCRF) of SEBI 
+Dear Sir/Madam,
+With reference to NSE circular no. NSE/INVG/76131 dated September 02, 2026 regarding the Standardisation Testing & Quality Certification (STQC) and other compliance requirements for software vendors as per the Cyber Security and Cyber Resilience Framework (CSCRF) of SEBI. 
+We, [Vendor Name], having our registered office at [address], are the Software Vendor of below mentioned application/s, being deployed/used by [Trading Member M/s. ___________ & TM Code] for its trading operations.
+With reference to the above-mentioned NSE Circular and the requirements applicable to software registration, we hereby confirm as follows:
+Software DetailsThe software/application proposed to be deployed by the Member is:
+Application Name:
+Version Number: 
+Segment:
+Release Date:
+Software Type: CTCL/IBT/STWT/AT/API
+Validation of Minimum Requirements:
+We have validated the minimum software and hardware requirements prescribed/recommended by us for the above application and confirm that the requirements have been met by the Trading Member in the environment where the application is being deployed.
+Baseline Configuration Requirements:
+We confirm that the relevant baseline configuration requirements, including operating system, database, middleware, application dependencies, network configuration and other technical prerequisites applicable to the deployed version, have been verified and found compliant with the requirements specified by us. We shall support only up-to-date, stable, and activity maintained software versions and ensure compatibility with software and components supported by the respective original equipment manufacturers (OEMs).
+Security Patch Levels
+We have verified the applicable security patch levels of the software/hardware/operating-system components forming part of the deployment environment and confirm that the required security patches/updates, as applicable to the supported configuration, have been implemented.
+CompatibilityWe confirm that the deployed environment, including the relevant hardware, operating system, database, middleware and other dependencies, is compatible with the above-mentioned version of the application.
+Security and Vulnerability Requirements
+We confirm that the software version provided to the Member, identified by its product name and version number, is a supported version and complies with the organization’s approved technology and security standards. All applicable security updates and patches have been implemented, and all vulnerabilities identified during the internal Vulnerability Assessment and Penetration Testing (VAPT) have been remediated and formally closed, as applicable. We shall support only up-to-date, stable, and actively maintained software versions and ensure compatibility with software and components supported by the respective Original Equipment Manufacturers (OEMs).
+Change / Version Management
+Any subsequent major or minor version upgrades, material changes to the application architecture, or modifications impacting the aforementioned requirements shall be assessed for compatibility and compliance with applicable regulatory requirements prior to deployment. Appropriate Functional/ Sanity testing, and User Acceptance Testing (UAT) shall be conducted for all software releases, patches, fixes, and updates to ensure their stability, functionality, and compliance before being made available to members for deployment.
+I/We hereby confirm that, the above-mentioned software and version deployed at Trading member end comply with the applicable minimum software/hardware, baseline configuration and security patch levels requirements.
+
+Thanking you,
+For [Vendor Name]
+____________________________Name and Signature of Authorised signatory
+Designation:
+Date :

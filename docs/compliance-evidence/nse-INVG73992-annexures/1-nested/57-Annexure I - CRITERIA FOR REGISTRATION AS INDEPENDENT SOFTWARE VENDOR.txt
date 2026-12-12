@@ -1,0 +1,16 @@
+ANNEXURE-I
+CRITERIA FOR REGISTRATION AS INDEPENDENT SOFTWARE VENDOR
+1. Back-ground of the ISV:
+• Suitable organization structure, promoters and their background. Details of affiliation with other entities like brokers / sub-brokers etc. including beneficial interests held by / in such brokers /sub-brokers etc.
+• A record in project implementation along with good reference sites desirable.
+• ISO / CMM certification for IT activity desirable
+2. Should have adequate infrastructure in terms of:
+• Hardware & software facilities available
+• Communication & networking facilities within the organization
+• General office facilities in terms of office space and infrastructure
+• Total staff
+3. Should have required skills within the organization (can be a value added reseller and must have
+necessary system integration and porting skills)
+4. Should have sound platforms for the proposed solution
+5. Should have developed and implemented CTCL / Order Management Solution for connecting to
+exchanges internationally

@@ -1,0 +1,3354 @@
+CONSULTATION PAPER ON DRAFT CIRCULAR FOR TRADING SOFTWARE
+AND TECHNOLOGY AT STOCK EXCHANGES and DRAFT CONSOLIDATED
+CIRCULAR ON COMMON INFORMATION TECHNOLOGY (IT) RELATED
+PROVISIONS FOR MIIs – FOR PUBLIC COMMENTS
+
+Measures for Ease of Doing Business (EODB) for Market Infrastructure
+Institutions (MIIs) – Modifications to Master Circular for Stock Exchanges and
+Clearing Corporations (“MSECC”), Master Circular for Commodity Derivatives
+(“MCCD”) on Trading Software and Technology and to Master Circular for
+Depositories on Information Technology related provisions
+
+1. OBJECTIVE AND BACKGROUND
+   1.1 The Hon’ble Finance Minister in the budget announcements for FY 2023-24,
+          inter-alia, made an announcement to simplify, ease and reduce cost of
+          compliance for participants in the financial sector through a consultative
+          process.
+
+1.2 In order to align the process of review of Master Circulars with the budget
+       announcement, SEBI, inter-alia, prior to issuing a circular under the Acts or
+       regulations, generally, undertakes public consultation.
+
+1.3 Therefore, in compliance with the mandate and procedure envisaged in the
+       aforesaid budget announcement, towards facilitating ease of doing
+       business/compliance for stock exchanges, following Consultation Papers
+       (CPs) have been issued:
+
+1.3.1 CP on Measures for ease of doing business on Administration of
+
+Exchanges (with respect to Chapter 6 of MSECC and Chapter 13, 14,
+
+15 of MCCD) has been put up for public comments on October 08,
+
+2025. The link to access the aforesaid consultation paper is
+
+https://www.sebi.gov.in/reports-and-statistics/reports/oct-
+
+2025/consultation-paper-on-measures-for-ease-of-doing-business-on-
+
+administration-of-exchanges_97131.html
+
+1.3.2 CP on Measures for ease of doing business on Trading at Exchanges
+
+(with respect to Chapter 1 of MSECC and Chapters 1 and 3 of MCCD)
+
+has been put up for public comments on January 09, 2026. The link to
+
+access       the  aforesaid  consultation  paper                     is
+
+https://www.sebi.gov.in/reports-and-statistics/reports/jan-
+
+2026/consultation-paper-on-circular-for-trading-at-stock-exchanges-
+
+_99010.html
+
+                                                             Page 1 of 45
+       1.3.3 CP on Measures for ease of doing business on Exchange Traded
+                Derivatives (including Commodity Derivatives) has been put up for
+                public comments on May 14, 2026. The link to access the aforesaid
+                consultation paper is https://www.sebi.gov.in/reports-and-
+                statistics/reports/may-2026/consultation-paper-on-measures-for-ease-
+                of-doing-business-on-exchange-traded-derivatives-_101425.html
+
+1.4 It was proposed in the aforesaid Consultation Papers that the approach to
+       review shall broadly entail the below activities:
+       1.4.1 Chapter-wise review of Master Circular for Stock Exchanges and
+                Clearing Corporations dated December 30, 2024;
+       1.4.2 Entity-wise review of Master Circular, in terms of having a Master
+                Circular for Exchanges and separate Master Circular for Clearing
+                Corporations;
+       1.4.3 Merger of Master Circulars into a single set of directions for Stock
+                Exchanges and Commodity Derivatives exchanges.
+
+1.5 Accordingly, this Consultation Paper is fourth in the series of Consultation
+       Papers to be issued in this regard. This Consultation Paper is prepared
+       proposing changes in extant norms and devising:
+       1.5.1 a single consolidated circular on Chapter 2 (Trading Software and
+                Technology) for Exchanges.
+       1.5.2 One consolidated circular for MIIs (Exchanges, Clearing Corporations
+                and Depositories) w.r.t common IT related provisions on Annual
+                System Audit, Business Continuity Plan and Disaster Recovery
+                (BCPDR), Cyber Security and Cyber Resilience, Capacity Planning
+                and Advisories related to Technology.
+
+1.6 Accordingly, the objective of this consultation paper is to seek
+     comments/views/suggestions from public on the modifications to:
+       1.6.1 Chapter 2 (Trading Software and Technology) of MSECC dated
+                December 30, 2024, and
+       1.6.2 Chapter 16 (Trading Software and Technology) of MCCD dated August
+                04, 2023.
+
+       through, inter-alia, simplification of regulatory requirements, removal of
+       redundant provisions, discontinuation of duplication, in order to promote ease
+       of doing business (EODB) and reduce the compliance burden on exchanges.
+
+                                                                                                        Page 2 of 45
+Accordingly, this consultation paper is for combined guidelines for Stock
+Exchanges on the aforementioned Chapters and consolidated guidelines for
+MIIs on common IT related provisions and shall replace all the applicable
+provisions till February 28, 2026 in respect of Stock Exchanges (including
+Commodity Derivatives exchanges) and MIIs respectively.
+
+2. SUMMARY OF CHANGES SUGGESTED
+
+The current provisions, proposed changes and rationale for the changes are briefly
+
+mentioned as under:
+
+Sr Current Provisions     Proposal                            Rationale for change
+.
+N
+o.
+
+1. Paragraph 1.1.1 of It is proposed that both the Simplification       and
+
+Chapter 2 of MSECC provisions may be merged. Rationalization
+
+pertains             to
+
+application submitted
+
+to exchange for
+
+providing Internet
+
+Based Trading (IBT)
+
+Service.
+
+Paragraph
+
+1.1.2.7.3(d)         of
+
+Chapter 2 of MSECC
+
+pertains to similar
+
+provision for brokers
+
+to seek permission
+
+from      exchanges
+
+before
+
+commencement of
+
+IBT.
+
+2. Paragraph 1.1.2.1. of It is proposed that reference Rationalization
+
+Chapter 2 of MSECC        may be given to SEBI (Stock         This will avoid repetition of
+                          Brokers) Regulations, 2026 for      provisions for the same
+discusses net worth       net worth requirement.              requirement.
+
+requirement          for
+
+brokers to provide
+
+IBT.
+                               It is also proposed to remove
+
+                          the details of method of
+
+                          computation prescribed for net
+
+                          worth as the same is already
+
+                          covered in aforesaid
+
+                          regulations.
+
+                                                                        Page 3 of 45
+3. Paragraph 1.1.2.2.2 It is proposed that both the Simplification  and
+
+of Chapter 2 of provisions may be merged. Rationalization
+
+MSECC pertains to
+
+System Capacity and
+
+alternate
+
+arrangements of
+
+brokers in case of
+
+internet link failure.
+
+Paragraph 1.4.1.5 of
+
+Chapter 2 of MSECC
+
+pertains to similar
+
+provision specifying
+
+the capabilities of
+
+such           alternate
+
+arrangement.
+
+4. Paragraph 1.1.2.3 of It is proposed that these Rationalization: These
+
+Chapter 2 of MSECC paragraphs may be deleted provisions primarily pertain
+
+discusses details of from MSECC.  to brokers and are also
+
+broker             client         present in Master circular
+
+relationship w.r.t.               for stock brokers. Further,
+
+KYC, broker client                master circular for stock
+
+agreement, investor               brokers is also addressed
+
+information        and            to Exchanges i.e.
+
+order/trade                       obligation of the exchange
+
+confirmation and                  wrt to ensuring that
+
+handling complaints               brokers meet these criteria
+
+of investors.                     will remain intact. Hence,
+
+                                  removing these provisions
+
+                                  from MSECC.
+
+Paragraph 1.1.2.4 of
+
+Chapter 2 of MSECC
+
+pertains to Risk                  Further, w.r.t Broker client
+
+Management for                    agreement, the same has
+
+internet trading.                 been replaced by rights
+
+                                  and obligations document.
+
+Paragraphs 1.1.2.5.               W.r.t handling complaints
+and 1.1.2.6 of                    by investors, detailed
+Chapter 2 of MSECC                guidelines have also been
+pertain to contract               prescribed in SEBI circular
+notes and cross                   on Online Resolution of
+trades.                           Disputes (ODR) dated July
+                                  31, 2023.
+
+                                                                    Page 4 of 45
+5. Paragraph 1.1.2.7.1 It is proposed to update these Rationalization:
+
+of Chapter 2 of    provisions as under:              Provisions have been
+MSECC pertains to                                    updated to make them
+Network Security       1. Provision 1.1.2.7.1(ii)    principle based thus
+protocols.                  of first level password  avoiding hard coding of
+                            may be expanded to
+
+                   include phrase “with names of protocols etc.
+
+                   adequate security and such that continuous
+
+                   encryption features” modification may not be
+
+                   2. W.r.t.      provision needed in future. Further,
+                   1.1.2.7.1(v), instead of as suggested by MIIs,
+                   Secured Socket Level provision on suitable
+                   Security for server firewalls has been
+                                  through elaborated keeping in view
+                   access         phrase new technologies.
+
+                   internet,
+
+                   “strong and latest
+
+                   security/cryptographic            W.r.t advanced security
+                                                     products, as suggested by
+                   protocols” may be                 MIIs, products which are
+                                                     not currently relevant have
+                   added for server                  been removed.
+
+                   access         through
+
+                   internet.
+
+                   3. W.r.t.      provision
+
+                   1.1.2.7.1(vi)  on
+
+                   suitable       firewalls,
+
+                   following may be
+
+                   added:
+
+                   a. Practice of
+                       whitelisting of
+                       ports based on
+                       business
+                       usage to be
+                       implemented
+
+                   b. Network
+                       Segmentation
+                       between
+                       public-facing
+                       systems and
+                       core trading
+                       infrastructure
+
+                   c. Audit of firewall
+                       configuration,
+                       Web
+                       Application
+                       Firewall (WAF)
+                       and channel
+                       identification,
+                       Intrusion
+                       Detection/Prev
+                       ention Systems
+                       (IDS/IPS)
+
+                                                     Page 5 of 45
+                       4. W.r.t.       provision
+
+                       1.1.2.7.1(vii)  on
+
+                       advanced security
+
+                       products,
+
+                       microprocessor based
+
+                       SMART cards and
+
+                       details on second level
+
+                       passwords may be
+
+                       removed         and
+
+                       mandatory two factor
+
+                       authentication may be
+
+                       added in provision
+
+                       1.1.2.7.1(b)    on
+
+                       Dynamic passwords.
+
+6. Paragraph 1.2 of It is proposed to delete these Obsolescence
+
+Chapter 2 of MSECC     provisions.                    This section may be
+discusses provisions
+on Securities Trading                                 removed as Wireless
+through Wireless
+medium on Wireless                                    Application      Protocol
+Application Protocol
+(WAP) platform.                                       (WAP) is an obsolete
+
+                                                      technical standard for
+
+                                                      accessing information over
+
+                                                      a mobile cellular network.
+
+                                                      WAP was designed for
+
+                                                      early mobile internet
+
+                                                      access and offered limited
+
+                                                      bandwidth and slower
+
+                                                      speeds. As submitted by
+
+                                                      MIIs, all registrations are
+
+                                                      currently provided to
+
+                                                      brokers under section 1.3
+
+                                                      of Chapter 2 of the
+
+                                                      MSECC i.e. on "Securities
+
+                                                      Trading using Wireless
+
+                                                      Technology".
+
+                                                      As per submission of MIIs
+
+                                                      and considering that WAP
+
+                                                      is not used for modern,
+
+                                                      day-to-day web browsing,
+
+                                                      having been completely
+
+                                                      superseded by faster and
+
+                                                      more capable mobile
+
+                                                      technologies,    these
+
+                                                      provisions being obsolete,
+
+                                                      may be removed.
+
+7. Paragraph 1.3.1 of It is proposed that permission Rationalization   and
+
+Chapter 2 of MSECC for providing IBT services may Flexibility
+
+requires that brokers not be mandatory for providing
+
+                                                                      Page 6 of 45
+who provide Internet  STWT services provided that      MIIs have submitted that
+                      eligibility requirements as
+Based Trading (IBT)   applicable for IBT continue to   there  has         been
+                      be applicable for STWT
+shall be eligible to  providers.                       considerable
+
+provide Securities                                     advancement        in
+
+Trading  using                                         technology landscape
+
+Wireless Technology                                    since the provisions for
+
+(STWT).                                                STWT were introduced.
+
+                                                       Accordingly,       the
+
+                                                       prerequisite of having IBT
+
+                                                       registration prior to offering
+
+                                                       STWT          may  be
+
+                                                       discontinued       and
+
+                                                       Members shall be allowed
+
+                                                       to offer only STWT if
+
+                                                       required, as per their
+
+                                                       business requirements
+
+                                                       subject to fulfilment of all
+
+                                                       provisions by member as
+
+                                                       applicable for IBT i.e.
+
+                                                       Operational and System
+
+                                                       requirements, Network
+
+                                                       Security Protocol and
+
+                                                       interface standards, Client
+
+                                                       Broker Relationship, Risk
+
+                                                       Management etc. Hence,
+
+                                                       requirement of pre-IBT
+
+                                                       registration for STWT may
+
+                                                       be removed.
+
+8. Paragraph 1.3.3.8 of It is proposed to elaborate Rationalization       :
+
+Chapter 2 of MSECC these provisions and Updating provisions as per
+
+discusses provisions harmonize them with those in current
+
+on non-storage of Cybersecurity and Cyber requirements/standards.
+
+session login details Resilience  Framework
+
+for IBT and Securities (CSCRF) of SEBI as under:
+
+Trading  through “Sensitive personal/investor
+
+Wireless Technology authentication information
+(STWT).
+                      such as user IDs, passwords,
+
+                      keys, hashes, hard coded
+
+                      reference, session login
+
+                      details etc. shall not be
+
+                      stored/retained on devices
+
+                      used for internet based trading
+
+                      and securities trading using
+
+                      wireless technology.”
+
+9. Paragraphs 1.1 and It is proposed to remove Redundancy                 and
+
+1.3 pertain to Internet overlapping provisions on Simplification
+
+                                                                     Page 7 of 45
+based Trading (IBT)         STWT which are already        STWT can be provided by
+                            covered in IBT section.       an entity only when it
+and      Securities         Following paragraphs have     meets all the eligibility
+                            been deleted/merged:          criteria and other
+Trading  using                                            regulatory requirements as
+                                                          prescribed for providing
+Wireless Technology                                       IBT. Hence, those
+                                                          provisions which are
+respectively (STWT).        1. Paragraph 1.3.3.2 has      broadly covered in IBT
+                                                          section may not be
+                            been deleted and              reiterated in STWT
+                                                          section.
+                            additional provision
+
+                            has been merged in
+
+                            paragraph in 1.1.2.7.1
+
+                            on Network Security by
+
+                            adding a point –
+
+                            “Access       Control
+
+                            through use of
+
+                            biometric devices or
+
+                            other reliable means”.
+
+                            2. Paragraph 1.3.3.4 may
+                                be merged with
+                                paragraph 1.1.2.2.2 on
+                                System Capacity.
+
+                            3. Provision on Order
+
+                            Confirmation  in
+
+                            paragraph 1.3.3.7 may
+
+                            be deleted as already
+
+                            prescribed in Master
+
+                            Circular for Stock
+
+                            Brokers.
+
+                            4. Paragraph 1.3.3.9
+                                pertains to network
+                                security protocols and
+                                interface standards
+                                and may be merged
+                                with paragraph 1.1.2.7.
+
+                            5. Paragraph 1.3.3.12
+                                mandated in initial
+                                phase of adoption.
+                                Now it is widely
+                                adopted. Separate
+                                mandate may not be
+                                needed given there are
+                                other priority areas for
+                                IAPs. May be deleted.
+
+10. Paragraph 1.4.1.8 of    It is proposed that this      Rationalization:
+      Chapter 2 of MSECC    provision may be made
+      pertains to adequacy                                Given the extent to which
+                                                          IBT/STWT is being used in
+
+                                                          Page 8 of 45
+of back-up and                 mandatory instead of being         securities         market
+restore systems.               advisable.
+                                                                  presently, it may be
+
+                                                                  mandatory to keep
+
+                                                                  adequate back-up and
+
+                                                                  restore systems at
+
+                                                                  brokers’ end for the
+
+                                                                  purpose of business
+
+                                                                  continuity, preventing loss
+
+                                                                  of data etc.
+
+11. Paragraph 2.1 of           It is proposed to remove the       Simplification : This
+                               explanations w.r.t. advantages     explanation is generic in
+Chapter 2 of MSECC             offered by DMA from the            nature and may be
+                               Master Circular.                   removed.
+pertains to Direct
+
+Market       Access
+
+(DMA) Facility and its
+
+advantages.
+
+12. Paragraph 2.2.2.2 of       It is proposed that the period of  Consistency:
+      Chapter 2 of MSECC       retention of audit trail data
+      pertains to audit trail  may be linked to the SEBI          Maintenance of books of
+      data for DMA orders.     Stock Broker Regulations,
+                               2026.                              accounts and records and
+
+                                                                  period         of  such
+
+                                                                  maintenance have been
+
+                                                                  prescribed in Reg. 15 and
+
+                                                                  16 of the SEBI (Stock
+
+                                                                  Brokers) Regulations,
+
+                                                                  2026.
+
+13. Paragraph 2.2.2.7 of       It is proposed that additional     Ease of Doing Business
+                               certificate may not be required
+Chapter 2 of MSECC             to be submitted to the             System Audit report is
+                               exchange.
+pertains to system                                                being received by the
+
+audit of DMA                                                      stock              exchanges,
+
+systems      and                                                  additional certification may
+
+software to be carried                                            not be needed.
+
+out by broker and
+
+submission   of
+
+certificate in this
+
+regard to the
+
+exchange.
+
+14. Paragraph 2.2.3.1 of       It is proposed that DMA facility   Clarification      and
+      Chapter 2 of MSECC       can be extended to all
+      discusses provisions     category of clients.               Flexibility:
+      on category of
+      investors to whom        Accordingly, following line        At      present,   with
+      DMA facility can be      may be deleted:
+      extended.                                                   technological
+                               “Currently this facility is
+                               available for institutional        advancement, benefits
+                               clients.”
+                                                                  arising out of DMA may be
+
+                                                                  passed on to other
+
+                                                                  categories of clients.
+
+                                                                  However, extension of
+
+                                                                  such facility shall be
+
+                                                                  subject to the requisite
+
+                                                                                     Page 9 of 45
+                                                          RMS checks as applicable
+                                                          to respective categories of
+                                                          clients.
+
+                                                          Further, it is understood
+                                                          that exchanges have the
+                                                          flexibility to extend DMA
+                                                          facility to other client
+                                                          categories, however, as
+                                                          suggested by MIIs, for
+                                                          further clarity, the line
+                                                          "Currently this facility is
+                                                          available for institutional
+                                                          clients" is proposed to be
+                                                          removed.
+
+15. SEBI Circular dated   It is proposed to extend DMA    Ease of Doing Business
+                          facility for ETCDs to other
+May 10, 2023 has          categories of investors as      Considering the request of
+                          specified by exchanges from     MIIs and towards
+allowed DMA to SEBI       time to time.                   harmonizing the provisions
+                                                          of DMA facility for
+registered Foreign                                        commodity derivatives
+                                                          segment with those for
+Portfolio Investors                                       other segments, it has
+                                                          been proposed for
+(FPIs)         for                                        exchanges to specify from
+                                                          time to time the categories
+participating  in                                         of investors to whom the
+                                                          DMA facility can be
+Exchange Traded                                           extended for ETCDs, as is
+                                                          the present requirement
+Commodity                                                 for other segments.
+
+Derivatives (ETCDs)
+
+16. Paragraph 2.2.3.2 of  It is proposed to merge part A  Simplification   and
+                          and part B of Annexure I.
+Chapter 2 of MSECC                                        Rationalization
+
+discusses terms and                                       Common provisions have
+                                                          been retained and related
+conditions for trading                                    provisions have been
+                                                          merged.
+account opening
+
+process for the
+
+purpose of DMA.
+
+Such terms and
+
+conditions     are
+
+prescribed     in
+
+Annexure I of
+
+MSECC and are
+
+divided into two parts,
+
+part A pertains to the
+
+case wherein DMA
+
+                                                                          Page 10 of 45
+facility is used by the
+
+client whereas part B
+
+pertains to the case
+
+wherein DMA is used
+
+by the client through
+
+an        Investment
+
+Manager.
+
+17. Paragraph 2.2.7 of       It is proposed that the           Rationalization: These
+      Chapter 2 of MSECC     aforesaid paragraph may be        provisions primarily pertain
+      pertains to cross      deleted from MSECC.               to brokers and are also
+      trades.                                                  present in Master circular
+                                                               for stock brokers. Further,
+                                                               master circular for stock
+                                                               brokers is also addressed
+                                                               to Exchanges i.e.
+                                                               obligation of the exchange
+                                                               wrt to ensuring that
+                                                               brokers meet these criteria
+                                                               will remain intact. Hence,
+                                                               removing these provisions
+                                                               from MSECC.
+
+18. Paragraphs 2.2.4.1       It is proposed that investment    Ease of Doing Business
+      and 2.2.4.2 of         manager (IMs) may not
+      Chapter 2 of MSECC     necessarily be a SEBI             As per feedback received
+      pertain to use of DMA  registered entity. As a
+      facility by clients    necessary guardrail, following    from the market, domestic
+      through investment     has been added in Annexure I:
+      manager.                                                 institutions     have
+
+                                                               increasingly  adopted
+
+                                                               DMA, however adoption
+
+                             “The client shall ensure,         has been limited in case of
+
+Annexure 1 of                including through an              Foreign Portfolio Investors
+
+Chapter 2 of MSECC           agreement    with      the        (FPIs). It is understood
+
+pertains to terms and        investment         manager        that the mandatory
+
+conditions for use of        appointed by him/her that the     requirement of their IMs
+
+DMA facility by the          investment manager complies       being registered with SEBI
+
+client/client through        with the terms and conditions     has been an impediment
+
+an        investment         mentioned hereinabove. The        towards wider adoption of
+
+manager.                     client shall also initiate        DMA among FPIs.
+
+                             appropriate  independent
+
+                             action including legal action if
+
+                             required, against the             It may be noted that risk
+
+                             investment manager for            management provisions
+
+                             breach of the terms and           are agnostic to type of
+
+                             conditions notwithstanding        order i.e. DMA or non-
+
+                             any action to be taken by         DMA. With further
+
+                             Exchanges/the Board.”             advancement      of
+
+                                                               technology, surveillance
+
+                                                                             Page 11 of 45
+                              Also addition of words in italic  mechanism of exchanges
+                              in para 2.2.4.2 viz               has also improved over
+                                                                time. Further, non-SEBI
+                              “The exchange/ broker shall       registered IM can place
+                              ensure that proper audit trails   non-DMA orders on behalf
+                              are available to establish        of FPIs.
+                              identity of the ultimate client
+                              and their investment              In view of the above, as an
+                              managers at all times”            ease of doing business
+                                                                measure and to bring
+                                                                parity in the methods of
+                                                                order placement for DMA
+                                                                and non-DMA orders
+                                                                through IM, it has been
+                                                                proposed that it shall not
+                                                                be mandatory for IMs to be
+                                                                registered with SEBI for
+                                                                using DMA facility.
+
+                                                                However, given that the
+
+                                                                present          regulatory
+
+                                                                requirements cast certain
+
+                                                                responsibilities on the
+
+                                                                Investment       Manager,
+
+                                                                more specifically brought
+
+                                                                in Annexure I of Chapter 2
+
+                                                                of MSECC, it is important
+
+                                                                to clarify that the client is
+
+                                                                fully responsible for the
+
+                                                                actions of the authorized
+
+                                                                IMs. Hence, as a
+
+                                                                necessary guardrail, the
+
+                                                                provisions in previous
+
+                                                                column have been
+
+                                                                included.
+
+19. Paragraphs 3.1 to 3.3     It is proposed that paragraphs    Rationalization  and
+      of Chapter 2 of         3.1 to 3.4 may be deleted from
+      MSECC pertain to        MSECC                             Consistency:
+      Electronic Contract
+      Note.                                                     Provisions             in
+
+      Paragraph 3.4 of                                          paragraphs 3.1 to 3.3
+      Chapter 2 of MSECC
+      pertains to format for                                    These provisions pertain
+
+                                                                to broking operations and
+
+                                                                are already present in
+
+                                                                Master circular for brokers.
+
+                                                                Further, MIRSD has
+
+                                                                issued a subsequent
+
+                                                                circular SEBI | Dealings
+
+                                                                              Page 12 of 45
+issuance of electronic                                         between a client and a
+contract notes.
+                                                               stock broker - trading
+
+                                                               members    included
+
+                                                               elaborating on these
+
+                                                               provisions. Moreover,
+
+                                                               master circular for stock
+
+                                                               brokers is also addressed
+
+                                                               to Exchanges i.e.
+
+                                                               obligation of the exchange
+
+                                                               wrt to ensuring that
+
+                                                               brokers follow these
+
+                                                               provisions will remain
+
+                                                               intact. Hence, removing
+
+                                                               these provisions from
+
+                                                               MSECC.
+
+                                                               Provision in paragraph
+                                                               3.4
+
+                                                               As contract notes are
+                                                               issued by brokers, it would
+                                                               be rational to keep all the
+                                                               provisions in one place i.e.
+                                                               Master Circular for Stock
+                                                               Brokers which is also
+                                                               addressed to Exchanges.
+                                                               Hence, the provision in
+                                                               paragraph 3.4 may be
+                                                               incorporated in the
+                                                               aforesaid circular.
+
+20. Paragraph 5.1.2.2.3        It is proposed that instead of  Ease of Doing Business
+      of Chapter 2 of
+      MSECC pertains to        all user ids approved for Algo  Exchanges  have
+      improving efficacy of
+      the mock trading         trading, all approved           submitted that user ids are
+      sessions by ensuring
+      that all user ids        algorithms and related          for operational purpose.
+      approved for Algo
+      trading irrespective of  application        servers,     The primary purpose is to
+      the algorithm having
+      undergone change or      irrespective of the algorithm   test all the algorithm
+      not, shall participate
+      in the mock trading                                      strategies during the mock
+      sessions.
+                               having undergone change or      trading session. These
+
+                               not, shall be part of the mock  algorithm strategies may
+
+                               trading sessions.               be operated through one
+
+                                                               or multiple user ids
+
+                                                               approved for algorithm.
+
+                                                               Further, they have
+
+                                                               submitted  that
+
+                                                               participation of all the user-
+
+                                                               ids approved for algorithm
+
+                                                               trading in mock trading
+
+                                                               session is not feasible.
+
+                                                               Considering their request
+
+                                                               and as an ease of doing
+
+                                                               business measure, testing
+
+                                                               may be made mandatory
+
+                                                                          Page 13 of 45
+                                                            for all algorithm strategies
+
+                                                            and related application
+
+                                                            servers.
+
+21. Paragraph              It is proposed that the phrase   Rationalization
+                           “after market hours” may be
+5.1.2.2.5.2            of  removed.                         Considering      that
+
+Chapter 2 of MSECC                                          commodities segment is
+
+pertains to availability                                    live till 11:30/11:55 on
+
+of test environment                                         trading days, MIIs have
+
+for at least two hours                                      requested that the phrase
+
+                                                            "after market hours" may
+
+after market hours.                                         be removed.
+
+22. Paragraph              It is proposed that aforesaid    Relaxation
+                           summary report may be            This report was earlier
+5.1.2.2.5.5            of  submitted to SCOT instead of     submitted vide MDR which
+                           SEBI.                            has been discontinued.
+Chapter 2 of MSECC                                          Further, to reduce
+                                                            compliance burden on MII,
+pertains to submitting                                      the summary report may
+                                                            be submitted to SCOT
+summary report to                                           instead of SEBI for
+                                                            necessary action, if any.
+SEBI on participation
+
+of members in
+
+Simulated
+
+Environment.
+
+23. Paragraph 5.1.3 of     It is proposed to remove this    Rationalization
+                           provision from MSECC as the
+Chapter 2 of MSECC         obligation is on stock brokers.  Provision        primarily
+
+pertains to engaging                                        pertains to Stock
+
+system auditor by                                           Brokers/Trading Members
+
+stock brokers to                                            and is already part of
+
+examine reports of                                          Master Circular for Stock
+
+                                                            Brokers dated June 17,
+
+mock tests and UAT                                          2025 (para 60.2.2). Hence,
+
+in order to certify that                                    removing this provision
+
+tests          were                                         from MSECC.
+
+satisfactorily taken.
+
+24. Paragraph 5.1.6 of     It is proposed to add phrase     Rationalization
+                           ‘Enhanced Trading Interface’
+Chapter 2 of MSECC         as under:                        MIIs have submitted that
+
+pertains to pre-           “For pre-approval / periodic     IML and ETI are
+                           system audit of Computer-to-
+approval/periodic          Computer Link (“CTCL”) or        communication framework
+                           Intermediate Messaging Layer
+system audit of CTCL       (“IML”) or Enhanced Trading      of Exchange wherein IML
+                           Interface (ETI), IBT, DMA,
+or     Intermediate        STWT, SOR and AT, stock          is the older framework with
+                           brokers………..”
+                                                            its limitation and ETI being
+
+Messaging Layer                                             newer framework with
+
+(IML), IBT, DMA etc.                                        higher          capabilities.
+
+                                                            Accordingly, ETI may also
+
+                                                            be added along with IML in
+
+                                                            the provision.
+
+25. Paragraph 5.2 of       It is proposed that these        Redundancy       and
+                           provisions may be deleted
+Chapter 2 of MSECC         from MSECC and MCCD.             Simplification
+
+pertains to Standing                                        These provisions are
+
+Committee          and                                      overlapping with those in
+
+reporting instances of                                      paragraph 9 on Business
+
+hanging/slowdown/br                                         Continuity Plan and
+
+                                                                            Page 14 of 45
+eakdown etc. to this                                     Disaster Recovery in
+
+Committee           for                                  Chapter 2 of MSECC.
+
+consideration.                                           It may be noted that
+
+                                                         paragraph 9 inter alia
+
+                                                         contains provisions for
+
+Paragraph 16.1.13 of                                     dealing with disaster,
+
+Chapter 16 of MCCD                                       outage and technical
+
+                                                         glitches. Further, in
+
+pertains to immediate                                    Annexure XI on SOP for
+
+reporting of any event                                   handling technical glitches
+
+leading to slow down                                     in Chapter 2 of MSECC,
+
+or trading halt or any                                   business disruption has
+
+other       abnormal                                     been meant as either
+
+development         to                                   stoppage or variance in
+
+Integrated                                               the               normal
+
+                                                         functions/operation of
+
+Surveillance                                             system of MII thereby
+
+Department of SEBI                                       impacting normal/regular
+
+with full details.                                       service delivery of the MII.
+
+                                                         This definition broadly
+
+                                                         covers the scenarios of
+
+                                                         hanging/slowdown/breakd
+
+                                                         own/halting as envisaged
+
+                                                         currently in proposed
+
+                                                         deleted       provisions.
+
+                                                         Further, reporting of
+
+                                                         disruption (business and
+
+                                                         no business disruption) for
+
+                                                         technical glitches to
+
+                                                         SCOT/Governing Board of
+
+                                                         MII/SEBI      is     also
+
+                                                         prescribed in the aforesaid
+
+                                                         Annexure XI.
+
+                                                         Moreover, terms of
+
+                                                         reference of SCOT as
+
+                                                         prescribed in Chapter VI of
+
+                                                         MSECC also contain
+
+                                                         ‘overseeing investigations
+
+                                                         into issues related to
+
+                                                         computerized
+
+                                                         trading system, such as
+
+                                                         hanging,      slowdown,
+
+                                                         breakdown, etc.’
+
+                                                         In view of all the above, the
+
+                                                         aforesaid provisions may
+
+                                                         be deleted as they are
+
+                                                         overlapping with other
+
+                                                         provisions.
+
+26. Paragraph 5.3 of      It is proposed that general    Redundancy           and
+      Chapter 2 of MSECC  requirements, which are
+                          applicable to every trade      Rationalization
+                          (irrespective of their origin
+
+                                                                       Page 15 of 45
+pertains to expansion        through a terminal from any
+of trading terminals.        place in the country), may be
+                             removed and summarized as
+                             under:
+
+                             “adherence to all applicable
+
+                             regulatory  requirements
+
+                             pertaining to a trade”
+
+27. Paragraph 5.4.4 of       It is proposed to delete          Rationalization    generic
+      Chapter 2 of MSECC     following line from the           It is a very        hence
+      pertains to operation  provision:                        requirement,
+      of the terminals.      “The service to the clients       deleting.
+                             shall be provided by the
+28. Paragraph 5.4.6 of       broker’s overseas office and      Every      broker      is
+      Chapter 2 of MSECC     its local office”
+      pertains to capital                                      obligated/responsible to
+      adequacy, margin       It is proposed to simplify the
+      systems & Brokerage    language and merge the            provide service to all the
+      for trades through     provisions.
+      trading terminals in                                     clients irrespective of the
+      abroad.
+                                                               order being originated
+
+                                                               from India or abroad.
+
+                                                               Simplification
+
+                                                               All trades through such
+
+                                                               trading terminals are also
+
+                                                               subject to the same
+
+                                                               laws/regulations including
+
+                                                               those for margin, capital
+
+                                                               adequacy, brokerage etc.
+
+Paragraph 5.4.8 of
+Chapter 2 of MSECC
+pertains to monitoring
+and surveillance of
+overseas terminals in
+order to oversee
+trades.
+
+29. Paragraph 5.4.7 of       It is proposed to remove these    Demerger
+                             provisions from MSECC and
+Chapter 2 of MSECC           shift it to Circular on Clearing
+                             Corporations.
+pertains to settlement
+
+procedure for trades
+
+through  trading
+
+terminals in abroad.
+
+30. Paragraph 5.4.9 of       It is proposed to remove these    Rationalization
+      Chapter 2 of MSECC     provisions from Chapter 2 of
+      pertains to grievance  MSECC.                            Grievance        redressal
+      redressal mechanism
+      for trades through                                       mechanism is governed by
+
+                                                               paragraph 5 of Chapter VI
+
+                                                               of     MSECC           titled
+
+                                                               “Arbitration and Investor
+
+                                                               Grievance        Redressal
+
+                                                                               Page 16 of 45
+trading terminals in                                        Mechanism” and SEBI
+abroad.                                                     circular on ODR dated July
+                                                            31, 2023. Hence,
+31. Paragraph 6.1.3.1 of    It is proposed to modify this   removing these provisions
+                            provision as under:             from Chapter 2 of MSECC.
+Chapter 2 of MSECC                                          Ease of Doing Business
+                            “Stock Brokers interested to
+pertains   to               offer SOR facility shall make   To reduce compliance
+                            an application through a        burden and duplication of
+application by stock        common portal providing         approval process for
+                            details of all the stock        brokers and facilitate
+brokers to respective       exchanges where they intend     faster approval of SOR
+                            to provide SOR facility. The    software system.
+stock exchanges for         application shall be approved
+                            by only one of the exchanges
+providing  Smart            and the allocation of
+                            application among exchanges
+Order Routing facility.     shall be on round robin basis.
+                            The aforesaid portal and an
+                            SOP for its operationalization
+                            shall be developed by Stock
+                            Exchanges in consultation
+                            with Industry Standard Forum
+                            within 3 months.”
+
+32. Paragraph 6.1.3.2 of    It is proposed to clarify that  Clarification
+      Chapter 2 of MSECC
+      pertains to system    system auditors shall at least  Similar list of certifications
+      audit of smart order                                  has also been prescribed
+      routing system.       possess any of the              as eligibility criteria for
+                                                            system auditors for other
+                            certification as under:         provisions in MSECC.
+
+                            1. CISA (Certified
+
+                            Information System
+
+                            Auditors) from ISACA;
+
+                            2. DISA (Post
+
+                            Qualification
+
+                            Certification            in
+
+                            Information Systems
+
+                            Audit) from Institute of
+
+                            Chartered
+
+                            Accountants of India
+
+                            (ICAI);
+
+                            3. CISM (Certified
+
+                            Information Securities
+
+                            Manager) from ISACA;
+
+                            4. CISSP (Certified
+
+                            Information Systems
+
+                            Security Professional)
+
+                            from       International
+
+                                                            Page 17 of 45
+                             Information Systems
+                             Security Certification
+                             Consortium,
+                             commonly known as
+                             (ISC)2
+
+33. Paragraph 6.1.3.7 of     Accordingly, a reference has     Rationalization
+                             been given in this provision to
+Chapter 2 of MSECC           the paragraph having same        Broker client agreement
+                             list in Algorithm Trading
+pertains           to        related provisions.              has been replaced with
+                             It is proposed replace the
+communicating to             broker client agreement with     Rights and Obligations
+                             “Rights and Obligations”
+clients all features,        document.                        document as per SEBI
+
+possible risks, rights,      It is proposed to delete these   circular           no.
+                             provision from MSECC.
+                                                              CIR/MIRSD/16/2011
+                             It is proposed to merge
+responsibilities and         provisions on Algorithm          dated August 22, 2011.
+                             Trading in MSECC and
+liabilities associated       MCCD.                            Accordingly, the text is to
+
+with the smart order                                          be updated.
+
+routing facility.
+
+34. Paragraph 6.1.3.17                                        Simplification
+
+of Chapter 2 of                                               These provisions are
+
+MSECC pertains to                                             generic in nature and it is
+
+strengthening                                                 the primary responsibility
+
+investor grievance                                            of the stock exchanges to
+
+cell and sharing of                                           keep         strengthening
+
+                                                              investor         grievance
+
+information        to                                         redressal mechanism as
+
+facilitate necessary                                          required from time to time.
+
+examination.                                                  Further, sharing of
+
+                                                              information for resolving
+
+                                                              complaint is envisaged in
+
+                                                              paragraph 37 of SEBI
+
+                                                              circular on ODR dated July
+
+                                                              31, 2023. Hence, deleting
+
+                                                              these provisions from
+
+                                                              MSECC.
+
+35. Paragraph 7 of                                            Merger             and
+      Chapter 2 of MSECC
+      pertains to Algorithm                                   Rationalization
+      Trading.
+                                                              The relevant provisions
+      Paragraph 16.1 of
+      Chapter 16 of MCCD                                      have been merged at
+      pertains to Algorithm
+      Trading.                                                appropriate places. Best
+
+                                                              practices have been taken
+
+                                                              as common provisions for
+
+                                                              both the segments.
+
+                                                              Further, few guidelines
+
+                                                              which are specific to
+
+                                                              Commodity Derivatives
+
+                                                              have been put separately.
+
+                                                                              Page 18 of 45
+36. Paragraphs 7.1.2.4.1      It is proposed to delete these  Removing Redundancy
+      and 7.1.2.4.2 of        provisions.                     These checks are also
+      Chapter 2 of MSECC                                      mentioned in paragraph
+      pertain to specific     It is proposed that following   7.1.7 and the stock
+      order level risk        phrase in italics may be        exchanges shall be guided
+      controls for algorithm  added:                          by them. Further, the
+      trading, to be          “…… by stock exchanges in       responsibility of stock
+      ensured by stock        coordination with CCs in        exchanges for putting
+      exchanges.              accordance with risk            appropriate multi-layer risk
+                              management procedures”          controls remain intact as
+37. Paragraph 7.1.2.6 of                                      envisaged in paragraph
+                                                              7.1.2.4.
+                                                              Clarification
+
+Chapter 2 of MSECC
+
+pertains        to
+
+enablement      of
+
+terminals of the stock
+
+broker that are
+
+disabled        upon
+
+exhaustion      of
+
+collaterals.
+
+38. Paragraph 7.1.2.9 of      It is proposed that stock       Ease of Doing Business
+                              exchanges shall submit report   As an EODB measure, the
+Chapter 2 of MSECC            to SCOT and disclose the        requirement of submission
+                              details on their website        of report (primarily
+pertains        to            instead of submitting it to     containing statistical data)
+                              SEBI.                           to SEBI has been done
+submission of a                                               away with, instead stock
+                                                              exchanges shall submit
+report by stock                                               the report to SCOT and
+                                                              disclose the same on its
+exchange        on                                            website. SCOT may take
+                                                              appropriate action on the
+algorithm trading                                             report, as required.
+
+inter           alia                                          Further, submission of
+                                                              MDR by exchanges has
+incorporating                                                 been discontinued.
+
+turnover details of
+
+algorithmic trading,
+
+algorithmic trading as
+
+percentage of total
+
+trading, action taken
+
+in respect of
+
+dysfunctional algos,
+
+status of grievances,
+
+if any, received and
+
+processed etc.
+
+Paragraph 16.1.18 of
+
+Chapter 16 of MCCD
+
+pertains to reporting
+
+similar         details
+
+regarding algorithmic
+
+trading to SEBI in
+
+Monthly
+
+                                                              Page 19 of 45
+Development Report
+
+(MDR) of exchange.
+
+39. Paragraph 16.1.8 of It is proposed to harmonize Rationalization          and
+
+Chapter 16 of MCCD provision on installed capacity Consistency.
+
+pertains to relaxation for relaxation on limit on OPS
+
+of limit on OPS in accordance with the new
+
+subject to capacity of circular dated February 11,
+
+trading system of 2026.
+
+stock        exchange
+
+remains at least four
+
+times the peak order
+
+load.
+
+SEBI circular dated
+
+February 11, 2026 on
+
+“Capacity Planning
+
+and Real Time
+
+Performance
+
+Monitoring
+
+framework    for
+
+Commodity
+
+Derivatives
+
+Segment” prescribes
+
+that the installed
+
+capacity shall be at
+
+least 2 times (2x) of
+
+the projected peak
+
+load.
+
+40. Paragraph 16.1.4 of  It is proposed that the phrase     Rationalization
+                         “taking into account liquidity in
+Chapter 16 of MCCD       the contract” may be removed       MIIs have submitted that
+                         while merging this provision in
+pertains to allowing     MSECC.                             Algorithmic trading as a
+
+algorithm trading for                                       tool improves the market
+
+mini and micro                                              depth and liquidity in a
+
+contracts.                                                  contract, which includes
+
+                                                            Market Making under
+
+                                                            approved         Liquidity
+
+                                                            Enhancement Schemes.
+
+                                                            Further, MIIs have also
+
+                                                            submitted that in terms of
+
+                                                            the SEBI guidelines, there
+
+                                                            are multiple checks and
+
+                                                            controls put in place by the
+
+                                                            Exchange with respect to
+
+                                                            Order per second, Order to
+
+                                                            Trade ratio monitoring,
+
+                                                            restriction of specific type
+
+                                                            of orders, daily price limits
+
+                                                            etc. Hence, the condition
+
+                                                            “only after taking into
+
+                                                                      Page 20 of 45
+                                                                 account liquidity” may be
+
+                                                                 removed subject to the
+
+                                                                 condition that allowing
+
+                                                                 algorithm trading in these
+
+                                                                 contracts shall not put
+
+                                                                 small participants in
+
+                                                                 disadvantage.
+
+41. Paragraph 16.1.10         It is proposed that this           Rationalization
+      (V) of Chapter 16 of    provision may be mentioned
+      MCCD pertains to        separately and not as an order     MIIs have submitted that
+      “Net open position      level risk control.
+      check” as an order                                         implementing     this
+      level risk control for  It is proposed that provision as
+      algorithm trading.      mentioned in paragraph 7.1.4       provision as an order level
+                              of Chapter 2 of MSECC may
+                              be made applicable for all the     risk control is difficult.
+                              segments.
+                                                                 Hence, considering their
+
+                                                                 request, the provision has
+
+                                                                 been           mentioned
+
+                                                                 separately and not under
+
+                                                                 order level risk controls.
+
+42. Paragraph 16.1.17                                            Rationalization
+
+(III) of Chapter 16 of                                           Uniform provisions may be
+
+MCCD pertains to                                                 made applicable for all the
+
+inclusion of system                                              segments         including
+
+audit report of the                                              Commodity Derivatives
+
+algorithmic trading in                                           Segment.
+
+the          annual
+
+compliance report
+
+submitted by member
+
+to the exchange.
+
+Paragraph 7.1.4 of
+Chapter 2 of MSECC
+pertains to half yearly
+system audit of the
+algorithmic trading
+system by brokers.
+
+43. Paragraph 8.1.3 of        It is proposed to rationalize the  Ease of Doing Business:
+      Chapter 2 of MSECC      provisions as under:
+      pertains to Systems                                        During discussions, MIIs
+      and Network Audit       1. Instead of segregating          have informed that many a
+      Report submission                                          times, taking comments of
+      method and timeline.    timelines for audit                both SCOT and Governing
+                                                                 Board may not be feasible
+                              completion in two                  within one month of
+                                                                 completion of audit.
+                              months from end of
+                                                                 Further, MIIs have
+                              audit period and                   requested that the
+                                                                 bifurcation of completion of
+Points 1(g) and 1(j) of       subsequent                         audit and subsequent
+                                                                 reporting may be removed,
+Annexure V of                 submission  with                   instead a 3-month timeline
+
+Chapter 2 of MSECC            comments    of
+
+also pertains to the          Governing Board of
+
+audit        report           MII in next one month,
+
+submission.                   the audit shall be
+
+                              completed, and the
+
+                                                                                Page 21 of 45
+                       report shall be may be prescribed for
+
+                       submitted to SEBI completing audit and
+                       within 3 months from submission of report.
+
+                       the end of audit period. Considering their request
+
+                       2. Instead of comments and as an ease of doing
+
+                       of Governing Board, business measure, the
+
+                       the report may be modifications have been
+
+                       submitted in three proposed such that MIIs
+
+                       months with comments shall complete audit and
+
+                       of the Standing submit report along with
+
+                       Committee  on comments of SCOT within
+
+                       Technology (SCOT) of three months from end of
+
+                       MII.       Additional audit period and later
+
+                       comment(s), if any, of additional comment(s) of
+
+                       the Governing Board, if Governing Board, if any,
+
+                       not received within may be submitted.
+
+                       three months, may be
+
+                       submitted at the
+
+                       earliest to SEBI, not
+
+                       later than seven days,
+
+                       after the next meeting
+
+                       of the Governing
+
+                       Board post completion
+
+                       of audit.
+
+44. Point 1(k) of      It is proposed that the follow-   Relaxation        and
+                       on audit should be completed
+Annexure V of          by next quarter of submission     Rationalization:
+                       of the audit report. Further,
+Chapter 2 of MSECC     following may also be added in    MIIs have submitted that
+                       this provision:                   corrective actions taken
+pertains to follow on                                    depend upon the nature of
+                       “The next system audit report     observations and may
+audits   for           shall cover in detail the points  differ from point to point.
+                       not covered in follow on audit,   Thus, it becomes
+observations in audit  if any.”                          unfeasible to keep having
+                                                         follow on audits based on
+report.                                                  completion of each
+                                                         observation. Accordingly,
+                                                         the provision has been
+                                                         rationalized.
+
+45. Point 1(c) of      It is proposed that an auditor    Relaxation        and
+                       can perform a maximum of 3
+Annexure V of          successive years of audits.       Rationalization:
+
+Chapter 2 of MSECC     Further, following may be         MIIs have submitted that
+                       added in “Auditor Selection       the process of changing
+pertains to maximum                                      auditors after every 1.5
+                                                         years is cumbersome and
+number   of                                              a time-consuming activity.
+
+successive audits
+
+that can be
+
+                                                                     Page 22 of 45
+performed by an Norms” in System and Additionally, it is difficult to
+
+auditor.                  Network Audit framework:           find a qualified and expert
+
+                          “In order to avoid development     auditor with no conflict of
+                          of conflict of interest, adequate  interest. As an ease of
+                          cooling-off period shall be        doing business measure, it
+                          ensured in case of rotation of     is proposed that an auditor
+                          auditors for different kinds of    may be allowed to perform
+                          audits of MIIs.”                   audit for maximum 3
+                                                             successive years.
+
+                                                             In this regard, a safeguard
+
+                                                             measure for maintaining
+
+                                                             adequate        cooling-off
+
+                                                             period has also been
+
+                                                             included in the auditor
+
+                                                             selection norms along with
+
+                                                             the above relaxation. In
+
+                                                             case, MIIs rotate auditors
+
+                                                             for different kinds of audits,
+
+                                                             it shall be ensured that
+
+                                                             conflict of interest may not
+
+                                                             arise by providing
+
+                                                             adequate        cooling-off
+
+                                                             period to auditors.
+
+46. Point 1(f) of         It is proposed to add following    Clarification        and
+                          in this provision:
+Annexure V of                                                Delegation to Exchanges
+
+Chapter 2 of MSECC        “In this regard, MIIs shall        SEBI has issued
+
+pertains    to            prepare a detailed SOP on          guidance/advisory etc. to
+
+broadening of scope       checking  of  various              MIIs on the manner of
+
+of audit by auditor to    compliance requirements for        carrying out system audit
+
+inter-alia incorporate    the purpose of audit. While        as        well       as
+
+any         new           framing this SOP, MIIs shall       advisories/directions etc.
+
+developments that                                            are issued post inspection.
+
+may arise due to          adhere to the guidelines           The proposed SOP will
+
+issuance of circulars/    prescribed in this Circular as     include all the compliance
+
+                          well as directions/ advice /       requirements         as
+
+directions/ advice by     guidance or otherwise issued       prescribed by SEBI for the
+
+SEBI from time to         by SEBI from time to time.”        purpose of audit.
+
+time.
+
+47. Points 1(h) and 3 of  It is proposed to merge both       Simplification
+                          the points.
+Annexure V of
+
+Chapter 2 of MSECC
+
+pertains to guidance
+
+to auditors on
+
+compliance  with
+
+circulars/directions/a
+
+                                                                             Page 23 of 45
+dvices issued by
+SEBI.
+
+48. Points 1(i) of            It is proposed to add “at the     Clarification
+      Annexure V of           earliest” phrase for such
+      Chapter 2 of MSECC      corrective actions.               Given the criticality of
+      pertains to corrective                                    corrective actions taken by
+      action taken by MII                                       MIIs for NCs/observations
+      for NCs/observations                                      and suggestions made by
+      and suggestions                                           the auditor, the phrase has
+      made by auditor.                                          been proposed to be
+                                                                added.
+
+49. Paragraph 8.2 and         It is proposed to remove these    Rationalization
+                              provisions from MSECC and
+Annexure IX of                MCCD.                             The provisions in MSECC
+                                                                primarily pertain to brokers
+Chapter 2 of MSECC            Further, following may be         and are also present in
+                              added in TOR of system audit      Master circular for stock
+has        provisions         of stock exchanges:               broker dated June 17,
+                                                                2025 (paragraph 16).
+pertaining to system          “In case of Commodity
+                              Derivatives segment, Type I       Further, master circular for
+audit of stock                brokers may be exempted           stock brokers is also
+                              from system audit and the         addressed to Exchanges
+brokers.                      development of NEAT / BOLT        i.e. obligation of the
+                              /Stock Exchange provided          exchange wrt to ensuring
+Paragraph 16.5 and            terminals and provisions          that brokers meet these
+                              relating to Type I Brokers shall  criteria will remain intact.
+Annexure ZC of                be included in the scope of       Hence, removing these
+                              System Audit of stock             provisions from MSECC.
+MCCD       have               exchanges with Commodity
+                              Derivatives segment.”             The provisions in MCCD
+provisions pertaining                                           also primarily pertain to
+                                                                brokers, hence may be
+to system audit of                                              incorporated in Master
+                                                                Circular for stock brokers.
+stock brokers in                                                As the Master Circular for
+                                                                Stock Brokers is
+commodity                                                       addressed to Stock
+                                                                Exchanges, obligations of
+derivatives segment.                                            stock exchanges shall
+                                                                remain intact.
+
+                                                                Further, w.r.t Type I
+                                                                Brokers (in case of
+                                                                Commodity Derivatives
+                                                                Segment), as the
+                                                                provisions relating to
+
+                                                                                    Page 24 of 45
+                                                           system audit shall form
+                                                           part of TOR of system
+                                                           audit of stock exchanges,
+                                                           a reference has been
+                                                           provided in the TOR of
+                                                           stock exchanges.
+
+50. Paragraph 8.3 and     It is proposed that these        Rationalization
+                          provisions may be deleted
+Annexures IXA to          from MSECC.                      These provisions primarily
+                                                           pertain to professional
+IXD of Chapter 2 of                                        clearing members and
+                                                           shall be prescribed in
+MSECC         have                                         Master circular for Stock
+                                                           Brokers.
+provisions pertaining
+
+to system audit of
+
+Professional Clearing
+
+Members (PCMs).
+
+51. Paragraph 9.1.2.1 of  It is proposed that in case of   Relaxation             and
+                          exceptions wherein one-to-
+Chapter 2 of MSECC        one correspondence can’t be      Rationalization
+                          maintained by an MII, MII shall
+pertains to one-to-       seek guidance of Technology      Such exceptions may be
+                          Advisory Committee (TAC) of
+one correspondence        SEBI for such exceptions.        provided         after
+                          Such exceptions may be
+between various           provided after specifically      recommendation of TAC
+                          recommended by TAC and
+devices       and         approved by SEBI.                and approval by SEBI.
+
+associated
+
+application
+
+environments     of
+
+DRS/NS and PDC.
+
+Vide email dated July     Further, advisory on one-to-
+29, 2025 on “Action       one correspondence has been
+points arising out of     merged in paragraph 9.1.2.1
+meeting of TAC held       such that provision is read as
+on March 27, 2025         under:
+w.r.t system and
+network audit reports     “Hardware, system software,
+submitted by MIIs”, it
+was advised to MIIs       application  environment,
+to maintain one to
+one correspondence        network and security devices
+of hardware/software
+between PDC and           and associated application
+Disaster Recovery
+Site (“DRS”) in terms     environments of DRS / NS and
+of existing SEBI
+Circulars at any point    PDC shall have one to one
+of time to ensure
+seamless and rapid        correspondence between
+
+                          them at any point of time to
+
+                          ensure seamless and rapid
+
+                          recovery in case of a disaster
+
+                          (defined below). There shall
+
+                          be no exception unless
+
+                          approved by SEBI as per the
+
+                          recommendation of the
+
+                                                                       Page 25 of 45
+recovery in case of a Technology                   Advisory
+
+disaster.                     Committee (TAC) of SEBI. “
+
+52. Paragraph 9.1.3.1 of      It is proposed to consolidate    Rationalization  and
+      Chapter 2 of MSECC      both the requirements such
+      defines frequency of    that DR drills as envisaged in   Relaxation
+      DR drills to be         paragraph 9.1.3.1 may not be
+      quarterly.              conducted in the quarter when    Considering request of
+                              half yearly live trading         MIIs and as an EODB
+Paragraph 9.1.3.7 of          sessions as envisaged in         measure, paragraphs
+                              paragraph 9.1.3.7 is being       9.1.3.1 and 9.1.3.7 may be
+                              conducted.                       consolidated.
+
+Chapter 2 of MSECC                                             MIIs have requested that if
+                                                               live trading sessions are
+discusses    about                                             conducted for two
+                                                               consecutive days in a
+conducting         live                                        quarter, an additional drill
+                                                               may not be required in that
+trading sessions from                                          quarter. Accordingly, live
+                                                               trading and DR drill may
+DRS for at least two                                           be done in alternate
+                                                               quarters.
+consecutive days in
+
+every six months.
+
+53. Paragraph 9.1.2.3 of In order to give clarity, it is Clarification          and
+
+Chapter 2 of MSECC proposed to add following to Rationalization
+
+pertains to definition this provision:
+
+of ‘Critical Systems’         1. ‘Critical Systems’ for
+                                  the above purpose for
+for the purpose of                an Exchange /
+                                  Clearing Corporation
+declaration        of
+
+‘Disaster’.
+
+                              shall include ….. – the
+
+                              phrase in italics has
+
+                              been added.
+
+                              2. Further, MIIs may
+
+                              include              additional
+
+                              systems as critical
+
+                              systems as per defined
+
+                              policy in this regard.
+
+54. Paragraph 9.1.2.6 of      It is proposed that              Rationalization  and
+      Chapter 2 of MSECC
+      pertains to reflecting  1. For any updates               EODB:
+      updates in PDC at
+      DRS/NS.                 pertaining to critical           MIIs have suggested to
+                                                               segregate timelines w.r.t
+                              systems              and         updates for Application
+                                                               releases and those for OS
+                              application releases             and security patches while
+                                                               relaxing the timeline for
+                              made at the PDC, the             application releases and
+                                                               aligning timelines for other
+                              same should get
+
+                              reflected at DRS/ NS
+
+                              before beginning of
+
+                              next day with head
+
+                                                                           Page 26 of 45
+                              room flexibility without          patches (including OS and
+                                                                security patches) with
+                              compromising any of               those in CSCRF.
+
+                              the       performance
+
+                              metrics.
+
+                              2. For reflecting other Further,                   for
+                              updates at DRS/NS, unavoidable/justifiable
+                              timeline specified in reasons, MIIs shall consult
+                              Cybersecurity and SCOT and seek its
+                              Cyber     Resilience guidance for relaxation.
+
+                              Framework (CSCRF)
+
+                              for SEBI Regulated
+
+                              Entities shall be
+
+                              complied with (timeline
+
+                              specified for DRS to be
+
+                              considered for NS in
+
+                              case timeline is not
+
+                              specified for NS in
+
+                              CSCRF).
+
+                              3. For exceptions, MIIs
+                                  shall consult SCOT
+                                  and seek its guidance
+                                  for relaxation in case of
+                                  unavoidable reasons.
+
+55. Paragraph 9.1.3.4 of      It is proposed to expand the      Clarification
+      Chapter 2 of MSECC      meaning of timing diagrams to
+      pertains to timing      include details of all DR
+      diagrams for DR         activities with planned
+      drills.                 timelines.
+
+56. Paragraph 9.1.3.5 of      It is proposed that results and   Rationalization  and
+      Chapter 2 of MSECC      observations of the drills along
+      pertains to forwarding  with comments of the              EODB
+      the results and         Standing Committee on
+      observations of the     Technology (SCOT) of MII          MIIs have informed that
+      DR drills along with    shall be forwarded to SEBI        many a times, taking
+      comments of the         within a month of the drill.      comments of both SCOT
+      Governing Board of      Additional comment(s) of the      and Governing Board may
+      MII.                    Governing Board of MII, if any,   not be feasible within one
+                              shall also be submitted to        month of DR drill.
+                              SEBI at the earliest, not later   Considering their request
+                              than seven days, after the next   and as an ease of doing
+                              meeting of Governing Board        business measure, the
+                              post DR drill.                    modification has been
+                                                                proposed such that MIIs
+                                                                can submit results and
+                                                                observations along with
+                                                                comments of SCOT within
+                                                                one month of drill.
+
+                                                                               Page 27 of 45
+                                                           Additional comments of
+                                                           Governing Board, if any,
+                                                           may be submitted later on
+                                                           after scheduled meeting of
+                                                           Governing Board is
+                                                           conducted post DR drill.
+
+57. Paragraph 9.1.4.2 of  It is proposed that:             Rationalization  and
+
+Chapter 2 of MSECC        1. BCP-DR             policy     EODB
+
+pertains to review of     document may be                  Considering the request of
+                                                           MIIs, the frequency of
+BCP-DR        policy      periodically reviewed            review has been modified
+                                                           from once in every six
+document once in six      at least once in a year          months to at least once in
+                                                           a year.
+months and after          and after every
+
+every occurrence of       occurrence of disaster.
+
+disaster.
+
+                          2. Submission of policy          Further, submission of
+                              document to SEBI may         policy document to SEBI
+                              not be required.             may not be needed as it is
+                                                           subject to SEBI annual
+                                                           inspection.
+
+58. Paragraph 9.4.4.3 of  It is proposed that the report   EODB             and
+                          may be submitted to their
+Chapter 2 of MSECC        respective SCOTs instead of      Rationalization
+                          submitting to SEBI.
+pertains              to                                   As an ease of doing
+
+submission            of                                   measure, the requirement
+
+separate reports to                                        of submitting report to
+
+SEBI by CCs and                                            SEBI is proposed to be
+
+Depositories                                               discontinued. Instead,
+
+regarding day wise                                         such report can be
+
+completion time for                                        submitted        by
+
+pay-in and pay-out                                         CCs/Depositories to their
+
+activities, details                                        respective SCOTs which
+
+about settlement                                           can take necessary action.
+
+delays, corrective
+
+action(s) taken etc.
+
+                                                           Further,         reporting
+
+                                                           requirements for business
+
+                                                           disruption are prescribed
+
+                                                           in the SOP for handling of
+
+                                                           technical glitches in
+
+                                                           MSECC. The same is also
+
+                                                           applicable for reporting of
+
+                                                           settlement related delays.
+
+59. Paragraph 10.3.7 of   It is proposed to update the     Rationalization
+                          link provided in this provision
+Chapter 2 of MSECC        as the previous link has
+                          become outdated.
+pertains              to
+
+implementation of
+
+                                                                      Page 28 of 45
+principles mentioned           Further, it is also proposed to
+in guidelines for              make this provision generic
+Indian Government              such that MIIs can keep
+websites by MIIs. A            referring to the updated
+link to these                  guidelines. Modified provision
+guidelines has also            is as under:
+been provided in this
+paragraph.                     “MII shall refer to the updates
+
+                               to the said guidelines from
+
+                               time to time. The said
+
+                               guidelines are currently
+
+                               available      at
+
+                               https://guidelines.india.gov.in/i
+
+                               ntroduction/”
+
+60. Paragraph 10.4.1.2         It is proposed to remove this      Redundancy
+      of Chapter 2 of          provision as elaborate
+      MSECC pertains to        provision in this regard has       In view of the following
+      sharing of public        been prescribed in CSCRF.          CSCRF provision, the
+      facing IPs of MIIs with                                     aforesaid paragraph is
+      Cyber Swachhta                                              proposed to be removed
+      Kendra for monitoring                                       from MSECC:
+      purpose.
+                                                                  RS.MA.S5 (pg 123) - REs
+
+                                                                  shall collaborate with
+
+                                                                  Cyber Swachhta Kendra
+
+                                                                  (CSK) operated by CERT-
+
+                                                                  In to trace bots and
+
+                                                                  vulnerable  service(s)
+
+                                                                  running on their public IP
+
+                                                                  addresses, and receive
+
+                                                                  alerts regarding the same.
+
+                                                                  The alerts received from
+
+                                                                  CSK shall be closed in a
+
+                                                                  time-bound  manner.
+
+                                                                  Observations (from CSK)
+
+                                                                  which require a longer time
+
+                                                                  to close shall be put up to
+
+                                                                  the IT Committee for REs
+
+                                                                  for their guidance and
+
+                                                                  appropriate mitigation/
+
+                                                                  closure.
+
+61. Paragraph 10.4.1.3         It is proposed to remove this      Redundancy
+                               provision as elaborate
+of Chapter 2 of                provision in this regard has       In view of the following
+                               been prescribed in CSCRF.          CSCRF provisions, the
+MSECC pertains to                                                 aforesaid paragraph is
+                                                                  proposed to be removed
+quarterly review of                                               from MSECC:
+
+Cyber  Security
+
+Preparedness of
+
+respective MIIs by
+
+                                                                              Page 29 of 45
+SCOT              of  GV.PO.S1 (pg 54) - A
+
+Exchanges/Clearing    comprehensive
+
+Corporations and IT   cybersecurity and cyber
+
+Strategy Committee    resilience policy shall be
+
+of Depositories.      documented     and
+
+                      implemented    after
+
+                      receiving approval from
+
+                      Board/         Partners/
+
+                      Proprietor.
+
+                      The cybersecurity and
+                      cyber resilience policy
+                      shall include industry best
+                      practices, and encompass
+                      standards and guidelines
+                      mentioned in this
+                      framework.
+
+                      GV.PO.S2 (pg 54) - The
+                      cybersecurity and cyber
+                      resilience policy shall be
+                      reviewed periodically by
+                      the REs.
+
+                      GV.PO - Guideline #9 (pg
+                      84) - The Board/ Partners/
+                      Proprietor of the REs shall
+                      constitute an IT Committee
+                      for REs comprising
+                      experts proficient in
+                      technology. This IT
+                      Committee of REs shall
+                      meet on a periodic basis to
+                      review the implementation
+                      of the cybersecurity and
+                      cyber resilience policy
+                      approved by their Board/
+                      Partners/ Proprietor, and
+                      such review shall include
+                      goal setting for a target
+                      level of cyber resilience,
+                      and establishing a plan to
+                      improve and strengthen
+                      cybersecurity and cyber
+                      resilience. The review
+                      shall be placed before the
+
+                                          Page 30 of 45
+                                                       Board/  Partners/
+
+                                                       Proprietor of REs for
+
+                                                       appropriate action.
+
+                                                       Table 15 - #5 (pg 46) - IT
+                                                       Committee for REs
+                                                       meeting periodicity –
+                                                       Quarterly.
+
+                                                       IT Committee in case of
+                                                       MIIs is SCOT. Further, the
+                                                       IT committee has been
+                                                       mandated to meet to
+                                                       review the aforesaid policy
+                                                       periodically and the
+                                                       periodicity has been
+                                                       defined as quarterly.
+                                                       Hence, the provisions are
+                                                       substantially similar.
+
+62. Paragraph 10.4.1.4  It is proposed to remove this  Redundancy
+      of Chapter 2 of   provision as elaborate
+      MSECC prescribes  provision in this regard has   In view of the following
+      as under:         been prescribed in CSCRF.      CSCRF provisions, the
+                                                       aforesaid paragraph is
+“MIIs should place                                     proposed to be removed
+                                                       from MSECC:
+the details of Cyber-
+                                                       GV.PO - Guideline #9 (pg
+threat vectors and                                     84) - The Board/ Partners/
+                                                       Proprietor of the REs shall
+Cyber-attack                                           constitute an IT Committee
+                                                       for REs comprising
+scenarios and the                                      experts proficient in
+                                                       technology. This IT
+corresponding action                                   Committee of REs shall
+                                                       meet on a periodic basis to
+plan / steps taken to                                  review the implementation
+                                                       of the cybersecurity and
+manage such threat                                     cyber resilience policy
+                                                       approved by their Board/
+vectors        and                                     Partners/ Proprietor, and
+                                                       such review shall include
+scenarios, before its                                  goal setting for a target
+                                                       level of cyber resilience,
+SCOT or IT-CS for                                      and establishing a plan to
+                                                       improve and strengthen
+assessing      the
+
+adequacy of steps
+
+taken / efficacy of
+
+plans and further
+
+improvements.
+
+Thereafter, the MII
+
+should place a report
+
+in this regard before
+
+its Board before
+
+                                                               Page 31 of 45
+submitting the same  cybersecurity and cyber
+to SEBI.”
+                     resilience. The review
+
+                     shall be placed before the
+
+                     Board/        Partners/
+
+                     Proprietor of REs for
+
+                     appropriate action.
+
+                     GV.PO - Guideline #10 (pg
+
+                     85) - The aforementioned
+
+                     committee and the senior
+
+                     management of the REs,
+
+                     including the CISO, shall
+
+                     periodically         review
+
+                     instances of cybersecurity
+
+                     incidents/ attacks, if any,
+
+                     domestically and globally,
+
+                     and take steps to
+
+                     strengthen cybersecurity
+
+                     and cyber resilience.
+
+                     RS.CO - Guideline #4 (pg
+
+                     124) - The quarterly
+
+                     reports       containing
+
+                     information on cyber-
+
+                     attacks,             threats,
+
+                     cybersecurity incidents
+
+                     and breaches experienced
+
+                     by REs and measures
+
+                     taken to mitigate
+
+                     vulnerabilities, threats and
+
+                     attacks       including
+
+                     information on bugs/
+
+                     vulnerabilities, threats that
+
+                     may be useful for other
+
+                     REs and SEBI, shall be
+
+                     submitted to SEBI within
+
+                     15 days from the quarter
+
+                     ended June, September,
+
+                     December and March of
+
+                     every year.
+
+                     RS.MA - Guideline #2 (pg
+                     122) - CCMP shall be
+                     approved by Board/
+
+                                   Page 32 of 45
+                                                        Partners/ Proprietor of
+                                                        REs.
+
+                                                        RC.RP.S1 - Guidelines #1
+                                                        (pg 127) - The response
+                                                        and recovery plans of the
+                                                        REs shall include
+                                                        scenario-based
+                                                        classifications. REs shall
+                                                        build their own response
+                                                        and recovery plan as per
+                                                        their business model and
+                                                        include the same in their
+                                                        CCMP.
+
+63. Paragraph 10.4.1.5   It is proposed to remove this  Redundancy
+      of Chapter 2 of    provision as elaborate
+      MSECC prescribes   provision in this regard has   In view of the following
+      as under:          been prescribed in CSCRF.
+                                                        CSCRF provisions, the
+
+                                                        aforesaid paragraph is
+
+“In addition to the                                     proposed to be removed
+
+periodic vulnerability                                  from        MSECC:
+
+assessment and
+
+penetration testing                                     RC.RP.S2 - Guideline #2
+                                                        (pg129) - REs shall
+conducted by MIIs to                                    conduct comprehensive
+                                                        scenario-based cyber
+evaluate security                                       resilience testing at least 2
+                                                        times in a financial year
+posture of the MII, the                                 (periodicity of such testing
+                                                        shall be of 6 months), to
+MIIs should also                                        validate their ability to
+                                                        recover and resume
+conduct periodic                                        operations following a
+                                                        cybersecurity incident/
+table-top exercises,                                    attack within prescribed
+                                                        RTO and RPO defined by
+mock drills, etc. to                                    SEBI. In this regard, REs
+                                                        shall incorporate extreme
+improve           its                                   plausible cyber-attack
+                                                        scenarios into their cyber
+preparedness to                                         response and recovery
+                                                        planning. The said
+handle   cyber                                          scenarios may be devised
+                                                        by REs in consultation with
+breach/incident.                                        their respective IT
+                                                        Committee for REs based
+Such     exercises                                      on the learning from
+
+should be followed up
+
+with a detailed review
+
+before its SCOT or
+
+IT-CS.”
+
+                                                                    Page 33 of 45
+                                                           various sources such as
+
+                                                           past        cybersecurity
+
+                                                           incidents,  near-miss
+
+                                                           analysis, data from
+
+                                                           Security    Operations
+
+                                                           Centre, honeypot logs
+
+                                                           analysis,   etc.
+
+                                                           RC.RP.S2 - Guideline #5
+
+                                                           (pg 129) - The result of the
+
+                                                           Cyber resilience testing
+
+                                                           shall be placed before IT
+
+                                                           Committee for REs. The
+
+                                                           lessons learned from
+
+                                                           conducting such cyber
+
+                                                           resilience testing shall be
+
+                                                           shared with SEBI within 3
+
+                                                           months from the end of the
+
+                                                           relevant period of
+
+                                                           conducting  cyber
+
+                                                           resilience testing. Status of
+
+                                                           the observations found
+
+                                                           during the cyber resilience
+
+                                                           testing shall be monitored
+
+                                                           and tracked by IT
+
+                                                           Committee for REs.
+
+                                                           RC.RP.S3 - Guideline #1
+                                                           (page 129) - All REs shall
+                                                           conduct suitable periodic
+                                                           drills to test the adequacy
+                                                           and effectiveness of the
+                                                           response and recovery
+                                                           plan.
+                                                           and Table 15 - #14 (pg 47)
+                                                           - Quarterly
+
+64. Paragraph 10.6 of It is proposed to clarify that Clarification     and
+
+Chapter 2 of MSECC provisions of the aforesaid Rationalization
+
+pertains to Cyber Circular dated December 07,
+
+Security Operation 2018 are also applicable to
+
+Center (C-SOC).       Commodity Derivatives and
+
+                      their Clearing Corporations as
+
+                               already mandated in CSCRF.
+As per point 3 in
+
+guideline DE.CM.S3
+
+of CSCRF, MIIs shall
+
+have a cybersecurity
+
+                                                                       Page 34 of 45
+Operations Centre
+
+(C-SOC) that would
+
+be a 24×7×365 set-
+
+up manned by
+
+dedicated security
+
+analysts to identify,
+
+respond, recover and
+
+protect        from
+
+cybersecurity
+
+incidents. The C-
+
+SOC for MIIs shall
+
+function       in
+
+accordance with
+
+SEBI           circular
+
+CIR/MRD/CSC/148/2
+
+018            dated
+
+December 07, 2018.
+
+However,       the
+
+aforesaid      SEBI
+
+Circular is not
+
+addressed      to
+
+Commodities
+
+Derivatives
+
+Exchanges and their
+
+Clearing
+
+Corporations.
+
+65. Paragraph 10.6.6.5       It is proposed to harmonize    Harmonization
+                             the frequency of review of
+of Chapter 2 of              CCMP with respective           CCMP is mandated in both
+                             provision in CSCRF as under:   Chapter 2 and CSCRF.
+MSECC pertains to                                           There is an inconsistency
+                             “The CCMP should be            in terms of periodicity of
+Cyber          Crisis        reviewed and updated as per    review. Chapter 2 of
+                             frequency defined in CSCRF”.   MSECC mandates review
+Management Plan                                             to be annual while CSCRF
+                                                            (Guideline RS.IM.S1, page
+(CCMP) and its                                              126) mandates half yearly
+                                                            review for MIIs. To remove
+review.                                                     the inconsistency, the
+                                                            aforesaid has been
+                                                            proposed.
+
+66. Paragraph 10.9.15 of     It is proposed to update       Consistency
+      Chapter 2 of MSECC     reference to SEBI IPEF
+      pertains to crediting  Regulations from Reg. 4(1)(j)  As per the latest SEBI
+      the amount realized    to Reg. 4(1)(m).               IPEF regulations, the
+      from the “Financial                                   provision “such other
+
+                                                            Page 35 of 45
+Disincentives” to                                               amount as the Board may
+“Investor Protection                                            specify in the interest of
+and Education Fund”.                                            investors” is prescribed in
+                                                                Reg. 4(1)(m).
+
+In this provision,
+
+Regulation 4(1)(j) of
+
+Securities     and
+
+Exchange Board of
+
+India       (Investor
+
+Protection     and
+
+Education Fund)
+
+Regulations, 2009
+
+(“SEBI         IPEF
+
+Regulations”)  is
+
+referred.
+
+67. Paragraph 10.13 of        It is proposed to remove this     Redundancy
+      Chapter 2 of MSECC      provision as similar provision
+      contains advisory on    in this regard has been           Provision    already
+      encryption of data-in-  prescribed in CSCRF.
+      motion and data-at-                                       prescribed in CSCRF,
+      rest.
+                                                                hence the same may be
+
+                                                                removed from MSECC.
+
+                                                                Reference is provided
+
+                                                                below:
+
+                                                                PR.DS.S1 / S2 / S3 -
+                                                                Guideline #1 (page 105) -
+                                                                Data shall be encrypted in
+                                                                motion, at rest and in-use
+                                                                by using strong encryption
+                                                                methods.
+
+68. Paragraph 10.14 of        It is proposed to remove these    Redundancy
+      Chapter 2 of MSECC      provisions (except those in
+      contains advisory on    paragraphs 10.14.5 and            These provisions except
+      Cyber Security and      10.14.6) from MSECC as they
+      Cyber Resilience.       are already covered in            10.14.5 and 10.14.6 are
+                              CSCRF. For deleted
+                              provisions, following broad       broadly covered in
+                              provision may be added:
+                                                                following    CSCRF
+
+                                                                provisions:
+
+                              “With regard to the cyber          DE.CM, DE.DP (SOC
+                                                                     operations)
+                              security preparedness, MIIs
+                                                                 PR.AA.S9 (Network
+                              shall strictly follow provisions       security
+                                                                     management)
+                              related to SOC Operations,
+                                                                 Clause 4.3, Annexure
+                              Network      Security                  L -(VAPT)
+
+                              Management,  VAPT                  PR.IP - (Change
+                                                                     Management)
+                              (including those in Annexure-
+
+                                                                             Page 36 of 45
+                             L), Change Management,                       RC.RP - (Backup
+                             Backup Management, Zero                       Management)
+                             Trust, Physical Security etc.                PR.AA.S4 - (Zero
+                             as prescribed in CSCRF.”                      Trust)
+                                                                           PR.AA.S10 /S11/S12
+                                                                          - (Physical Security)
+
+                                                             Therefore, a reference
+                                                             may be given here for
+                                                             adhering to guidelines in
+                                                             CSCRF along with
+                                                             retaining 10.14.5 and
+                                                             10.14.6 provisions and
+                                                             take actions as required.
+
+69. Paragraph 10.1 of        It is proposed to delete these  Redundancy
+      Chapter 2 of MSECC     provisions from MSECC.
+      contains reference to                                  The provisions are
+      CSCRF for cyber                                        providing reference to
+      security and cyber                                     CSCRF whose guidelines
+      resilience framework                                   are applicable to
+      of MIIs.                                               MIIs/registered
+                                                             intermediaries. Therefore,
+Paragraph 10.5 of                                            the same may not need re-
+                                                             iteration and may be
+Chapter 2 of MSECC                                           removed from MSECC.
+
+contains reference to
+
+CSCRF              for
+
+comprehensive
+
+review of cyber
+
+security at MIIs.
+
+Paragraph 10.7 of
+
+Chapter 2 of MSECC
+
+contains reference to
+
+CSCRF              for
+
+provisions related to
+
+Cyber  Security
+
+Operations Center for
+
+SEBI   registered
+
+intermediaries.
+
+Paragraph 10.10 of
+
+Chapter 2 of MSECC
+
+contains reference to
+
+CSCRF              for
+
+                                                                           Page 37 of 45
+implementation of
+Cyber Capability
+Index.
+
+Paragraph 10.12 of
+
+Chapter 2 of MSECC
+
+contains reference to
+
+CSCRF        for
+
+guidelines for MIIs
+
+regarding Cyber
+
+Security and Cyber
+
+Resilience.
+
+70. Paragraph 11.2.5 of     It is proposed to allow vendors  Flexibility
+      Chapter 2 of MSECC
+      pertains to managed   to provide only hardware         MIIs have submitted that
+      co-location services                                   as per the current
+      provided by vendors.  related rack services also       interpretation of this
+                                                             provision, the vendor
+                            instead of a complete solution   should provide a complete
+                                                             solution encompassing
+                            encompassing both the            both the necessary
+                                                             hardware infrastructure
+                            necessary            hardware    and the trading-related
+                                                             software applications to
+                            infrastructure and the trading-  the trading members.
+
+                            related software applications
+
+                            to the trading members.
+
+                            Accordingly, changes may be
+
+                            made in the aforesaid
+
+                            provision as under:
+
+                            “The vendors shall provide the   In order to provide
+                            technical knowhow, hardware
+                            or software or both and other    flexibility, choice and cost
+                            associated expertise as
+                            services to trading members      optimization to trading
+                            and shall be responsible for
+                            upkeep and maintenance of all    members, customization in
+                            infrastructure in the racks
+                            provided to them.”               terms of service of a
+
+                                                             vendor as per need of
+
+                                                             trading member etc., MIIs
+
+                                                             have suggested to allow
+
+                                                             such vendors who procure
+
+                                                             Colocation racks from
+
+                                                             Exchange and enable their
+
+                                                             clients to set-up the
+
+                                                             hardware infrastructure in
+
+                                                             colo. These clients may
+
+                                                             install algo software on
+
+                                                             their own or through any
+
+                                                             Exchange  registered
+
+                                                             software vendor.
+
+                                                                       Page 38 of 45
+                                                              As an EODB measure, the
+                                                              suggestion may be
+                                                              accepted as vendors
+                                                              remain responsible for
+                                                              upkeep and maintenance
+                                                              of all the infrastructure in
+                                                              the racks provided to them
+                                                              for the services they are
+                                                              offering.
+
+71. Paragraphs 11.2.14        It is proposed to shift         Rationalization
+      and 11.2.15 of          provisions on OTR to
+      Chapter 2 of MSECC      paragraph 7 on Algorithmic      These provisions are
+      pertain to Penalty for  Trading in Chapter 2 of         applicable for Algorithm
+      Order to Trade Ratio    MSECC.                          trading and accordingly
+      (OTR).                                                  being proposed to be
+                                                              shifted under Paragraph 7
+                              Further, provisions on unique   as applicable for
+                                                              "Algorithmic Trading".
+Paragraphs 11.2.16            identifier          for
+
+and 11.2.17 of                algorithms/tagging  of
+
+Chapter 2 of MSECC            algorithms may be merged
+
+pertain to Unique             under paragraph 7.1.7 as a
+
+Identifier          for       separate point.
+
+Algorithms/Tagging
+
+of Algorithms.
+
+72. Paragraph 11.2.18 of      It is proposed to merge this    Rationalization
+                              provision with that in
+Chapter 2 of MSECC            paragraph 5.1.2.2.5.            This provision pertains to
+
+pertains to testing                                           testing              of
+
+requirement         for                                       software/algorithm.
+
+software            and                                       Paragraph 5.1.2.2.5 also
+
+algorithms.                                                   contains provisions on
+
+                                                              mock trading and
+
+                                                              simulated            test
+
+                                                              environment.         Hence,
+
+                                                              merging both the
+
+                                                              provisions.
+
+73. Paragraph 11.3 of         It is proposed to remove        Simplification       and
+                              explanation wherever not
+Chapter 2 of MSECC            required                        relaxation
+
+pertains to review of         Further, the quarterly
+                              compliance report submitted
+guidelines for co-            to SEBI regarding outsourcing
+                              services (paragraph 11.3.3.2)
+location/proximity            after placing before MII board  SCOT is expert body and
+                                                              there is a need to reduce
+hosting         facility                                      the burden on Board of
+                                                              MII.
+offered             by
+
+exchanges.
+
+                                                                              Page 39 of 45
+                            may be relaxed to as after
+                            placing before SCOT.
+
+74. Paragraph 16.2 of       It is proposed to merge this    Merger of provisions of
+      MCCD pertains to co-  provision in MSECC while        Commodity Derivatives
+      location/co-hosting   maintaining segment wise        Segment
+      etc. facility in      requirements.
+      commodity
+      derivatives segment.
+
+75. Paragraph 12 of         Following are proposed:         Rationalization        and
+
+Chapter 2 of MSECC          1. To merge provisions          Consistency.
+
+pertains to provisions      on Capacity Planning            With regard to the instant
+
+on Capacity Planning        for Stock Exchanges,            clause of capacity
+
+for Stock Exchanges         Clearing Corporations           augmentation immediately
+
+and          Clearing       and Depositories as             once the threshold is
+
+Corporations.               envisaged in SEBI               breached, considering the
+
+                            Circular                 dated  suggestions of MIIs and
+
+Paragraph 4.62 of           December 10, 2024.              discussion in the advisory
+Master Circular for
+Depositories                                                committee, it could be
+prescribes capacity
+planning framework          2. To      harmonize            considered to have
+for Depositories.
+                            provisions for other            multiple observations of
+
+                            segments with those             breach of such threshold.
+
+                                                            In such cases, the Stock
+
+                            for        commodity            Exchanges and Clearing
+
+                            derivatives segment             Corporations should take
+
+SEBI Circular dated         on augmentation of              immediate action, such as
+
+December 10, 2024           installed capacity if           fine        tuning     the
+
+pertains to Revised         actual     capacity             applications/systems,
+
+Guidelines     for          utilization of any              enhancing the capacity
+
+                                                            etc. Such incidents should
+
+Capacity Planning           component of Stock              be discussed in the SCOT
+
+and Real Time               Exchanges                and    to oversee the action taken
+
+Performance                 Clearing Corporations           by the MII. Further, if
+
+Monitoring                  exceeds 75% of the              required,           capacity
+
+framework of Stock          installed capacity i.e.         augmentation shall be
+
+Exchanges, Clearing         paragraph 3.13 of               carried out by the MII in
+
+Corporations (except        SEBI circular dated             case of repeated
+
+                                                            observations of breach in
+
+Commodity                   December 10, 2024               threshold.
+
+Derivatives                 may be modified as
+
+Segment)       and          under (as prescribed            In order to have uniform
+                                                            provisions for Stock
+Depositories.               for Stock Exchanges             Exchanges and Clearing
+                                                            Corporations for all the
+                            and        Clearing             segments, the modification
+                                                            has been proposed.
+SEBI circular dated         Corporations having
+
+February 11, 2026           commodity derivatives
+
+pertains to “Capacity       segment in SEBI
+
+Planning and Real           circular                 dated
+
+Time Performance            February 11, 2026):
+
+Monitoring
+
+framework      for          “In general, if actual
+                            capacity utilization of
+Commodity
+
+                                                                          Page 40 of 45
+Derivatives               any component of
+Segment”.
+                          Stock        Exchanges
+
+                          and           Clearing
+
+                          Corporations exceeds
+
+                          75% of the installed
+
+                          capacity, immediate
+
+                          action shall be taken
+
+                          by the MII such as fine
+
+                          tuning        the
+
+                          applications/systems
+
+                          or enhancing the
+
+                          capacity. SCOT shall
+
+                          oversee such action
+
+                          taken by the MII. The
+
+                          framework for handling
+
+                          actual        capacity
+
+                          utilization exceeding
+
+                          75% of the installed
+
+                          capacity, including
+
+                          situations that would
+
+                          necessitate
+
+                          augmentation          of
+
+                          installed capacity, shall
+
+                          be included in the
+
+                          Capacity Planning and
+
+                          Real          Time
+
+                          Performance
+
+                          Monitoring Policy of
+
+                          the MII.
+
+                          For Depositories, if
+
+                          actual        capacity
+
+                          utilization of any IT
+
+                          component exceeds
+
+                          75% of the installed
+
+                          capacity over a period
+
+                          of 15 days on rolling
+
+                          basis,       immediate
+
+                          action shall be taken to
+
+                          enhance the capacity.”
+
+76. Paragraphs 6.1.3.18,  It is proposed to retain this   Redundancy
+
+7.1.2.10 and 13.1.4       provision at only one place in  Elaborate      provision
+
+pertains     to           paragraph 13 on Data feeds.     provided at paragraph
+
+synchronization of                                        13.1.4, hence, removing
+
+system clocks of                                          the redundant provisions
+
+stock exchanges with                                      from paragraphs 6.1.3.18
+
+the atomic clock                                          and 7.1.2.10.
+
+                                                                         Page 41 of 45
+before the start of
+market.
+
+77. Paragraphs 8, 9, 10  A consolidated circular for    Simplification  and
+                         MIIs is proposed which will
+12 and 14 of MSECC       contain common IT related      consolidation
+                         provisions pertaining to
+pertain to Annual        Annual System Audit,           Accordingly, proposals
+                         Business Continuity Plan and   mentioned in points 43 to
+System         Audit,    Disaster Recovery (BCPDR),     77 (except 70, 71, 72, 73,
+                         Cyber Security and Cyber       74 and 76) of this table
+Business Continuity      Resilience, Capacity Planning  shall be part of
+                         and Advisories related to      consolidated circular for
+Plan and Disaster        Technology.                    MIIs on common IT related
+                                                        provisions.
+Recovery (BCPDR),
+
+Cyber Security and
+
+Cyber Resilience,
+
+Capacity Planning
+
+and      Advisories
+
+related        to
+
+Technology
+
+respectively.
+
+Paragraphs 4.29,
+4.29A, 4.30, 4.31,
+4.41, 4.60, 4.62,
+4.70, 4.71, 4.72,
+4.77, 4.78, 4.80,
+4.81, 4.82 and 4.84 of
+Master Circular for
+Depositories dated
+December 03, 2024
+also pertain to the
+aforesaid areas.
+
+3. PUBLIC COMMENTS
+   3.1 Kindly provide your comments for the below items along with supporting
+          rationale:
+          3.1.1 Whether provisions covered under Chapter 2 of Master Circular for
+                   Stock Exchanges and Clearing Corporations dated December 30, 2024
+                   and the Chapter 16 of Master Circular for Commodity Derivatives dated
+                   August 04, 2023 be merged?
+          3.1.2 Whether provisions related to Stock Exchanges and provisions related
+                   to Clearing Corporations covered in Chapter 2 of Master Circular dated
+                   December 30, 2024, and Chapter 16 of Master Circular dated August
+                   04, 2023 be separated (except those which are proposed to be part of
+                   the consolidated circular for MIIs on common IT related provisions)?
+          3.1.3 Wherever the above two is proposed, whether any risks or issues are
+                   envisaged? Safeguards to protect against possible risks?
+
+                                                                                                           Page 42 of 45
+       3.1.4 Wherever any provisions such as those related to Securities Trading
+                through Wireless medium on Wireless Application Protocol (WAP)
+                platform etc. which are proposed to be removed, result in any risks for
+                the securities market in general, investors in particular? Safeguards to
+                protect against such risks?
+
+       3.1.5 Circulars/communications etc. issued to Stock Exchanges by SEBI till
+                February 28, 2026 have been incorporated in the revised Chapter on
+                ‘Trading Software and Technology’ for Stock Exchanges. Whether any
+                other circular/communication needs to be incorporated?
+
+       3.1.6 Whether provisions from MCCD are adequately covered in merged
+                provisions in Circular for Stock Exchanges?
+
+       3.1.7 Whether there is any discrepancy w.r.t merged provisions being made
+                applicable to a segment/MII, they are not intended to?
+
+       3.1.8 Specific comments/suggestion on the detailed provisions in this
+                consultation paper.
+
+       3.1.9 Any other comments and suggestions.
+
+3.2 Public comments are also invited on the draft circulars annexed to this
+       consultation paper as Annexure A1 (draft circular on Trading Software &
+       Technology for Stock Exchanges), Annexure A2 (draft consolidated
+       circular for MIIs on common IT related provisions), and Annexure B (in
+       track change mode). The comments/suggestions should be submitted latest
+       by July 13, 2026, through the online web-based form which can be accessed
+       using the following link:
+
+       https://www.sebi.gov.in/sebiweb/publiccommentv2/PublicCommentAction.do
+       ?doPublicComments=yes
+
+3.3 The instructions to submit comments on the consultation paper are as under:
+
+       3.3.1 Before initiating the process, please read the instructions given on top
+                left of the web form as “Instructions”.
+
+       3.3.2 Select the consultation paper you want to comment upon from the
+                dropdown under the tab – “Consultation Paper” after entering the
+                requisite information in the form.
+
+       3.3.3 All fields in the form are mandatory.
+       3.3.4 Email ID and phone number cannot be used more than once for
+
+                providing comments on a particular consultation paper.
+
+                                                                                                       Page 43 of 45
+      3.3.5 If you represent any organization other than the types mentioned under
+               dropdown in “Organization Type”, please select “Others” and mention
+               the type, which suits you best. Similarly, if you do not represent any
+               organization, you may select “Others” and mention “Not Applicable” in
+               the text box. vi. There will be a dropdown of Proposals in the form.
+               Please select the proposals one- by-one and for each of the proposal,
+               please record your level of agreement with the selected proposal.
+               Please note that submission of agreement level is mandatory.
+
+      3.3.6 If you want to provide your comments for the selected proposal, please
+               select
+
+      3.3.7 “Yes” from the dropdown under “Do you want to comment on the
+               proposal” and use the text boxes provided for the same.
+
+      3.3.8 After recording your response to the proposal, click on “Submit” button.
+               System will save your response to the selected proposal and prompt
+               you to record your response for the next proposal. Please follow this
+               procedure for all the proposals given in the dropdown.
+
+      3.3.9 If you do not want to react on any proposal, please select that proposal
+               from the dropdown and click on “Skip this proposal” and move to the
+               next proposal.
+
+      3.3.10 After recording your response to all the proposals, you may see your
+               draft response to all of proposals by clicking on “Check your response
+               before submitting” just before submitting response to the last proposal
+               in the dropdown. A pdf copy of the response can also be downloaded
+               from the link given in right bottom of the web page.
+
+      3.3.11 The final comments shall be submitted only after recording your
+               response on all of the proposals in the consultation paper.
+
+3.4 In case of any technical issue in submitting your comment through the web
+    based public comments form, you may contact the following through email with
+    the subject: “Modifications to Master Circular for Stock Exchanges, Master
+    Circular for Commodity Derivatives Segment on Trading Software and
+    Technology for Stock Exchanges and Master Circular for Depositories on
+    Information Technology related provisions”
+
+     a) Shri Lamber Singh, GM (lambers@sebi.gov.in)
+
+                                                                                                      Page 44 of 45
+         b) Shri Pratik Kumar, AGM (pratikk@sebi.gov.in)
+         c) Shri Sharaffkhana V S Vamsi Kiran, AM (vamsikiransvs@sebi.gov.in)
+Encl.: Annexure A1, Annexure A2, Annexure B
+Issued on: June 22, 2026
+
+                                                                                                          Page 45 of 45
+

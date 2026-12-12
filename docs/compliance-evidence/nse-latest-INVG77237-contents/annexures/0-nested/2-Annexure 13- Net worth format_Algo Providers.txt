@@ -1,0 +1,349 @@
+                                                                    Annexure 13
+
+Format of Networth Certificate for Corporates, Firms & Individuals for Empanellment as Algo Provider
+(To be provided on the Letterhead of the certifying Chartered Accountant/ Company Secretary)
+CERTIFICATE
+Name of Corporate/Firm/Individuals: 
+Applicable Networth* (Higher of ‘Base Networth’ or ‘Variable Networth’):
+Base Networth is (in Rs.)
+Variable Networth is Rs. /-
+*(Reason in case Variable Networth is “Nil / Not Applicable”): 
+This is to certify that the Networth of M/s./Mr./Ms.(Name of Algo Provider) as on 
+as per the statement of computation of even date annexed to this report is Rs. only).
+We further certify that:
+The computation of Networth based on my / our scrutiny of the books of accounts, records and documents is true and correct to the best of my / our knowledge and as per information provided to my / our satisfaction.
+The computation of Networth is in accordance with method of computation prescribed by Schedule VI of SEBI (Stock Brokers) (Amendment) Regulations, 2022.
+The computation of Variable Networth is in accordance with the method of computation prescribed by SEBI as per SEBI Gazette Notification No. SEBI/LAD-NRO/GN/2022/73 dated February 23, 2022 on revised Networth requirement or as amended from time to time*.
+We hereby confirm that we are not the related party to the aforesaid entity.
+The computation of Networth is based on company’s standalone financial statements and based on audited /unaudited financial statements.
+
+Place:For (Name of Certifying Firm)
+Date:PAN no. of CA/CS Firm
+UDIN:
+
+Name of Partner/Proprietor Chartered Accountants / Company Secretaries
+PAN no. of Partner/Proprietor Membership Number
+Name and PAN of all Directors/Partners of certifying Chartered Accountant/Company Secretary firm
+
+Sr no
+Name of Director/Partner
+PAN of Director/Partner
+
+
+
+
+
+
+
+
+
+
+Computation of Networth to be Submitted by Algo Provider for Empanelment 
+
+
+Sr. No.
+Particulars
+Amount in Rs.
+A.
+Capital
+
+B.
+Free Reserves
+
+C.
+Less: Non-allowable assets viz.,
+
+
+(a) Fixed Assets
+
+
+(b) Pledged Securities
+
+
+(c) Non-allowable securities (unlisted securities)
+
+
+(d) Bad deliver
+ies
+
+
+(e) Any Debts and Advances (except trade debtors of less than 3 months)
+
+
+(f) Prepaid expenses, losses
+
+
+(g) Intangible Assets
+
+
+(h)30% of Marketable securities
+
+D.
+Total Amount (A + B - C)
+
+
+*If any specific component mentioned in the above table is not pertinent, mention that component as ‘Not Applicable’.
+
+
+Place:For (Name of Certifying Firm) PAN no. of CA/CS Firm
+Date:
+UDIN:Name of Partner/Proprietor
+Chartered Accountants / Company Secretaries PAN no. of Partner/Proprietor
+Membership Number
+
+
+Name and PAN of all Directors/Partners/Propreitor of certifying Chartered Accountant/Company Secretary firm
+
+Sr no
+Name of
+Director/Partner
+PAN of Director/Partner
+
+
+
+
+
+
+
+
+
+
+
+
+
+CLARIFICATION ON NETWORTH COMPUTATION
+
+Share Capital + Free Reserves
+
+S.No.
+Components of Networth
+Remarks
+1
+Share Capital
+This element shall include:-
+
+Paid-up equity share capital of the member.
+Paid-up Preference share capital of the member.
+Fully, compulsorily & mandatorily convertible debentures/ Bonds/ warrants which are convertible within a period of 5 years from the date of issue
+Share application money
+Loans from partners / directors / promoters will not be considered as share capital
+2
+Free Reserves
+As per Sec. 2(43) of the Companies Act, 2013, free reserves mean such reserves which, as per the latest audited balance sheet of a company, are available for distribution as dividend:
+
+Provided that—
+
+any amount representing unrealised gains, notional gains or revaluation of assets, whether shown as a reserve or otherwise, or
+
+any change in carrying amount of an asset or of a liability recognised in equity, including surplus in profit and loss account on measurement of the asset or the liability at fair value, shall not be treated as free reserves.
+
+Free Reserves shall include Profit & Loss, General Reserve, Securities Premium, Preference Share Redemption Reserve, Capital Redemption Reserve etc. balance of which represents surplus arising out of sale proceeds of assets but will not include reserves created by revaluation of assets.
+
+Free Reserves should not include reserves such as Revaluation Reserve,
+Capital Reserve, Amalgamation Reserve, Debenture Redemption Reserve and other like reserves.
+
+
+
+
+Non-Allowable Assets
+
+
+S. No.
+Components of Networth
+Remarks
+3
+Fixed Assets
+This shall include: -
+
+Net book value of all the Tangible Assets as per Balance Sheet / Trial Balance.
+Advances given for acquisition of fixed assets
+Capital work in progress.
+Assets under lease or taken on rent need not be deducted from the Networth
+4
+Pledged Securities
+Total value of own securities (as recorded in the books of accounts) pledged with the Banks / NBFC or any Financial Institution for raising funds.
+
+Own shares pledged to clearing corporations/clearing members are not required to be deducted from Networth.
+
+Illustration:
+
+
+
+Particulars
+Amount
+
+
+
+
+Total Value of own securities as per books of accounts (all Marketable)
+Rs. 1000/-
+
+
+
+
+Total Value of own securities pledged (Included above)
+Rs. 700/-
+
+
+
+
+Amount to be deducted from Networth
+
+
+
+
+Value of pledged securities (100% of Rs. 700/-) (To be deducted under this point)
+Rs. 700/-
+
+
+
+
+30 % of the balance marketable shares (see point 9) (30% of (Rs. 1000-Rs. 700) )
+Rs. 90/-
+
+
+
+
+TOTAL AMOUNT TO BE DEDUCTED
+Rs. 790/-
+
+
+
+
+5
+Non-allowable securities
+This shall include: -
+
+Value of all unlisted securities as recorded in the balance sheet including available under ‘non-current investments’.
+Investments done in unlisted securities of associate / subsidiary / group companies.
+Liquid & Debt Mutual Funds, G-Sec, non-government debt securities, corporate bonds shall not form part of Non-allowable securities and the same shall be covered under 30% of marketable securities (See point no..9).
+6
+Any Debts and advances
+This shall include: -
+
+Any debts and advances (except trade debtors of less than 3 months)
+Wherever, a provision is created for Doubtful / Bad Debts, net amount i.e. after reducing provision made for Doubtful / Bad Debts shall be considered.
+Any amount given in the nature of Loans, advances, inter corporate deposits given to associates including subsidiaries / group companies of the member.
+Loans given to Directors/Partners or any related party of the Member or its Directors or its partners or to the entities in which such director /partners or their relatives have control, irrespective of time period, shall also be deducted.
+‘Associate’ shall have the meaning as per the SEBI (Intermediaries) Regulations, 2008
+“associate” means and includes any person controlled, directly or indirectly, by the intermediary, any person who controls, directly or indirectly, the intermediary, or any entity or person under common control with such intermediary, or where such intermediary is a natural person any relative as defined under the Companies Act, 1956 (1 of 1956) of such intermediary or where such intermediary is a body corporate its group companies or companies under the same management.
+
+The expression 'control' shall have the same meaning as defined under clause (c) of Regulation 2 of the SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 1997.
+
+The term related party shall have the same meaning as given in clause 76 & 77 of Section 2 of Companies Act 2013 to be read with Rule 4 of the Companies (Specification and definition details) Rules, 2014.
+
+
+
+
+
+7
+Prepaid Expenses, losses
+This shall include:
+
+Prepaid expenses and losses as per Balance Sheet / Trial Balance.
+Preliminary / Deferred revenue / Pre-operative expenses / Deferred Tax Asset/ MAT credit not written-off as per Balance Sheet
+GST credit not required to be deducted
+8
+Intangible Assets
+Net book value of intangible assets such as goodwill, patents, copyrights, trademarks, computer software, investment in artwork and other antique items etc. as per Balance Sheet / Trial Balance
+9
+30% of Marketable Securities
+This shall include:
+
+Listed securities held either as investment or Stock-in-Trade / Inventories shall be referred as marketable securities.
+Value of these Securities to be considered for calculating this element shall be the value as recorded in the books of accounts, on the date of the computation of the Networth.
+
+It is observed that Clearing Corporations applies different hair cut for less riskier securities (Liquid and Debt Mutual Funds, G-Sec, non- government debt securities, corporate bonds, T-bills & Sovereign Gold bonds) for the purpose of collecting collaterals from members. NCL vide its circular no. NCL/CMPT/48346 dated May 21, 2021 stipulated different hair cut on different type of approved securities. Based on this, instead of deducting 30% value, such approved securities (Liquid and Debt Mutual Funds, G- Sec, non-government debt securities, corporate bonds, T-bills & Sovereign Gold bonds) can be aligned with the percentage hair cut applied by the clearing corporation on such collaterals.
+
+In case Liquid and Debt Mutual Funds, G-secs, T-bills, Sovereign Gold bonds, non-government debt securities, corporate bonds does not form part of aforementioned Exchange circular, Members are advised to refer SEBI circular dated Feb 21, 2019 for the haircut.
+
+
+
+
+Illustration:
+ParticularsAmount (Rs.)Listed SharesARs. 200G-Sec (having 10% haircut)BRs. 100TOTAL MARKETABLE SECURITIESA+BRs. 300Deduction from Networth30% of Listed Shares – (30% of Rs. 200)- Rs. 60/-10% of G Sec – 10% of Rs. 100 - Rs. 10Rs. 70ParticularsAmount (Rs.)Listed SharesARs. 200G-Sec (having 10% haircut)BRs. 100TOTAL MARKETABLE SECURITIESA+BRs. 300Deduction from Networth30% of Listed Shares – (30% of Rs. 200)- Rs. 60/-10% of G Sec – 10% of Rs. 100 - Rs. 10Rs. 70In
+Particulars
+
+Amount (Rs.)
+Listed Shares
+A
+Rs. 200
+G-Sec (having 10% haircut)
+B
+Rs. 100
+TOTAL MARKETABLE SECURITIES
+A+B
+Rs. 300
+Deduction from Networth
+30% of Listed Shares – (30% of Rs. 200)
+- Rs. 60/-
+10% of G Sec – 10% of Rs. 100 - Rs. 10
+
+Rs. 70
+
+Particulars
+
+Amount (Rs.)
+Listed Shares
+A
+Rs. 200
+G-Sec (having 10% haircut)
+B
+Rs. 100
+TOTAL MARKETABLE SECURITIES
+A+B
+Rs. 300
+Deduction from Networth
+30% of Listed Shares – (30% of Rs. 200)
+- Rs. 60/-
+10% of G Sec – 10% of Rs. 100 - Rs. 10
+
+Rs. 70
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+this
+
+
+
+
+
+
+
+
+
+
+process, for those securities / other type of mutual funds wherever hair cut applied by Clearing Corporation is higher than 30%, maximum ceiling percentage of 30% shall be applicable.
+
+Further, whenever member is dealing with more than one Exchanges / Clearing Corporations then for the purpose of haircut, maximum applicable haircut / VAR by any of the Clearing Corporations with shall be taken for valuation of such securities (Liquid and Debt Mutual Funds, G-Sec, non- government debt securities, corporate bonds, T-bills & Sovereign Gold bonds).

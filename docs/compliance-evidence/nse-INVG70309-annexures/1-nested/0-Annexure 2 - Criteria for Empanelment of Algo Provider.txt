@@ -1,0 +1,18 @@
+Annexure 2 - Criteria for Empanelment of “Algo Provider”
+
+The constitution of applicant may be individual / a firm registered under the Indian Partnership Act, 1932 / a Limited Liability Partnership registered under Limited Liability Partnership Act 2008/a Company registered under the Companies Act 2013/1956 or Body Corporate. 
+Parameters for Algo Provider empanelment - background, infrastructure, systems etc.
+The Algo Provider shall make an application to the Exchange for empanelment as per specified format
+Details of promoters and their background
+2 years of Securities Market experience for the Proprietor/Directors (Any 1)/Partners (Any 1)
+Criteria related to ISO certification (New) - 27001:2022 (SEBI circular SEBI/HO/ ITD-1/ITD_CSC_EXT/P/CIR/2024/113 dated 20 August 2024), However, the empanelment will be a provisional empanelment subject to completion of the ISO certification within 3 months from the date of empanelment with the exchange.
+Complete details of infrastructure available (as below) within the organization – Hardware, software, Communication / Networking
+Type of product being offered – Whitebox / Blackbox / both
+Proposed Price (indicative per user & site license fee) of providing the Solution to Trading Members
+Name of the Algo Provider, Registered Address, Telephone No, email ID, Name(s) & Designation of Authorised Signatory, Telephone No. of Authorised Signatory, Correspondence Address
+Details of contact person with contact number and Email ID 
+Organisation details - Organisational structure, total staff, technical staff, Name and PAN of proprietor/ partners/ directors/promoters and their background, Name and mobile number of contact person, No. of offices across the country
+Declaration of any cyber / adverse technical incident for the previous 3 years, (half yearly) VAPT reports covering assessment of the Application, APIs, Infrastructure along with Closure report (ATR) from CERT-In empanelled auditor (SEBI circular SEBI/HO/ ITD-1/ITD_CSC_EXT/P/CIR/2024/113 dated 20 August 2024)
+
+ 
+

@@ -1,0 +1,307 @@
+[
+  {
+    "source_id": 1,
+    "text": "Algos developed by tech-savvy retail investors themselves, using programming knowledge, shall also be registered with the Exchange, through their broker, only if they cross the specified order per second threshold2. Further, the same registered Algo shall be permitted to be used by such retail investors for their family (but not for other investors). ‘Family’ for this purpose would mean self, spouse, dependent children and dependent parents.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\sebi-2025-02-04-retail-algo.txt"
+  },
+  {
+    "source_id": 1,
+    "text": "For the purpose of provision of algo trading through APIs, brokers shall be the principal while any algo provider or fintech/vendor (hereinafter referred to as “Algo Provider”) shall act as its agent, while using the API provided by the broker.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\sebi-2025-02-04-retail-algo.txt"
+  },
+  {
+    "source_id": 1,
+    "text": "Register as a Research Analyst and maintain a detailed research report for each such algo and confirm to the exchanges that such report has been maintained.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\sebi-2025-02-04-retail-algo.txt"
+  },
+  {
+    "source_id": 1,
+    "text": "Exchanges shall continue to be responsible for supervising algorithmic trading while ensuring the following: i. putting in place a comprehensive Standard Operating Procedure (SOP) for testing of algos; ii. surveillance on all algo orders and monitoring their behaviour at all times including simulation testing of all algos; iii. continue to have the ability to use the kill switch4 for orders emanating from a particular algo id; iv. defining the roles and responsibilities of brokers;",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\sebi-2025-02-04-retail-algo.txt"
+  },
+  {
+    "source_id": 2,
+    "text": "W.e.f. April 01, 2026, algo framework specified in circular dated February 04, 2025 along with implementation standards and detailed operational modalities (issued by exchanges) will be applicable for all stock brokers.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\sebi-2025-09-30-extension.txt"
+  },
+  {
+    "source_id": 2,
+    "text": "Milestone 1 – Retail algo product coming through API (In-house and through vendors) and at least one algo strategy shall be applied for registration with exchange by 31st October 2025. Milestone 2 - Registration of retail algo products coming through API (In-house and through vendors) and few algo strategies for retail algo with exchange shall be completed by 30th November 2025. Milestone 3 - Stock broker shall participate in at least one mock session with the new functionality which is complete in all aspects by January 03, 2026. The calendar for mock sessions for testing of algos shall be specified by exchanges Stock broker shall provide evidence to the exchanges regarding the participation in mock session. In case, stock broker has not participated by January 03, 2026, the said fact shall be intimated to the exchange. 5. Stock brokers, who fail to adhere to the above milestones, shall be barred from onboarding new retail clients for API based algo trading framework w.e.f. January 05, 2026.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\sebi-2025-09-30-extension.txt"
+  },
+  {
+    "source_id": 3,
+    "text": "The implementation standards shall come into effect from May 01, 2025. b) The provisions of the circular shall be applicable with effect from August 01, 2025.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\sebi-2025-04-01-extension.txt"
+  },
+  {
+    "source_id": 4,
+    "text": "it has been decided that the circular shall come into effect from October 01, 2025, in order to ensure smooth implementation without any disruption to the markets players and investors.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\sebi-2025-07-29-extension.txt"
+  },
+  {
+    "source_id": 5,
+    "text": "Client static IP will be required only in case of Tech savvy Investor using API for placing orders.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-2025-11-03-faq.txt"
+  },
+  {
+    "source_id": 5,
+    "text": "However, Tech Savvy client is required to host the Algo using a static IP at their end Page 3 of 3 where Algo logic reside s instead of hosting the Algo on Trading Member’s cloud server .",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-2025-11-03-faq.txt"
+  },
+  {
+    "source_id": 5,
+    "text": "all orders received via API from clients are considered Algo orders and require appropriate tagging including standardised tagging for cases where the OPS is within the threshold of 10 OPS.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-2025-11-03-faq.txt"
+  },
+  {
+    "source_id": 5,
+    "text": "the Information in the circulars shall be construed as final and binding.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-2025-11-03-faq.txt"
+  },
+  {
+    "source_id": 6,
+    "text": "April 30, 2026 Surveillance & Investigation NSE/INVG/73992 Consolidated Circular for Non-Neat Frontend (NNF) Facility",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-master-index-live.txt"
+  },
+  {
+    "source_id": 8,
+    "text": "The Threshold Order Per Second (TOPS) is initially set at not exceeding 10 orders per second and may be adjusted by the stock exchanges as needed after due notice to the market. If the flow of algo orders from the client to the broker via API is below the defined Threshold Order Per Second (TOPS) i.e. 10 OPS per exchange, the client will not be required to register for algorithmic trading from the broker's system. The threshold will be applied basis the calendar clock second of the broker server.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-INVG67858-utf8.txt"
+  },
+  {
+    "source_id": 8,
+    "text": "These standards do not apply to trading under Direct Market Access (DMA), which will remain governed by the relevant provisions.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-INVG67858-utf8.txt"
+  },
+  {
+    "source_id": 9,
+    "text": "Further, Exchange vide circular - NSE/INVG/69255 dated July 22, 2025, read with NSE/INVG/69289 dated July 24, 2025, and NSE/INVG/70309 dated September 19, 2025, had provided detailed operational modalities for empanelment of Algo Providers and registration of Retail Algo.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-SURV74008-utf8.txt"
+  },
+  {
+    "source_id": 12,
+    "text": "the empanelment will be a provisional empanelment subject to completion of the ISO certification within 3 months from the date of empanelment with the exchange.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-INVG70309-contents\\0-INVG70309-utf8.txt"
+  },
+  {
+    "source_id": 12,
+    "text": "Declaration of any cyber / adverse technical incident for the previous 3 years, (half yearly) VAPT reports covering assessment of the Application, APIs, Infrastructure along with Closure report (ATR) from CERT-In empanelled auditor (SEBI circular SEBI/HO/ ITD- 1/ITD_CSC_EXT/P/CIR/2024/113 dated 20 August 2024)",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-INVG70309-contents\\0-INVG70309-utf8.txt"
+  },
+  {
+    "source_id": 13,
+    "text": "It is hereby notified that with respect to Section 2 on ‘Revised Framework for identification of the following’ as detailed out in para nos. 2.1 and 2.2, the tables mentioned shall stand revised. Accordingly, the tables mentioned in sr. nos. 2.1 and 2.2, therein shall be read as under:",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-INVG69289-utf8.txt"
+  },
+  {
+    "source_id": 14,
+    "text": "Algo Provider desirous of being empanelled with the Exchange can refer to the circular download no NSE/INVG/73992 dated April 30, 2026 and updated from time to time.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-empanelled-live.txt"
+  },
+  {
+    "source_id": 14,
+    "text": "Updated on: 03/11/2026",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-empanelled-live.txt"
+  },
+  {
+    "source_id": 11,
+    "text": "This consolidated circular replaces earlier consolidated circular NSE/MSD/ 67753 dated April 29, 2025, on the captioned subject. This Consolidated circular is prepared which is a compilation of subsequent circulars related to NNF issued till April 30, 2026.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-2026-nnf-updated-INVG73992.txt"
+  },
+  {
+    "source_id": 15,
+    "text": "8.4.1. Trading Member seeking registration for providing algos to retail investors is allowed to provide the same under new category “Client Direct API” and members will need to register each algo with the Exchange with the only exception of “Tech Savvy retail investor (within OPS threshold)”.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-2026-nnf-updated-INVG73992.txt"
+  },
+  {
+    "source_id": 15,
+    "text": "8.4.6. For orders being sent beyond 10 OPS, members are required to register the algos developed by clients as per process detailed above, for which unique algo id shall be assigned by the Exchange. 8.4.7. As per implementation guidelines, point A.4. Trading Members need to ensure that non - registered algos (within 10 orders per second i.e. OPS) developed by clients are run only through one of the predefined API keys. In such case members shall be required to send the value in the Algo ID field as “99999” in the order message and 13th digit of the 15 digit NNF ID as “0”.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-2026-nnf-updated-INVG73992.txt"
+  },
+  {
+    "source_id": 15,
+    "text": "The Threshold Order Per Second is initially set at not exceeding 10 orders per second per exchange /segment and may be adjusted by the stock exchanges as needed after due notice to the market. The broker may set its own threshold order per second limit at client level which may vary from client to client not exceeding the current prescribed Threshold Order Per Second.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-2026-nnf-updated-INVG73992.txt"
+  },
+  {
+    "source_id": 15,
+    "text": "8.4.8.8. Trading members shall be required to put in place system, processes and policies to ensure that open API are not permitted, and access is being provided only through a unique client specific API key and static IP whitelisted by the broker to ensure identification and traceability the end user i.e. investor. 8.4.8.9. Trading members shall be required to have OAuth (Open Authentication) / SEBI mandated 2FA based authentication only or any authentication mechanism allowed / communicated by the Exchange / SEBI from time to time. All other authentication mechanisms shall be discontinued.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-2026-nnf-updated-INVG73992.txt"
+  },
+  {
+    "source_id": 15,
+    "text": "8.4.8.3. The trading member should ensure sound audit trail for all API /Algo Provider orders and trades and be able to provide identification of actual user-id for all such orders and trades. The audit trail data should be available for at least 5 years.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-2026-nnf-updated-INVG73992.txt"
+  },
+  {
+    "source_id": 15,
+    "text": "8.1.12. Algo orders with order type as Market Order are not permitted. 8.2. Additional guidelines for Commodity Derivatives Segment 8.2.1. Immediate Or Cancel (IOC) and Market orders shall not be allowed to be placed using algorithmic trading.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-2026-nnf-updated-INVG73992.txt"
+  },
+  {
+    "source_id": 15,
+    "text": "8.6.3. The broker shall ensure that all orders received from API are routed through electronic/automated risk management systems of the broker to carry out appropriate validations of all risk parameters including Quantity Limits, Price Range Checks, Order Value etc. before the orders are released to the Exchange.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-2026-nnf-updated-INVG73992.txt"
+  },
+  {
+    "source_id": 15,
+    "text": "8.1.6. The system releases further order(s) only after accounting for all executed, unexecuted and unconfirmed orders placed earlier. Further, system shall have pre-defined parameters for an automatic stoppage in the event of Algo execution leading to a loop or a runaway situation.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-2026-nnf-updated-INVG73992.txt"
+  },
+  {
+    "source_id": 15,
+    "text": "8.10. The stock brokers that provide the facility of algorithmic trading shall subject their algorithmic trading system to a system audit every six months in order to ensure that the requirements prescribed by SEBI / stock exchanges with regard to algorithmic trading are effectively implemented.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-2026-nnf-updated-INVG73992.txt"
+  },
+  {
+    "source_id": 15,
+    "text": "15.1.1.3. 2 years of Securities Market experience for the Proprietor/Directors (Any 1)/Partners (Any 1). 15.1.1.4.Minimum Networth requirement is Rs. 1 Crore (Annexure 13).",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-2026-nnf-updated-INVG73992.txt"
+  },
+  {
+    "source_id": 15,
+    "text": "8.7.2. For Blackbox Algos, the algo provider shall 8.7.2.1. Register as a Research Analyst and maintain a detailed research report for each such algo and confirm to the exchanges that such report has been maintained. 8.7.2.2. In case of any change in the logic governing the algo, register such algo as a fresh algo and maintain a detailed research report.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-2026-nnf-updated-INVG73992.txt"
+  },
+  {
+    "source_id": 15,
+    "text": "8.4.8.16. All Retail Algorithms, including those provided by empanelled Algo providers should be hosted on brokers’ cloud servers/environment.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-2026-nnf-updated-INVG73992.txt"
+  },
+  {
+    "source_id": 15,
+    "text": "8.4.8.2. All API orders shall be routed to the exchange trading system through the members’ trading system. The broker’s server routing API /Algo Provider orders to the exchange trading system shall be located in India.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-2026-nnf-updated-INVG73992.txt"
+  },
+  {
+    "source_id": 15,
+    "text": "8.1.7. Any modifications / Change to the registered decision support tool / Algorithm to be effected only on prior registration of Exchange.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-2026-nnf-updated-INVG73992.txt"
+  },
+  {
+    "source_id": 15,
+    "text": "8.4.8.22. Trading Member to deal with only empanelled algo providers only and handle all related complaints, as such algo providers are agents of such broker. 8.4.8.23. The facility of algo trading shall be provided by the broker only after obtaining requisit e permission of the stock exchange for each algo 8.4.8.24. All algo orders shall be tagged with a unique identifier provided by the Exchange in order to establish audit trail and the broker shall seek approval from the Exchange for any modification or change to the approved algos. 8.4.8.25. Brokers shall be solely responsible for handling investor grievances related to algo trading and the monitoring of APIs for prohibited activities. 8.4.8.26. Before onboarding an empanelled algo provider/vendor on its platform, the broker shall also do the necessary due diligence and ensure that the algo provider/vendor is not involved in any misconduct or violation of securities laws.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-2026-nnf-updated-INVG73992.txt"
+  },
+  {
+    "source_id": 15,
+    "text": "8.3.2.3. Standards for clients generated registered algos 1. If a client wishes to place orders at a speed exceeding the Threshold Order Per Second (OPS) i.e. 10 OPS, they must register their algorithm with each Exchange where the algorithm is intended to be used. The Exchanges will formulate a simplified registration and compliance framework for orders up to a certain threshold. Page 42 of 74 National Stock Exchange of India Limited 2. To register the algorithm, the client must provide the necessary details to the broker, who will forward this information to the relevant exchange(s). The exchange(s) will register the algorithm and issue a registration ID, which will be communicated by the broker to the client. The orders will be tagged with the exchange-provid ed algorithm ID(s). 3. If a client desires to make any changes to the algorithm it is the client responsibilit y to inform the broker. The broker will then notify the exchange and seek appropriate registration updation.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-2026-nnf-updated-INVG73992.txt"
+  },
+  {
+    "source_id": 15,
+    "text": "Minimum Networth requirement is Rs.1 Crore 2 years of Securities Market experience for the Proprietor/Directors (Any 1)/Partners (Any 1) Criteria related to ISO certification (New) - 27001:2022 (SEBI circular SEBI/HO/ ITD-1/ITD_CSC_EXT/P/CIR/2024/113 dated 20 August 2024). Complete details of infrastructure available (as below) within the organization – Hardware, software, Communication / Networking Type of product being offered – Whitebox / Blackbox / both Proposed Price (indicative per user & site license fee) of providing the Solution to Trading Members Name of the Algo Provider, Registered Address, Telephone No, email ID, Name(s) & Designation of Authorised Signatory, Telephone No. of Authorised Signatory, Correspondence Address Details of contact person with contact number and Email ID Organisation details - Organisational structure, total staff, technical staff, Name and PAN of proprietor/ partners/ directors/promoters and their background, Name and mobile number of contact person, No. of offices across the country Self - declaration of any cyber / adverse technical incident for the previous 3 years. VAPT reports (half yearly) covering assessment of the Application, APIs, Infrastructure along with Closure report (ATR) from CERT-In empanelled auditor (SEBI circular SEBI/HO/ ITD-1/ITD_CSC_EXT/P/CIR/2024/113 dated 20 August 2024) along with Auditor declaration.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-2026-nnf-updated-annexures\\1-nested\\63-Annexure 7 - Criteria for Empanelment of Algo Provider.txt"
+  },
+  {
+    "source_id": 16,
+    "text": "is a privately pooled investment vehicle which collects funds from investors, whether Indian or foreign, for investing it in accordance with a defined investment policy for the benefit of its investors; and",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\sebi-aif-2026-10-15.txt"
+  },
+  {
+    "source_id": 16,
+    "text": "no entity or person shall act as an Alternative Investment Fund unless it has obtained a certificate of registration from the Board:",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\sebi-aif-2026-10-15.txt"
+  },
+  {
+    "source_id": 17,
+    "text": "“portfolio manager” means a body corporate, which pursuant to a contract with a client, advises or directs or undertakes on behalf of the client (whether as a discretionary portfolio manager or otherwise) the management or administration of a portfolio of securities or goods or funds of the client, as the case may be:",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\sebi-pm-2020-amended-2025-09-03.txt"
+  },
+  {
+    "source_id": 17,
+    "text": "No person shall act as a portfolio manager unless it has obtained a certificate of registration",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\sebi-pm-2020-amended-2025-09-03.txt"
+  },
+  {
+    "source_id": 18,
+    "text": "“investment adviser” means any person, who for consideration, is engaged in the business of providing investment advice to clients or other persons or group of persons and includes 13[a part-time investment adviser or] any person who holds out himself as an investment adviser, by whatever name called;",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\sebi-ia-2025-11-25.txt"
+  },
+  {
+    "source_id": 18,
+    "text": "3. (1) On and from the commencement of these regulations, no person shall act as an investment adviser or hold itself out as an investment adviser unless he has obtained a certificate of registration from the Board under these regulations:",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\sebi-ia-2025-11-25.txt"
+  },
+  {
+    "source_id": 19,
+    "text": "“research analyst” means a person who, for consideration, is engaged in the business of providing research services and includes a part-time research analyst;",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\sebi-ra-2026-10-10.txt"
+  },
+  {
+    "source_id": 19,
+    "text": "3. (1) On and from the commencement of these regulations, no person shall act as a research analyst or research entity or hold itself out as a research analyst unless he has obtained a certificate of registration from the Board under these regulations:",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\sebi-ra-2026-10-10.txt"
+  },
+  {
+    "source_id": 19,
+    "text": "internal communications that are not given to current or prospective clients;",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\sebi-ra-2026-10-10.txt"
+  },
+  {
+    "source_id": 19,
+    "text": "Inserted by the Securities and Exchange Board of India (Research Analysts) (Amendment) Regulations, 2026, w.e.f. 09-11-2026.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\sebi-ra-2026-10-10.txt"
+  },
+  {
+    "source_id": 20,
+    "text": "For equity option contracts, orders within ±40% of LTP (premium) or ±INR 20, whichever is higher, shall be exempted from the framework for imposing penalty for high OTR.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\sebi-otr-2026-02-04.txt"
+  },
+  {
+    "source_id": 20,
+    "text": "The provisions of this circular shall come into effect from April 06, 2026.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\sebi-otr-2026-02-04.txt"
+  },
+  {
+    "source_id": 21,
+    "text": "CONSULTATION PAPER ON DRAFT CIRCULAR FOR TRADING SOFTWARE AND TECHNOLOGY AT STOCK EXCHANGES and DRAFT CONSOLIDATED CIRCULAR ON COMMON INFORMATION TECHNOLOGY (IT) RELATED PROVISIONS FOR MIIs – FOR PUBLIC COMMENTS",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\sebi-consultation-2026-06-22.txt"
+  },
+  {
+    "source_id": 21,
+    "text": "Issued on: June 22, 2026",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\sebi-consultation-2026-06-22.txt"
+  },
+  {
+    "source_id": 22,
+    "text": "Securities and Exchange Board of India (Portfolio Managers) Regulations, 2026 (With effect from April 1, 2027)",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\sebi-pm-2026-future-page.txt"
+  },
+  {
+    "source_id": 23,
+    "text": "‘Proprietary Trading’ is when a member trades on exchange on its own behalf. As directed by SEBI and in pursuance of byelaws members are advised to specify the nature of the order in terms of order being a ‘Client order’ or ‘Proprietary order’.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-proprietary-page.txt"
+  },
+  {
+    "source_id": 24,
+    "text": "Trading Members and Subscribers shall not be permitted to redistribute any Market Data, except as agreed in the Relevant Agreement between the parties.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-data-policy-live.txt"
+  },
+  {
+    "source_id": 25,
+    "text": "User acknowledges, agrees and undertakes that it shall not, in any form and manner, use or make the data or Content available on the Website / Mobile Application, for any gaming, virtual trading or simulation activities under any circumstances whatsoever.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-terms-live.txt"
+  },
+  {
+    "source_id": 26,
+    "text": "If Market Data is used for deriving any value (Derived Data) for internal analysis, it will also fall under this Policy.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-non-display-2026.txt"
+  },
+  {
+    "source_id": 26,
+    "text": "3.1 Any Subscribers or any other persons who wish to be granted approval for receiving Market Data for Non-Display Usage will be required to enter into an agreement/undertaking with/in favor of NSE Data & Analytics Ltd., upon the payment of applicable fees as stated on the website of NSE and revised from time to time or as maybe communicated by NSE Data & Analytics. Fees shall be paid directly to NSE Data & Analytics Ltd.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-non-display-2026.txt"
+  },
+  {
+    "source_id": 27,
+    "text": "This category of membership entitles a member to execute trades on his own account as well as on account of his clients but, clearing and settlement of trades executed through the Trading Member would have to be done through a Trading-cum Clearing Member or Professional Clearing Member of the Exchange",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-membership-types.txt"
+  },
+  {
+    "source_id": 28,
+    "text": "1 to 16 of 16 records 1 Date Type Title Sep 30, 2025 Circulars Extension of timeline for implementation of SEBI Circular dated February 04, 2025 on ‘Safer participation of retail investors in Algorithmic trading’ Apr 01, 2025 Circulars Extension of timeline for formulation of implementation standards pertaining to SEBI Circular on “Safer participation of retail investors in Algorithmic trading” Feb 04, 2025 Circulars Safer participation of retail investors in Algorithmic trading Dec 13, 2024",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\sebi-algorithmic-listing.txt"
+  }
+]

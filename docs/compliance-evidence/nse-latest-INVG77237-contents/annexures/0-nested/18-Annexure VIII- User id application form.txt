@@ -1,0 +1,55 @@
+Annexure VIII
+Application for User Creation
+(to be on the letterhead of ASP)
+Trading Member M/s _________________________, TM code _________ member of National Stock Exchange have applied for permission to avail NNF facility in ___________segment.  The details of which are as follows. 
+Sr No.
+Particulars
+Details
+1
+Type of User (tick whichever is applicable)
+Corporate Manager 
+Dealer
+2
+User Name (NON NEAT in case of user type Dealer)
+
+3
+Certificate Registration no. *
+
+
+4
+Validity Date of the certificate *
+
+
+4
+PAN no. *
+
+
+5
+Date of Birth *
+ 
+
+6
+TAP IP
+
+7
+Product (tick whichever is applicable)
+CTCL
+IBT
+STWT
+DMA      
+8
+Corporate/ Branch Manager id under which the requested user is to be mapped. #
+CM - FO -CD -CO –
+EGR-
+* Applicable for user type corporate manager, # applicable for user type Dealer
+Declaration-
+I/We declare to abide by the rules/regulations as communicated by the Exchange/SEBI/other Regulators from time to time.
+
+In case of User type Corporate Manager-
+In case of Mr. /Ms.  ___________ ceasing to be associated with us as ___________, we shall communicate to you and seek the disablement of the User ID so allotted.
+I/We shall ensure that certificate is revalidated before it’s expiry for User id allotted by the Exchange. 
+I / We certify that we have not applied for any other User ID in the name of Mr. / Ms. ______________ on the same segment and the user is not affiliated with any other trading member.
+The User ID so allotted would be utilized by Mr. / Ms. _______________ only to access the NEAT trading system.
+
+Signature of Authorized ASP & Member signatory (with Stamp):
+Date:Place:

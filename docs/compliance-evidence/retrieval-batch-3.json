@@ -1,0 +1,146 @@
+[
+  {
+    "slug": "nse-2026-nnf-updated",
+    "url": "https://nsearchives.nseindia.com//web/mediaattachment/2026-05/INVG73992_20260526172546.zip",
+    "title": "NSE — NNF consolidated circular, current empanelment-page attachment (30 April 2026; May-hosted copy)",
+    "path": "D:/Hermes/quantum/docs/compliance-evidence/nse-2026-nnf-updated.zip",
+    "fetch": {
+      "output": "HTTP 200 type application/zip bytes 2966399",
+      "exit_code": 0,
+      "error": null
+    },
+    "registration": {
+      "output": "[15] https://nsearchives.nseindia.com//web/mediaattachment/2026-05/INVG73992_20260526172546.zip",
+      "exit_code": 0,
+      "error": null
+    }
+  },
+  {
+    "slug": "sebi-aif-2026-10-15",
+    "url": "https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1792668513871.pdf",
+    "title": "SEBI — Alternative Investment Funds Regulations, 2012 (amended up to 15 October 2026)",
+    "path": "D:/Hermes/quantum/docs/compliance-evidence/sebi-aif-2026-10-15.pdf",
+    "fetch": {
+      "output": "HTTP 200 type application/pdf bytes 1103527",
+      "exit_code": 0,
+      "error": null
+    },
+    "registration": {
+      "output": "[16] https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1792668513871.pdf",
+      "exit_code": 0,
+      "error": null
+    }
+  },
+  {
+    "slug": "sebi-pm-2020-amended-2025-09-03",
+    "url": "https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1786956716890.pdf",
+    "title": "SEBI — Portfolio Managers Regulations, 2020 (amended up to 3 September 2025)",
+    "path": "D:/Hermes/quantum/docs/compliance-evidence/sebi-pm-2020-amended-2025-09-03.pdf",
+    "fetch": {
+      "output": "HTTP 200 type application/pdf bytes 975418",
+      "exit_code": 0,
+      "error": null
+    },
+    "registration": {
+      "output": "[17] https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1786956716890.pdf",
+      "exit_code": 0,
+      "error": null
+    }
+  },
+  {
+    "slug": "sebi-ia-2025-11-25",
+    "url": "https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1785912187595.pdf",
+    "title": "SEBI — Investment Advisers Regulations, 2013 (amended 25 November 2025)",
+    "path": "D:/Hermes/quantum/docs/compliance-evidence/sebi-ia-2025-11-25.pdf",
+    "fetch": {
+      "output": "HTTP 200 type application/pdf bytes 1013359",
+      "exit_code": 0,
+      "error": null
+    },
+    "registration": {
+      "output": "[18] https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1785912187595.pdf",
+      "exit_code": 0,
+      "error": null
+    }
+  },
+  {
+    "slug": "sebi-ra-2026-10-10",
+    "url": "https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1792127227860.pdf",
+    "title": "SEBI — Research Analysts Regulations, 2014 (amended up to 10 October 2026; some changes effective 9 November 2026)",
+    "path": "D:/Hermes/quantum/docs/compliance-evidence/sebi-ra-2026-10-10.pdf",
+    "fetch": {
+      "output": "HTTP 200 type application/pdf bytes 1023482",
+      "exit_code": 0,
+      "error": null
+    },
+    "registration": {
+      "output": "[19] https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1792127227860.pdf",
+      "exit_code": 0,
+      "error": null
+    }
+  },
+  {
+    "slug": "sebi-otr-2026-02-04",
+    "url": "https://www.sebi.gov.in/sebi_data/attachdocs/feb-2026/1770204200812.pdf",
+    "title": "SEBI — Revision of Order-to-Trade Ratio (OTR) framework (4 February 2026)",
+    "path": "D:/Hermes/quantum/docs/compliance-evidence/sebi-otr-2026-02-04.pdf",
+    "fetch": {
+      "output": "HTTP 200 type application/pdf bytes 688171",
+      "exit_code": 0,
+      "error": null
+    },
+    "registration": {
+      "output": "[20] https://www.sebi.gov.in/sebi_data/attachdocs/feb-2026/1770204200812.pdf",
+      "exit_code": 0,
+      "error": null
+    }
+  },
+  {
+    "slug": "sebi-consultation-2026-06-22",
+    "url": "https://www.sebi.gov.in/sebi_data/attachdocs/jun-2026/1782125752839.pdf",
+    "title": "SEBI — Consultation paper: draft trading software/technology and common IT circulars (22 June 2026; NOT final rules)",
+    "path": "D:/Hermes/quantum/docs/compliance-evidence/sebi-consultation-2026-06-22.pdf",
+    "fetch": {
+      "output": "HTTP 200 type application/pdf bytes 1116988",
+      "exit_code": 0,
+      "error": null
+    },
+    "registration": {
+      "output": "[21] https://www.sebi.gov.in/sebi_data/attachdocs/jun-2026/1782125752839.pdf",
+      "exit_code": 0,
+      "error": null
+    }
+  },
+  {
+    "slug": "sebi-pm-2026-future-page",
+    "url": "https://www.sebi.gov.in/legal/regulations/oct-2026/securities-and-exchange-board-of-india-portfolio-managers-regulations-2026-with-effect-from-april-1-2027-_105159.html",
+    "title": "SEBI — Portfolio Managers Regulations, 2026 (12 October 2026 publication; effective 1 April 2027)",
+    "path": "D:/Hermes/quantum/docs/compliance-evidence/sebi-pm-2026-future-page.html",
+    "fetch": {
+      "output": "HTTP 200 type text/html; charset=UTF-8 bytes 8364",
+      "exit_code": 0,
+      "error": null
+    },
+    "registration": {
+      "output": "[22] https://www.sebi.gov.in/legal/regulations/oct-2026/securities-and-exchange-board-of-india-portfolio-managers-regulations-2026-with-effect-from-april-1-2027-_105159.html",
+      "exit_code": 0,
+      "error": null
+    }
+  },
+  {
+    "slug": "nse-proprietary-page",
+    "url": "https://www.nseindia.com/static/trade/proprietary-trading-faqs",
+    "title": "NSE — FAQs on User Trading Rights / Proprietary Trading (page updated 2 May 2024)",
+    "path": "D:/Hermes/quantum/docs/compliance-evidence/nse-proprietary-page.html",
+    "fetch": {
+      "output": "HTTP 200 type text/html; charset=utf-8 bytes 351343",
+      "exit_code": 0,
+      "error": null
+    },
+    "registration": {
+      "output": "[23] https://www.nseindia.com/static/trade/proprietary-trading-faqs",
+      "exit_code": 0,
+      "error": null
+    }
+  }
+]

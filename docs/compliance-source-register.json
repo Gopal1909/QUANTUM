@@ -1,0 +1,347 @@
+{
+  "as_of": "2026-11-06",
+  "timezone": "Asia/Kolkata (UTC+05:30)",
+  "not_legal_advice": true,
+  "sources": [
+    {
+      "source_id": 1,
+      "title": "SEBI — Safer participation of retail investors in Algorithmic trading (4 February 2025)",
+      "official_url": "https://www.sebi.gov.in/sebi_data/attachdocs/feb-2025/1738665456458.pdf",
+      "reference": "SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/0000013",
+      "publication_date_or_version": "2025-02-04",
+      "latest_verification_date": "2026-11-06",
+      "status_and_limitations": "Final circular; original start date superseded by later extensions",
+      "evidence_quote_count": 4
+    },
+    {
+      "source_id": 2,
+      "title": "SEBI — Extension of timeline for implementation (30 September 2025)",
+      "official_url": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2025/1759232056254.pdf",
+      "reference": "SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/132",
+      "publication_date_or_version": "2025-09-30",
+      "latest_verification_date": "2026-11-06",
+      "status_and_limitations": "Final circular; glide path and 2026-04-01 all-broker date",
+      "evidence_quote_count": 2
+    },
+    {
+      "source_id": 3,
+      "title": "SEBI — Extension of timeline for formulation of implementation standards (1 April 2025)",
+      "official_url": "https://www.sebi.gov.in/sebi_data/attachdocs/apr-2025/1743506236509.pdf",
+      "reference": "SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/46",
+      "publication_date_or_version": "2025-04-01",
+      "latest_verification_date": "2026-11-06",
+      "status_and_limitations": "Historical timeline amendment; read with September extension",
+      "evidence_quote_count": 1
+    },
+    {
+      "source_id": 4,
+      "title": "SEBI — Extension of timeline for implementation (29 July 2025)",
+      "official_url": "https://www.sebi.gov.in/sebi_data/attachdocs/jul-2025/1753786452703.pdf",
+      "reference": "SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/108",
+      "publication_date_or_version": "2025-07-29",
+      "latest_verification_date": "2026-11-06",
+      "status_and_limitations": "Historical timeline amendment; read with September extension",
+      "evidence_quote_count": 1
+    },
+    {
+      "source_id": 5,
+      "title": "NSE — FAQs: Safer participation of retail investors in Algorithmic trading (3 November 2025 file)",
+      "official_url": "https://nsearchives.nseindia.com/web/sites/default/files/inline-files/FAQ_Retail_Algo_03112025_NSE.pdf",
+      "reference": "NSE retail-algo FAQs",
+      "publication_date_or_version": "2025-11-03 inferred from filename; body undated",
+      "latest_verification_date": "2026-11-06",
+      "status_and_limitations": "Interpretive FAQ; circulars prevail; still linked on current official page",
+      "evidence_quote_count": 4
+    },
+    {
+      "source_id": 6,
+      "title": "NSE — Consolidated/Master Circulars (live index)",
+      "official_url": "https://www.nseindia.com/static/resources/consolidated-master-circulars",
+      "reference": "NSE consolidated/master circular index",
+      "publication_date_or_version": "Live index; updated 2026-08-07",
+      "latest_verification_date": "2026-11-06",
+      "status_and_limitations": "Discovery/index; use underlying circular and subsequent amendments",
+      "evidence_quote_count": 1
+    },
+    {
+      "source_id": 8,
+      "title": "NSE — Implementation standards: Safer participation of retail investors in Algorithmic trading (5 May 2025)",
+      "official_url": "https://archives.nseindia.com/content/circulars/INVG67858.pdf",
+      "reference": "NSE/INVG/67858",
+      "publication_date_or_version": "2025-05-05",
+      "latest_verification_date": "2026-11-06",
+      "status_and_limitations": "Implementation standards; carried into April 2026 NNF consolidation",
+      "evidence_quote_count": 2
+    },
+    {
+      "source_id": 9,
+      "title": "NSE — Surveillance and Investigation Consolidated Circular (30 April 2026)",
+      "official_url": "https://nsearchives.nseindia.com/content/circulars/SURV74008.pdf",
+      "reference": "NSE/SURV/74008",
+      "publication_date_or_version": "2026-04-30",
+      "latest_verification_date": "2026-11-06",
+      "status_and_limitations": "Surveillance consolidated circular; section 38 cross-references retail-algo chain",
+      "evidence_quote_count": 1
+    },
+    {
+      "source_id": 10,
+      "title": "NSE — Detailed Operational Modalities: retail algo (22 July 2025; ZIP with annexures)",
+      "official_url": "https://nsearchives.nseindia.com/content/circulars/INVG69255.zip",
+      "reference": "NSE/INVG/69255",
+      "publication_date_or_version": "2025-07-22",
+      "latest_verification_date": "2026-11-06",
+      "status_and_limitations": "Operational modalities; read with corrigenda and 2026 consolidation/updates",
+      "evidence_quote_count": 1
+    },
+    {
+      "source_id": 11,
+      "title": "NSE — Consolidated Circular for Non-Neat Frontend (NNF) Facility (30 April 2026; ZIP)",
+      "official_url": "https://nsearchives.nseindia.com/content/circulars/INVG73992.zip",
+      "reference": "NSE/INVG/73992",
+      "publication_date_or_version": "2026-04-30",
+      "latest_verification_date": "2026-11-06",
+      "status_and_limitations": "NNF consolidation; not standalone latest: amended 2026-05-15 and 2026-11-02",
+      "evidence_quote_count": 1
+    },
+    {
+      "source_id": 12,
+      "title": "NSE — Corrigendum to Detailed Operational Modalities (19 September 2025; ZIP)",
+      "official_url": "https://nsearchives.nseindia.com/content/circulars/INVG70309.zip",
+      "reference": "NSE/INVG/70309",
+      "publication_date_or_version": "2025-09-19",
+      "latest_verification_date": "2026-11-06",
+      "status_and_limitations": "Corrigendum; historical provisional-ISO clause needs current confirmation",
+      "evidence_quote_count": 2
+    },
+    {
+      "source_id": 13,
+      "title": "NSE — Corrigendum to Detailed Operational Modalities (24 July 2025)",
+      "official_url": "https://nsearchives.nseindia.com/content/circulars/INVG69289.pdf",
+      "reference": "NSE/INVG/69289",
+      "publication_date_or_version": "2025-07-24",
+      "latest_verification_date": "2026-11-06",
+      "status_and_limitations": "Corrigendum; identification tables revised",
+      "evidence_quote_count": 1
+    },
+    {
+      "source_id": 14,
+      "title": "NSE — Empanelled Algo Providers of the Exchange (live page)",
+      "official_url": "https://www.nseindia.com/static/trade/empanelled-algo-providers-exchange",
+      "reference": "NSE empanelled-algo-provider page",
+      "publication_date_or_version": "Live page; updated 2026-11-03",
+      "latest_verification_date": "2026-11-06",
+      "status_and_limitations": "Current page and links read; no individual-provider or QUANTUM approval checked",
+      "evidence_quote_count": 2
+    },
+    {
+      "source_id": 15,
+      "title": "NSE — NNF consolidated circular, current empanelment-page attachment (30 April 2026; May-hosted copy)",
+      "official_url": "https://nsearchives.nseindia.com//web/mediaattachment/2026-05/INVG73992_20260526172546.zip",
+      "reference": "NSE/INVG/73992, current provider-page attachment",
+      "publication_date_or_version": "2026-04-30; attachment hosted May 2026",
+      "latest_verification_date": "2026-11-06",
+      "status_and_limitations": "Byte-identical to source 11 ZIP; read with source 30 November amendment",
+      "evidence_quote_count": 19
+    },
+    {
+      "source_id": 16,
+      "title": "SEBI — Alternative Investment Funds Regulations, 2012 (amended up to 15 October 2026)",
+      "official_url": "https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1792668513871.pdf",
+      "reference": "SEBI (Alternative Investment Funds) Regulations, 2012",
+      "publication_date_or_version": "Regulations 2012; consolidated through 2026-10-15",
+      "latest_verification_date": "2026-11-06",
+      "status_and_limitations": "Boundary screening only; exclusions/categories not fully analysed",
+      "evidence_quote_count": 2
+    },
+    {
+      "source_id": 17,
+      "title": "SEBI — Portfolio Managers Regulations, 2020 (amended up to 3 September 2025)",
+      "official_url": "https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1786956716890.pdf",
+      "reference": "SEBI (Portfolio Managers) Regulations, 2020",
+      "publication_date_or_version": "Regulations 2020; consolidated through 2025-09-03",
+      "latest_verification_date": "2026-11-06",
+      "status_and_limitations": "Present-regime boundary screening; future replacement separately flagged",
+      "evidence_quote_count": 2
+    },
+    {
+      "source_id": 18,
+      "title": "SEBI — Investment Advisers Regulations, 2013 (amended 25 November 2025)",
+      "official_url": "https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1785912187595.pdf",
+      "reference": "SEBI (Investment Advisers) Regulations, 2013",
+      "publication_date_or_version": "Regulations 2013; consolidated through 2025-11-25",
+      "latest_verification_date": "2026-11-06",
+      "status_and_limitations": "Boundary screening; definitions and exemptions require counsel",
+      "evidence_quote_count": 2
+    },
+    {
+      "source_id": 19,
+      "title": "SEBI — Research Analysts Regulations, 2014 (amended up to 10 October 2026; some changes effective 9 November 2026)",
+      "official_url": "https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1792127227860.pdf",
+      "reference": "SEBI (Research Analysts) Regulations, 2014",
+      "publication_date_or_version": "Regulations 2014; consolidated through 2026-10-10",
+      "latest_verification_date": "2026-11-06",
+      "status_and_limitations": "Contains amendments expressly effective 2026-11-09, after verification date",
+      "evidence_quote_count": 4
+    },
+    {
+      "source_id": 20,
+      "title": "SEBI — Revision of Order-to-Trade Ratio (OTR) framework (4 February 2026)",
+      "official_url": "https://www.sebi.gov.in/sebi_data/attachdocs/feb-2026/1770204200812.pdf",
+      "reference": "HO/47/11/16(2)2025-MRD-POD2/I/4113/2026",
+      "publication_date_or_version": "2026-02-04",
+      "latest_verification_date": "2026-11-06",
+      "status_and_limitations": "Final circular; effective 2026-04-06; OTR not the retail OPS threshold",
+      "evidence_quote_count": 2
+    },
+    {
+      "source_id": 21,
+      "title": "SEBI — Consultation paper: draft trading software/technology and common IT circulars (22 June 2026; NOT final rules)",
+      "official_url": "https://www.sebi.gov.in/sebi_data/attachdocs/jun-2026/1782125752839.pdf",
+      "reference": "Consultation paper on trading software/technology and common IT",
+      "publication_date_or_version": "2026-06-22",
+      "latest_verification_date": "2026-11-06",
+      "status_and_limitations": "DRAFT / public consultation, not final law; final follow-on not verified",
+      "evidence_quote_count": 2
+    },
+    {
+      "source_id": 22,
+      "title": "SEBI — Portfolio Managers Regulations, 2026 (12 October 2026 publication; effective 1 April 2027)",
+      "official_url": "https://www.sebi.gov.in/legal/regulations/oct-2026/securities-and-exchange-board-of-india-portfolio-managers-regulations-2026-with-effect-from-april-1-2027-_105159.html",
+      "reference": "SEBI (Portfolio Managers) Regulations, 2026 landing page",
+      "publication_date_or_version": "2026-10-12",
+      "latest_verification_date": "2026-11-06",
+      "status_and_limitations": "Published future regime; title says effective 2027-04-01; full new text not analysed",
+      "evidence_quote_count": 1
+    },
+    {
+      "source_id": 23,
+      "title": "NSE — FAQs on User Trading Rights / Proprietary Trading (page updated 2 May 2024)",
+      "official_url": "https://www.nseindia.com/static/trade/proprietary-trading-faqs",
+      "reference": "NSE FAQs on User Trading Rights",
+      "publication_date_or_version": "Live FAQ; updated 2024-05-02",
+      "latest_verification_date": "2026-11-06",
+      "status_and_limitations": "Older member-focused FAQ; terminology only, not current procedural checklist",
+      "evidence_quote_count": 1
+    },
+    {
+      "source_id": 24,
+      "title": "NSE — Data Sharing & Usage Policy (live page; updated 11 December 2025)",
+      "official_url": "https://www.nseindia.com/static/market-data/nse-data-policy",
+      "reference": "NSE Data Sharing & Usage Policy",
+      "publication_date_or_version": "Live policy page; updated 2025-12-11",
+      "latest_verification_date": "2026-11-06",
+      "status_and_limitations": "Contract/licence restrictions; no licence obtained or scope confirmed",
+      "evidence_quote_count": 1
+    },
+    {
+      "source_id": 25,
+      "title": "NSE — Terms of Use (live page; updated 29 October 2025)",
+      "official_url": "https://www.nseindia.com/static/nse-terms-of-use",
+      "reference": "NSE Terms of Use",
+      "publication_date_or_version": "Live terms page; updated 2025-10-29",
+      "latest_verification_date": "2026-11-06",
+      "status_and_limitations": "Website/mobile content restrictions; no permission obtained",
+      "evidence_quote_count": 1
+    },
+    {
+      "source_id": 26,
+      "title": "NSE Data & Analytics — Policy for Non-Display Usage of Market Data (March 2026-hosted PDF; document undated)",
+      "official_url": "https://nsearchives.nseindia.com/web/mediaattachment/2026-03/Non_Display_Policy_20260323164430.pdf",
+      "reference": "Policy for Non-Display Usage of Market Data",
+      "publication_date_or_version": "Undated body; URL hosted March 2026",
+      "latest_verification_date": "2026-11-06",
+      "status_and_limitations": "Licence-policy text; hosting date is not proven publication/effective date",
+      "evidence_quote_count": 2
+    },
+    {
+      "source_id": 27,
+      "title": "NSE — Categories of Membership (live page; updated 25 September 2026)",
+      "official_url": "https://www.nseindia.com/static/trade/membership-types",
+      "reference": "NSE Categories of Membership",
+      "publication_date_or_version": "Live membership page; updated 2026-09-25",
+      "latest_verification_date": "2026-11-06",
+      "status_and_limitations": "Membership taxonomy only; eligibility/application not assessed",
+      "evidence_quote_count": 1
+    },
+    {
+      "source_id": 28,
+      "title": "SEBI — News listing search: Algorithmic (bounded freshness check)",
+      "official_url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListingAll=yes&search=Algorithmic",
+      "reference": "SEBI search listing: Algorithmic",
+      "publication_date_or_version": "Dynamic listing retrieved 2026-11-06",
+      "latest_verification_date": "2026-11-06",
+      "status_and_limitations": "Bounded freshness check; omission of a circular is not proof none exists",
+      "evidence_quote_count": 1
+    },
+    {
+      "source_id": 29,
+      "title": "NSE — Official circular API: 1 May–6 November 2026 (metadata freshness check)",
+      "official_url": "https://www.nseindia.com/api/circulars?fromDate=01-05-2026&toDate=06-11-2026",
+      "reference": "NSE official circular metadata API",
+      "publication_date_or_version": "Dynamic API; requested 2026-05-01 to 2026-11-06",
+      "latest_verification_date": "2026-11-06",
+      "status_and_limitations": "Discovery only; underlying November/October notices retrieved separately",
+      "evidence_quote_count": 1
+    },
+    {
+      "source_id": 30,
+      "title": "NSE — Revision in formats for registration of Non - Neat Frontend (NNF) software documents and other important updates (November 02, 2026)",
+      "official_url": "https://nsearchives.nseindia.com/content/circulars/INVG77237.zip",
+      "reference": "NSE/INVG/77237",
+      "publication_date_or_version": "2026-11-02",
+      "latest_verification_date": "2026-11-06",
+      "status_and_limitations": "Final NNF document/requirements update; immediate, old-format transition to 2026-11-15",
+      "evidence_quote_count": 10
+    },
+    {
+      "source_id": 31,
+      "title": "NSE — Pre-Trade risk controls - Pre-emptive order cancellation on account of NNF ID-Algo ID validations - Update (October 30, 2026)",
+      "official_url": "https://nsearchives.nseindia.com/content/circulars/CMTR77217.pdf",
+      "reference": "NSE/CMTR/77217",
+      "publication_date_or_version": "2026-10-30",
+      "latest_verification_date": "2026-11-06",
+      "status_and_limitations": "Published capital-market validation update; effective 2026-11-23 (future at review)",
+      "evidence_quote_count": 2
+    },
+    {
+      "source_id": 32,
+      "title": "NSE — Pre-Trade risk controls - Pre-emptive order cancellation on account of NNF ID-Algo ID validations - Update (October 30, 2026)",
+      "official_url": "https://nsearchives.nseindia.com/content/circulars/COM77215.pdf",
+      "reference": "NSE/COM/77215",
+      "publication_date_or_version": "2026-10-30",
+      "latest_verification_date": "2026-11-06",
+      "status_and_limitations": "Published commodity validation update; effective 2026-11-23 (future at review)",
+      "evidence_quote_count": 2
+    },
+    {
+      "source_id": 33,
+      "title": "NSE — Pre-Trade risk controls - Pre-emptive order cancellation on account of NNF ID-Algo ID validations - Update (October 06, 2026)",
+      "official_url": "https://nsearchives.nseindia.com/content/circulars/FAOP76748.pdf",
+      "reference": "NSE/FAOP/76748",
+      "publication_date_or_version": "2026-10-06",
+      "latest_verification_date": "2026-11-06",
+      "status_and_limitations": "F&O validation update; effective 2026-10-12",
+      "evidence_quote_count": 2
+    },
+    {
+      "source_id": 34,
+      "title": "NSE — Pre-Trade risk controls - Pre-emptive order cancellation on account of NNF ID-Algo ID validations - Deferred (October 09, 2026)",
+      "official_url": "https://nsearchives.nseindia.com/content/circulars/CD76841.pdf",
+      "reference": "NSE/CD/76841",
+      "publication_date_or_version": "2026-10-09",
+      "latest_verification_date": "2026-11-06",
+      "status_and_limitations": "Currency-derivative deferral notice; revised date 2026-10-19; underlying CD rules not fully read",
+      "evidence_quote_count": 1
+    },
+    {
+      "source_id": 35,
+      "title": "NSE — Introduction of Electronic Gold Receipts segment - Revision in formats for registration of Non-Neat Frontend (NNF) software (May 15, 2026)",
+      "official_url": "https://nsearchives.nseindia.com/content/circulars/INVG74233.zip",
+      "reference": "NSE/INVG/74233",
+      "publication_date_or_version": "2026-05-15",
+      "latest_verification_date": "2026-11-06",
+      "status_and_limitations": "NNF/EGR format amendment; effective 2026-05-18; read with source 30",
+      "evidence_quote_count": 2
+    }
+  ]
+}

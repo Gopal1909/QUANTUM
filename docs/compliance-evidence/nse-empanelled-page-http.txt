@@ -1,0 +1,64 @@
+# **Circular**
+**Department: Investigation**
+**Download Ref No: NSE/INVG/67858 Date: May 05, 2025**
+
+## **Circular Ref. No: 471/2025**
+All Market Participants,
+**Sub** : **Safer participation of retail investors in Algorithmic trading**
+This is with reference to SEBI Circular Ref. no. SEBI/HO/MIRSD/MIRSD-PoD/P/2025/0000013 dated February 04, 2025 and NSE circular Ref. no. NSE/INVG/66524 dated February 05, 2025 regarding afer
+participation of retail investors in Algorithmic trading .
+The implementation standards on safer participation of retail investors in Algorithmic trading have been formulated in accordance with para 7 (a) of the aforementioned SEBI Circular and are enclosed as Annexure.
+Market Participants are requested to take note of the above and comply.
+**For and on behalf of** **National Stock Exchange of India Limited** **Manish Deo** **Associate Vice President**
+
+# **National Stock Exchange of India Limited**
+Page **2** of **6**
+**Annexure**
+**Implementation Standards for safer participation of retail investors in Algorithmic trading (Under Clause 7 of the SEBI circular ref. SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/0000013 dated 4-Feb-2025)**
+
+...
+
+different algos, etc.). When the client takes the facility of Multiple API keys, then each such API key may be mapped to the same primary/ secondary static IPs of that client only or may have separate the primary/ secondary static IPs for each of the multiple API Keys.
+4. When the clients have taken multiple API keys, the broker will ensure that non-registered algos
+are run only through one of the predefined API keys. Other API keys can be used only for registered algos.
+5. The need for static IP is mandatory for API access for client generated algos and for algos
+generated via empanelled algo provider(s) using Vendor API Key or by the broker. In case of client generated algos, the static IP shall be that of the client whereas, in case of algos generated via empanelled algo provider(s), the static IP shall be that of the vendor or the client. For the broker-generated algos, the static IP shall be that of the broker or the client.
+
+...
+
+Page **3** of **6**
+9. A Member Client API Enablement Annexure may be specified by the Exchanges from time to
+time.
+**B. Standards around APIs without registering algo**
+
+...
+
+1. All algorithm (Algo) providers must be empanelled with exchanges in accordance with the
+guidelines set by each exchange. The algo provider(s) must be registered with each exchange where the algorithms are intended to trade.
+2. The empanelled algo providers shall register all their algos with the exchange and the stock
+exchanges shall assign a unique algo ID to each such algo. Such unique algo IDs may be used across members once registered.
+
+...
+
+Page **5** of **6**
+4. Any broker who has a commercial, technical, or combined arrangement with an exchange-
+empanelled algo provider must inform all relevant exchanges where the broker is a member in a manner as specified by the Exchanges from time to time. The broker must also notify the exchanges if the arrangement is terminated or ended.
+
+...
+
+Reference NSE consolidated circular NSE/MSD/67753 dated April 29, 2025.
+**I. Operational Specifications for providing algo through IBT / STWT / Client API and Vendor API**
+In addition to the guidelines mentioned in para 8.1 of NSE Circular dated April 29, 2025, the following shall be ensured -
+a. The broker should ensure sound audit trail for all IBT / STWT / Client API /Vendor API orders and
+
+...
+
+Page **6** of **6**
+b. The IBT / STWT / Client API / Vendor API system shall have sufficient security features as
+prescribed in the SEBI cyber security circular no SEBI/HO/ITD-
+
+...
+
+g. Brokers may take such other measures and implement such other safeguards as they deem fit
+to ensure security and integrity of transactions.
+h. All Retail Algorithms, including those provided by empanelled Algo providers should be hosted

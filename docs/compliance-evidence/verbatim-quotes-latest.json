@@ -1,0 +1,97 @@
+[
+  {
+    "source_id": 29,
+    "text": "Revision in formats for registration of Non - Neat Frontend (NNF) software documents and other important updates",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-circulars-freshness-2026.json"
+  },
+  {
+    "source_id": 30,
+    "text": "The Current circular modifies/adds to specified sections of the earlier circulars as mentioned above, specifically to sections 2, 12, 13 & 15 of Exchange circular number 73992 and 74233 dated April 30, 2026, and May 15, 2026, to the extent of documents and formats required for NNF software registration.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-latest-INVG77237-contents\\INVG77237.txt"
+  },
+  {
+    "source_id": 30,
+    "text": "Such participation shall now be for a minimum period of one hour and the auditor shall verify whether the Trading Members have participated for such minimum period of 1 hour and specify the time duration of participation in the auditor certificate submitted for registration of NNF new / modified software.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-latest-INVG77237-contents\\INVG77237.txt"
+  },
+  {
+    "source_id": 30,
+    "text": "The revised formats (as specified in the enclosed annexures along with additional requirements) shall come into effect immediately. However, for convenience of market participants, applications submitted with formats as per circular NSE/INVG/74233 dated May 15, 2026, shall be acceptable for NNF product registration requests submitted till November 15, 2026. Thereafter, only such applications which are submitted as per revised formats shall be considered valid for processing.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-latest-INVG77237-contents\\INVG77237.txt"
+  },
+  {
+    "source_id": 30,
+    "text": "Further to the Exchange circular no. NSE/INVG/70309 dated September 19, 2025, ‘Annexure 1 - the Empanelment Algo Undertaking for Algo provider’ has been updated with additional clauses pertaining to affiliation with other entities like brokers/Sub-brokers and others. The format of the revised undertaking has been placed in Annexure 6.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-latest-INVG77237-contents\\INVG77237.txt"
+  },
+  {
+    "source_id": 30,
+    "text": "Suitable organisational structure, promoters and their background. Details of affiliation with other entities like brokers / sub-brokers etc. including beneficial interests held by / in such brokers / sub-brokers etc.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-latest-INVG77237-contents\\annexures\\0-nested\\4-Annexure 7 - Criteria for Empanelment of Algo Provider.txt"
+  },
+  {
+    "source_id": 30,
+    "text": "Minimum Networth requirement is Rs.1 Crore 2 years of Securities Market experience for the Proprietor/Directors (Any 1)/Partners (Any 1) Criteria related to ISO certification (New) - 27001:2022 (SEBI circular SEBI/HO/ ITD-1/ITD_CSC_EXT/P/CIR/2024/113 dated 20 August 2024). Complete details of infrastructure available (as below) within the organization – Hardware, software, Communication / Networking Type of product being offered – Whitebox / Blackbox / both Proposed Price (indicative per user & site license fee) of providing the Solution to Trading Members Name of the Algo Provider, Registered Address, Telephone No, email ID, Name(s) & Designation of Authorised Signatory, Telephone No. of Authorised Signatory, Correspondence Address Details of contact person with contact number and Email ID Organisation details - Organisational structure, total staff, technical staff, Name and PAN of proprietor/ partners/ directors/promoters and their background, Name and mobile number of contact person, No. of offices across the country Self - declaration of any cyber / adverse technical incident for the previous 3 years. VAPT reports (half yearly) covering assessment of the Application, APIs, Infrastructure along with Closure report (ATR) from CERT-In empanelled auditor (SEBI circular SEBI/HO/ ITD-1/ITD_CSC_EXT/P/CIR/2024/113 dated 20 August 2024) along with Auditor declaration.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-latest-INVG77237-contents\\annexures\\0-nested\\4-Annexure 7 - Criteria for Empanelment of Algo Provider.txt"
+  },
+  {
+    "source_id": 30,
+    "text": "In case I/we do engage in such business as specified in paragraph 24 above, I/we understand, acknowledge and undertake that I/we shall disclose this information to Exchange and trading members who wish to procure software from me/us. Further, upon sharing the affiliation details with trading members, I/we shall seek the acknowledgement regarding this from the trading members and maintain the record of such acknowledgement.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-latest-INVG77237-contents\\annexures\\0-nested\\3-Annexure 6 - Algo Provider Undertaking.txt"
+  },
+  {
+    "source_id": 30,
+    "text": "I/ we agree that our empanelment at NSEIL does not constitute or imply endorsement, recommendation, or favour by NSEIL, its associate companies or any of its employees or contractors acting on its behalf. Further that, I/We would not position ourselves to the market at large in a manner that is akin to conveying endorsement, recommendation or favour by NSEIL.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-latest-INVG77237-contents\\annexures\\0-nested\\3-Annexure 6 - Algo Provider Undertaking.txt"
+  },
+  {
+    "source_id": 30,
+    "text": "I/We shall not (a) Provide advice or recommendations related to securities unless registered with or expressly permitted by SEBI and (b) Make any claims about returns or performance related to securities unless expressly permitted by SEBI. A breach of this clause will allow NSEIL to terminate my/our empanelment immediately.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-latest-INVG77237-contents\\annexures\\0-nested\\3-Annexure 6 - Algo Provider Undertaking.txt"
+  },
+  {
+    "source_id": 31,
+    "text": "If first 12 digits of the NNF ID have value other than 444444444444 and Algo ID field contains value as ‘99999’ in an order message, then the order will be rejected and the order rejection message will be sent to the NNF user.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-latest-CMTR77217.txt"
+  },
+  {
+    "source_id": 31,
+    "text": "The circular shall be effective from November 23, 2026.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-latest-CMTR77217.txt"
+  },
+  {
+    "source_id": 32,
+    "text": "If first 12 digits of the NNF ID have value other than 444444444444 and Algo ID field contains value as ‘99999’ in an order message, then the order will be rejected and the order rejection message will be sent to the NNF user.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-latest-COM77215.txt"
+  },
+  {
+    "source_id": 32,
+    "text": "The circular shall be effective from November 23, 2026.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-latest-COM77215.txt"
+  },
+  {
+    "source_id": 33,
+    "text": "If first 12 digits of the NNF ID have value other than 444444444444 and Algo ID field contains value as ‘99999’ in an order message, then the order will be rejected and the order rejection message will be sent to the NNF user.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-latest-FAOP76748.txt"
+  },
+  {
+    "source_id": 33,
+    "text": "The circular shall be effective from October 12, 2026.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-latest-FAOP76748.txt"
+  },
+  {
+    "source_id": 34,
+    "text": "Current go-live date Revised go-live date 12-October-2026 19-October-2026",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-latest-CD76841.txt"
+  },
+  {
+    "source_id": 35,
+    "text": "Market participants can apply for NNF registration as per Exchange circular no. NSE/INVG/73992 dated April 30, 2026, along with the revised documents/formats. (Annexures attached for ready reference).",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-latest-INVG74233-contents\\INVG74233.txt"
+  },
+  {
+    "source_id": 35,
+    "text": "This circular will be effective from May 18, 2026",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-latest-INVG74233-contents\\INVG74233.txt"
+  }
+]

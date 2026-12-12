@@ -1,0 +1,137 @@
+National Stock Exchange of India Limited
+
+     Circular
+
+Department: INVESTIGATION DEPARTMENT
+
+Download Ref No: NSE/INVG/69289                       Date: July 24, 2025
+
+Circular Ref. No: 496/2025
+
+Sub: Corrigendum to "Safer participation of Retail investors in Algorithmic trading ­ Detailed
+Operational Modalities" - Update
+
+This is with reference to Exchange circular NSE/INVG/69255 dated July 22, 2025, in respect of "Safer
+participation of Retail investors in Algorithmic trading ­ Detailed Operational Modalities".
+
+It is hereby notified that with respect to Section 2 on `Revised Framework for identification of the following'
+as detailed out in para nos. 2.1 and 2.2, the tables mentioned shall stand revised. Accordingly, the tables
+mentioned in sr. nos. 2.1 and 2.2, therein shall be read as under:
+
+2.1 Revised Identification for first 12-digits of NNF ID ­ Provisions with respect to the NNF ID as defined
+       in Exchange circular NSE/MSD/67753 dated April 29, 2025 is revised as under to incorporate
+       identification of Algo orders from Client Direct API -
+
+Sl Platform / type of order                        Algo     NNF id (12 digit)  13th Digit
+
+No                                                 allowed                     Validations
+
+                                                   Y/N
+
+1 CTCL (should be only operated by Dealer of Y              12 digit [Pin code (6 13th digit can be "0"
+
+    TM or Direct system of TM ­ for square off              digit), Branch Code or "1" or "2" or "3"
+
+    orders)                                                 (3digit), Terminal id or "4" or "5", or "6"
+
+                                                            (3 digit)]         or "7" or "8" which
+
+                                                                               will determine ALGO
+
+                                                                               or NON ALGO
+
+2 IBT (should be with front end of the TM          N        111111111111       13th digit can be "1"
+
+    which captures only manual order entry of                                  or "3" or "6" or "7"
+
+    all order attributes such as date, order qty,                              or "8" and should
+
+    order limit price , symbol, contract etc.)                                 always be NON
+
+                                                                               ALGO
+
+3 STWT (should be with front end of the TM N                333333333333       13th digit can be "1"
+
+    which captures only manual order entry of                                  or "3" or "6" or "7"
+
+    all order attributes such as date, order qty,                              or "8" and should
+
+    order limit price , symbol, contract etc.)                                 always be NON
+
+                                                                               ALGO
+National Stock Exchange of India Limited
+
+Sl Platform / type of order                          Algo     NNF id (12 digit)  13th Digit
+No                                                   allowed  222222222222       Validations
+                                                     Y/N
+4 DMA (only specific category of clients as          Y                           13th digit can be "0"
+        specified by Exchange from time to time)                                 or "1" or "2" or "3"
+                                                                                 or "4" or "5" or "6"
+5 Client Direct API (Facility provided by TM to Y             444444444444       or "7" or "8" which
+        Clients to send order messages through                                   will determine ALGO
+        API, other than the above options)                                       or NON ALGO
+                                                                                 13th digit should
+                                                                                 always be ALGO i.e.
+                                                                                 "0" or "2" or "4".
+
+2.2 Revised Identification for 13th digit of NNF ID
+
+Value of 13th Digit  Description                        Allowed NNF id (12 digit)
+"0"                  Algorithmic Order                  12 digit [Pin code (6 digit), Branch Code (3digit),
+"1"                  Non-Algorithmic Order              Terminal id (3 digit)] OR
+                                                        222222222222 OR
+"2"                  Algorithmic Order using SOR        444444444444
+"3"                  Non - Algorithmic Order using SOR  12 digit [Pin code (6 digit), Branch Code (3digit),
+                                                        Terminal id (3 digit)] OR
+"4"                  Inter Exchange Algorithmic Orders  111111111111 OR
+"5"                  RMS Square off orders              222222222222 OR
+"6"                  After market Orders                333333333333
+                                                        12 digit [Pin code (6 digit), Branch Code (3digit),
+                                                        Terminal id (3 digit)] OR
+                                                        222222222222 OR
+                                                        444444444444
+                                                        12 digit [Pin code (6 digit), Branch Code (3digit),
+                                                        Terminal id (3 digit)] OR
+                                                        111111111111 OR
+                                                        222222222222 OR
+                                                        333333333333
+                                                        12 digit [Pin code (6 digit), Branch Code (3digit),
+                                                        Terminal id (3 digit)] OR
+                                                        222222222222 OR
+                                                        444444444444
+                                                        12 digit [Pin code (6 digit), Branch Code (3digit),
+                                                        Terminal id (3 digit)]
+                                                        12 digit [Pin code (6 digit), Branch Code (3digit),
+                                                        Terminal id (3 digit)] OR
+                                                        111111111111 OR
+                                                        222222222222 OR
+
+                                                                                 Page 2 of 3
+National Stock Exchange of India Limited
+
+Value of 13th Digit Description               Allowed NNF id (12 digit)
+                                              333333333333
+"7"                       Basket orders       12 digit [Pin code (6 digit), Branch Code (3digit),
+                                              Terminal id (3 digit)] OR
+"8"                       Batch upload        111111111111 OR
+                                              222222222222 OR
+                                              333333333333
+                                              12 digit [Pin code (6 digit), Branch Code (3digit),
+                                              Terminal id (3 digit)] OR
+                                              111111111111 OR
+                                              222222222222 OR
+                                              333333333333
+
+All other contents mentioned in the Exchange circular NSE/INVG/69255 dated July 22, 2025 remain
+unchanged.
+
+In case of any further queries, members might write to us on invg@nse.co.in.
+
+For National Stock Exchange of India Limited
+
+Manish Deo
+Associate Vice president
+Investigation
+
+                                                                              Page 3 of 3
+

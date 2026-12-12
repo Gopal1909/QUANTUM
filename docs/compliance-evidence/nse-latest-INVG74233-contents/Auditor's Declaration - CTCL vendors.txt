@@ -1,0 +1,80 @@
+                                Auditor’s Declaration
+
+This is to declare and certify that I am a Partner/ Proprietor of firm <Name of the
+Auditing Organization> with CERT-In empanelment from <Date> to <Date>. I have
+conducted VAPT for <Name of the Vendor> period <….> as per below. The scope of VAPT
+covers following (wherever applicable):
+
+Checklist for VAPT compliance:
+
+Sr.  Areas                            Applicable       Details (assets,     Auditor’s
+No.                                   (Yes/ No)        applications, etc.)  comments*
+                                                       of the Audit area
+
+     Grey Box assessment of APIs,
+
+1    mobile applications, web
+     applications, and thick client
+
+     applications.
+
+        Authenticated (wherever
+        possible) Vulnerability
+        Assessment of infrastructure
+2 (operating systems, databases
+        & middleware, endpoint
+        devices, network devices,
+        security devices, cloud)
+
+3    Review of network architecture
+     of critical infrastructure
+
+4 Firewall Rule review
+
+     Configuration audit of
+
+     infrastructure (operating
+
+5    systems, databases &
+     middleware, endpoint devices,
+
+     network devices, security
+
+     devices)
+
+6 Wireless Penetration Testing
+
+*Auditor’s Comment may include and not limited to reason for not applicable areas.
+
+                                Non-Confidential
+VAPT Report Summary                      Critical    High  Medium Low
+
+(A) No. of Closed Vulnerabilities
+
+(B) No. of Open Vulnerabilities
+
+Reason for non-closure: Mention for
+Critical, High, Medium & Low
+Separately
+
+Vulnerabilities planned to be closed by
+
+“(DD/MM/YYYY)”
+
+Remark
+
+I confirm that the VAPT has been conducted as per above mentioned scope and
+considering the architecture/ infrastructure of <Name of the Vendor>.
+
+I also confirm that I have no conflict of interest in undertaking the above-mentioned
+VAPT activity.
+
+For and on behalf of
+
+Name:
+Contact no.:
+Place:
+Date:
+
+                                   Non-Confidential
+

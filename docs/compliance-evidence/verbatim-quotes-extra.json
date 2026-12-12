@@ -1,0 +1,17 @@
+[
+  {
+    "source_id": 10,
+    "text": "Chronology to be followed for registration of an Algo: 4.1. Empanelment of Vendor 4.1.1. Already Empanelled Vendor of Exchange – Empanelment not required 4.1.2. New ALGO provider empanelment (including “ALGO provider”) - Process to be followed is similar as mentioned in Exchange circular NSE/MSD/67753 dated April 29, 2025 (Section 12.2. : Empanelment of Vendors for providing software used in trading and risk management). Further details are in subsequent paragraphs. 4.1.3. Trading Member (In-house) – Empanelment not required 4.2. Registration of ALGO product 4.3. Application and Registration of ALGO strategy through a Trading Member and grant of ALGO ID by Exchange",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-INVG69255-contents\\2-Detailed Operational Modalities_Retail Algo-utf8.txt"
+  },
+  {
+    "source_id": 15,
+    "text": "8.4.8.14. The “Terms and Conditions” shall be provided to the client for availing the API /Algo Provider facility as per format attached Annexure 11.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-2026-nnf-updated-INVG73992.txt"
+  },
+  {
+    "source_id": 15,
+    "text": "8.8. In all the above cases, a detailed agreement with respect to confidentiality clauses, non-disclosure agreements, encrypted submissions etc. needs to be entered between the concerned parties i.e. Broker, Vendor and Tech Savy client wherever applicable.",
+    "evidence_file": "D:\\Hermes\\quantum\\docs\\compliance-evidence\\nse-2026-nnf-updated-INVG73992.txt"
+  }
+]
